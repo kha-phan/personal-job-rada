@@ -1,0 +1,10 @@
+candidate:
+  headline: Senior Software Engineer
+  experience_years: 7
+  locations: [Vietnam remote, Ho Chi Minh City hybrid, Singapore remote, Singapore hybrid, Global remote]
+  target_titles: [Senior Python Backend Engineer, Senior Backend Engineer, Senior Software Engineer, Lead Software Engineer, AI Backend Engineer]
+  secondary_titles: [Platform Engineer, Site Reliability Engineer]
+  skills: [Python, FastAPI, Django, Flask, REST, microservices, AWS, Lambda, SQS, SNS, RDS, DynamoDB, Kafka, MongoDB, Docker, Kubernetes, SQL, PostgreSQL, distributed systems, event-driven architecture, system design, OpenAI API, Vertex AI, CI/CD]
+  preferred_keywords: [backend, API, distributed systems, AI, cloud, event-driven]
+  excluded_keywords: [unpaid, internship, junior]
+  minimum_salary_vnd_monthly: null
