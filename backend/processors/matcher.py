@@ -3,7 +3,7 @@ import re
 def score_job(job, profile):
     text = " ".join(str(job.get(k) or "") for k in ("title", "description", "company", "location")).lower()
     title = (job.get("title") or "").lower()
-    skills = [s for s in profile.get("skills", []) if re.search(r"\\b" + re.escape(s.lower()) + r"\\b", text)]
+    skills = [s for s in profile.get("skills", []) if re.search(r"\b" + re.escape(s.lower()) + r"\b", text)]
     titles = profile.get("target_titles", []) + profile.get("secondary_titles", [])
     title_match = next((t for t in titles if t.lower() in title), None)
     location = (job.get("location") or "").lower()
