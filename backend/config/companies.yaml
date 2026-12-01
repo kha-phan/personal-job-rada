@@ -1,2 +1,5 @@
-# Add Greenhouse, Lever, or Ashby board identifiers here.
+# Optional company career boards. Add verified public board identifiers only.
+# Greenhouse: {source: greenhouse, board: "board-token", company: "Company"}
+# Lever:      {source: lever, site: "lever-site-slug", company: "Company"}
+# Ashby:      {source: ashby, board: "ashby-board-slug", company: "Company"}
 companies: []
