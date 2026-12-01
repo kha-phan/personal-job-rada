@@ -1,1 +1,9 @@
-{"updated_at":null,"job_count":0,"sources":[],"errors":[]}
+{
+  "updated_at": "2026-12-01T11:45:41.751145+00:00",
+  "job_count": 125,
+  "sources": [
+    "RemoteOK",
+    "We Work Remotely"
+  ],
+  "errors": []
+}
