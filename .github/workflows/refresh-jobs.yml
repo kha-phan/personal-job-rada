@@ -4,7 +4,8 @@ on:
     branches: [main]
     paths:
       - "backend/**"
-      - ".github/workflows/refresh-jobs.yml"
+      - "frontend/**"
+      - ".github/workflows/**"
   schedule:
     - cron: "15 23 * * *"
     - cron: "15 6 * * *"
