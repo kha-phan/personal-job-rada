@@ -52,7 +52,9 @@ async def _json(client, url, *, params=None, method="GET", payload=None):
     for attempt in range(4):
         try:
             response = await client.request(method, url, params=params, json=payload)
-            if response.status_code == 429 or response.status_code in (500, 502, 503, 504):
+            if response.status_code == 429:
+                response.raise_for_status()
+            if response.status_code in (500, 502, 503, 504):
                 delay = min(2 ** attempt, 12)
                 retry_after = response.headers.get("Retry-After")
                 if retry_after and retry_after.isdigit():
@@ -135,7 +137,7 @@ async def _amazon_jobs(client, item):
             if not path:
                 continue
             description = " ".join(x.get(k) or "" for k in ("description", "basic_qualifications", "preferred_qualifications"))
-            jobs.append(_normalise(item, company=x.get("company_name") or item["company"], source="Amazon Jobs", title=x.get("title"), location=x.get("normalized_location") or x.get("location"), description=description, url=urljoin("https://www.amazon.jobs", path), job_id=x.get("id_icims") or x.get("id"), posted_at=x.get("posted_date"), employment_type=x.get("job_type") or "Full Time"))
+            jobs.append(_normalise(item, company=item["company"], source="Amazon Jobs", title=x.get("title"), location=x.get("normalized_location") or x.get("location"), description=description, url=urljoin("https://www.amazon.jobs", path), job_id=x.get("id_icims") or x.get("id"), posted_at=x.get("posted_date"), employment_type=x.get("job_type") or "Full Time"))
         offset += len(rows)
         total = int(data.get("hits", 0) or 0)
         if not rows or offset >= total or len(rows) < limit:
@@ -250,7 +252,8 @@ async def fetch_company_jobs(config):
         if isinstance(result, Exception):
             message = f"{company}: {type(result).__name__}: {str(result)[:240]}"
             errors.append(message)
-            statuses[company] = {"status": "error", "jobs": 0, "error": message}
+            blocked = isinstance(result, httpx.HTTPStatusError) and result.response is not None and result.response.status_code in (403, 429)
+            statuses[company] = {"status": "blocked" if blocked else "error", "jobs": 0, "error": message}
         else:
             jobs.extend(result)
             source = next((x.get("source", "career_page").lower() for x in config.get("companies", []) if x.get("company") == company), "career_page")
