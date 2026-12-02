@@ -3,32 +3,45 @@ import re
 from html import unescape
 
 def _text(value):
+    if isinstance(value, (list, tuple)):
+        value = " ".join(str(x) for x in value)
     return re.sub(r"\\s+", " ", unescape(re.sub(r"<[^>]+>", " ", str(value or "")))).strip().lower()
 
 VN = ("vietnam", "viet nam", "ho chi minh", "hanoi", "ha noi", "da nang", "danang")
-GLOBAL = ("worldwide", "work from anywhere", "anywhere in the world", "global remote", "remote worldwide", "open to all countries", "all countries", "any location", "distributed worldwide")
-ASIA = ("asia pacific", "asia-pacific", "apac", "southeast asia", "south east asia", "asia remote", "remote asia")
+ASIA_LOCATIONS = ("asia", "apac", "asia pacific", "asia-pacific", "southeast asia", "south east asia")
+GLOBAL_LOCATIONS = ("worldwide", "global", "anywhere", "all locations", "all countries")
 REMOTE = ("remote", "work from home", "work remotely", "distributed")
-DENY = (
- r"only (?:open|available) to (?:applicants|candidates|residents) in (?:the )?(?:us|usa|united states|canada|uk|united kingdom|europe|germany|france|australia)",
- r"must be (?:based|located|resident) in (?:the )?(?:us|usa|united states|canada|uk|united kingdom|germany|france|australia)",
- r"must be authorized to work in (?:the )?(?:us|usa|united states|canada|uk|united kingdom)"
+GLOBAL_EXPLICIT = (
+    r"we hire worldwide", r"we recruit worldwide", r"hire candidates worldwide",
+    r"open to candidates worldwide", r"open to applicants worldwide",
+    r"accept applications worldwide", r"work from anywhere in the world",
+    r"open to all countries", r"candidates from any country",
+    r"eligible to work from any country"
 )
+DENY = (
+    r"us only", r"usa only", r"united states only", r"canada only", r"uk only",
+    r"europe only", r"must be (?:based|located|resident) in (?:the )?(?:us|usa|united states|canada|uk|united kingdom|germany|france|australia)",
+    r"only (?:open|available) to (?:applicants|candidates|residents) in (?:the )?(?:us|usa|united states|canada|uk|united kingdom|europe|germany|france|australia)",
+    r"must be authorized to work in (?:the )?(?:us|usa|united states|canada|uk|united kingdom)"
+)
+
 def assess_vietnam_eligibility(job):
-    # Conservative by design: never treat unspecified remote as Vietnam-eligible.
-    loc, desc = _text(job.get("location")), _text(job.get("description"))
-    full = " ".join((loc, desc[:12000]))
-    if any(re.search(p, full) for p in DENY):
-        return False, "Excluded: listing restricts hiring to another country."
-    if any(x in full for x in ("must be based in vietnam", "must reside in vietnam", "vietnamese residents only", "right to work in vietnam")):
-        return True, "Explicitly accepts/requires candidates based in Vietnam."
+    loc = _text(job.get("location"))
+    desc = _text(job.get("description"))
+    title = _text(job.get("title"))
+    if any(re.search(p, loc + " " + title) for p in DENY):
+        return False, "Excluded: role is restricted to another country."
     if any(x in loc for x in VN):
-        return True, "Job location is Vietnam."
-    is_remote = any(x in full for x in REMOTE)
-    if is_remote and any(x in full for x in GLOBAL):
-        return True, "Remote role explicitly open worldwide / all locations."
-    if is_remote and any(x in full for x in ASIA):
-        return True, "Remote role covers Asia / APAC, including Vietnam."
-    if is_remote and any(x in full for x in VN):
-        return True, "Remote role explicitly mentions Vietnam."
-    return False, "Vietnam eligibility not explicit; generic remote is excluded."
+        return True, "Eligible: job location is Vietnam."
+    remote = any(x in loc for x in REMOTE)
+    if not remote and not any(x in loc for x in ASIA_LOCATIONS + GLOBAL_LOCATIONS):
+        return False, "Excluded: job location is outside Vietnam or not specified."
+    if any(x in loc for x in ASIA_LOCATIONS):
+        return True, "Eligible: location explicitly includes Asia / APAC."
+    if any(x in loc for x in GLOBAL_LOCATIONS):
+        return True, "Eligible: location explicitly allows worldwide / any location."
+    if remote and any(re.search(p, desc[:6000]) for p in GLOBAL_EXPLICIT):
+        return True, "Eligible: employer explicitly states it hires worldwide."
+    if remote and any(x in desc[:6000] for x in ("remote in vietnam", "based in vietnam", "candidates in vietnam", "applicants in vietnam", "vietnam is an eligible location")):
+        return True, "Eligible: description explicitly includes Vietnam-based candidates."
+    return False, "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope."
