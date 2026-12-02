@@ -2,6 +2,7 @@ from __future__ import annotations
 import asyncio
 import json
 import re
+from datetime import datetime, timezone
 from html import unescape
 from urllib.parse import urljoin
 import httpx
@@ -39,7 +40,7 @@ def _normalise(item, *, company, source, title, location, description, url, job_
         "description": _plain(description),
         "url": url or item.get("careers_url", ""),
         "source": source + " · " + company,
-        "posted_at": posted_at or "",
+        "posted_at": datetime.fromtimestamp(posted_at / 1000, timezone.utc).isoformat() if isinstance(posted_at, (int, float)) else (posted_at or ""),
         "tags": [_plain(employment_type)] if employment_type else [],
         "salary": _plain(salary),
         "work_arrangement": "remote" if remote else "unspecified",
