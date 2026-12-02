@@ -105,24 +105,72 @@ async def _smartrecruiters(client, item):
             break
     return jobs
 
+def _find_facet_value(value, parent_parameter=""):
+    if isinstance(value, list):
+        for child in value:
+            found = _find_facet_value(child, parent_parameter)
+            if found:
+                return found
+    elif isinstance(value, dict):
+        parameter = value.get("facetParameter") or value.get("parameter") or parent_parameter
+        label = str(value.get("descriptor") or value.get("label") or value.get("name") or value.get("value") or "").strip().lower()
+        identifier = value.get("id") or value.get("value")
+        if parameter and identifier and label in ("vietnam", "viet nam"):
+            return parameter, str(identifier)
+        for key, child in value.items():
+            if isinstance(child, (dict, list)):
+                found = _find_facet_value(child, parameter)
+                if found:
+                    return found
+    return None
+
 async def _workday(client, item):
     company, tenant, cluster, site = item["company"], item["tenant"], item.get("cluster", "wd5"), item["site"]
     base = f"https://{tenant}.{cluster}.myworkdayjobs.com"
-    url = f"{base}/wday/cxs/{tenant}/{site}/jobs"
+    api_base = f"{base}/wday/cxs/{tenant}/{site}"
+    list_url = f"{api_base}/jobs"
+    first_payload = {"appliedFacets": item.get("applied_facets", {}), "limit": 20, "offset": 0, "searchText": ""}
+    first = await _json(client, list_url, method="POST", payload=first_payload)
+    facets = first.get("facets", [])
+    vietnam_facet = _find_facet_value(facets)
+    if vietnam_facet and not first_payload["appliedFacets"]:
+        facet_name, facet_id = vietnam_facet
+        first_payload["appliedFacets"] = {facet_name: [facet_id]}
+        first = await _json(client, list_url, method="POST", payload=first_payload)
     jobs, offset, limit = [], 0, 20
+    total = int(first.get("total", 0) or 0)
+    page = first
     while True:
-        payload = {"appliedFacets": [], "limit": limit, "offset": offset, "searchText": ""}
-        data = await _json(client, url, method="POST", payload=payload)
-        rows = data.get("jobPostings", [])
+        rows = page.get("jobPostings", [])
         for x in rows:
             ext = x.get("externalPath") or ""
-            job_url = urljoin(f"{base}/{site}/", ext.lstrip("/"))
+            job_url = f"{base}/{site}{ext}" if ext.startswith("/") else f"{base}/{site}/{ext}"
             loc = x.get("locationsText") or x.get("location") or ""
-            jobs.append(_normalise(item, company=company, source="Workday", title=x.get("title"), location=loc, description=" ".join(x.get("bulletFields") or []), url=job_url, job_id=x.get("bulletFields", [""])[0] if False else ext, posted_at=x.get("postedOn"), employment_type=x.get("timeType")))
+            requisition = (x.get("bulletFields") or [""])[0]
+            description = " ".join(x.get("bulletFields") or [])
+            jobs.append(_normalise(item, company=company, source="Workday", title=x.get("title"), location=loc, description=description, url=job_url, job_id=requisition or ext, posted_at=x.get("postedOn"), employment_type=x.get("timeType")))
         offset += len(rows)
-        total = int(data.get("total", 0) or 0)
         if not rows or offset >= total or offset >= 2000:
             break
+        await asyncio.sleep(0.5)
+        payload = dict(first_payload, offset=offset)
+        page = await _json(client, list_url, method="POST", payload=payload)
+    # Fetch detailed descriptions only for Vietnam-filtered results to improve relevance scoring.
+    if vietnam_facet or item.get("applied_facets"):
+        for job in jobs:
+            external_path = next((x.get("externalPath") for x in first.get("jobPostings", []) if str(x.get("bulletFields", [""])[0]) == str(job["id"])), "")
+            if not external_path:
+                continue
+            await asyncio.sleep(0.35)
+            detail = await _json(client, f"{api_base}{external_path}")
+            info = detail.get("jobPostingInfo", {})
+            if info:
+                job["description"] = _plain(info.get("jobDescription") or job["description"])
+                job["location"] = _plain(info.get("location") or job["location"])
+                job["posted_at"] = info.get("startDate") or job["posted_at"]
+                job["salary"] = _plain(info.get("compensation") or job["salary"])
+                if info.get("externalUrl"):
+                    job["url"] = info["externalUrl"]
     return jobs
 
 async def _career_page(client, item):
