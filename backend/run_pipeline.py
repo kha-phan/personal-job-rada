@@ -44,10 +44,14 @@ async def main():
     jobs={}; errors=[]; raw_counts={}; eligible_counts={}; excluded_counts={}; excluded_reasons={}
     for name,result,error in results:
         if error:
-            errors.append(error); raw_counts[name]=eligible_counts[name]=excluded_counts[name]=0; continue
-        if name=="Company boards":
-            raw_jobs,board_errors=result; errors.extend(board_errors)
-        else: raw_jobs=result
+            errors.append(error)
+            raw_jobs=[]
+            if name=="Company boards": errors.append("Company boards source unavailable; continuing with other feeds.")
+        elif name=="Company boards":
+            raw_jobs,board_errors=result
+            errors.extend(board_errors)
+        else:
+            raw_jobs=result
         raw_counts[name]=len(raw_jobs); eligible_counts[name]=excluded_counts[name]=0
         for raw in raw_jobs:
             job=normalize(raw,name)
