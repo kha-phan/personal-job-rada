@@ -10,87 +10,66 @@ from backend.sources.arbeitnow import fetch_jobs as fetch_arbeitnow
 from backend.sources.himalayas import fetch_jobs as fetch_himalayas
 from backend.sources.company_boards import fetch_company_jobs
 from backend.processors.matcher import score_job
-
+from backend.processors.eligibility import assess_vietnam_eligibility
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"frontend"/"public"/"data"
-
-def normalize(raw, source, company_name=None):
+def normalize(raw,source,company_name=None):
     job=dict(raw)
-    if source == "RemoteOK":
-        job["title"] = job.get("position") or job.get("title") or ""
-        job["company"] = job.get("company") or company_name or "Company not listed"
-        job["location"] = job.get("location") or "Remote (eligibility not specified)"
-        job["posted_at"] = job.get("date") or job.get("posted_at") or ""
-        job["salary"] = job.get("salary") or ""
-        job["url"] = job.get("url") or ""
-        job["id"] = "remoteok-" + str(job.get("id") or job["url"])
+    if source=="RemoteOK":
+        job["title"]=job.get("position") or job.get("title") or ""
+        job["company"]=job.get("company") or company_name or "Company not listed"
+        job["location"]=job.get("location") or "Remote (eligibility not specified)"
+        job["posted_at"]=job.get("date") or job.get("posted_at") or ""
+        job["id"]="remoteok-"+str(job.get("id") or job.get("url") or "")
     else:
-        job["id"] = str(job.get("id") or job.get("url") or "")
-        job["title"] = job.get("title") or ""
-        job["company"] = job.get("company") or company_name or "Company not listed"
-        job["location"] = job.get("location") or "Location not specified"
-        job["posted_at"] = job.get("posted_at") or job.get("created_at") or ""
-        job["salary"] = job.get("salary") or ""
-    job["source"] = job.get("source") or source
-    job["description"] = re.sub(r"<[^>]+>", " ", job.get("description") or "")
-    job["url"] = job.get("url") or ""
-    job["tags"] = job.get("tags") or []
+        job["id"]=str(job.get("id") or job.get("url") or "")
+        job["title"]=job.get("title") or ""
+        job["company"]=job.get("company") or company_name or "Company not listed"
+        job["location"]=job.get("location") or "Location not specified"
+        job["posted_at"]=job.get("posted_at") or job.get("created_at") or ""
+    job["source"]=job.get("source") or source
+    job["description"]=re.sub(r"<[^>]+>"," ",job.get("description") or "")
+    job["url"]=job.get("url") or ""; job["tags"]=job.get("tags") or []; job["salary"]=job.get("salary") or ""
     return job
-
-async def safe_call(name, awaitable):
-    try:
-        return name, await awaitable, None
-    except Exception as exc:
-        return name, [], f"{name}: {type(exc).__name__}: {exc}"
-
+async def safe_call(name,awaitable):
+    try: return name,await awaitable,None
+    except Exception as exc: return name,[],f"{name}: {type(exc).__name__}: {exc}"
 async def main():
     profile=yaml.safe_load((ROOT/"backend/config/profile.yaml").read_text())["candidate"]
-    company_cfg=yaml.safe_load((ROOT/"backend/config/companies.yaml").read_text()) or {}
-    calls=[
-        safe_call("RemoteOK", fetch_remoteok()),
-        safe_call("We Work Remotely", asyncio.to_thread(fetch_wwr)),
-        safe_call("Remotive", fetch_remotive()),
-        safe_call("Arbeitnow", fetch_arbeitnow()),
-        safe_call("Himalayas", fetch_himalayas()),
-        safe_call("Company boards", fetch_company_jobs(company_cfg))
-    ]
-    results=await asyncio.gather(*calls)
-    jobs={}; errors=[]; counts={}
-    for name, result, error in results:
+    cfg=yaml.safe_load((ROOT/"backend/config/companies.yaml").read_text()) or {}
+    results=await asyncio.gather(
+      safe_call("RemoteOK",fetch_remoteok()),safe_call("We Work Remotely",asyncio.to_thread(fetch_wwr)),
+      safe_call("Remotive",fetch_remotive()),safe_call("Arbeitnow",fetch_arbeitnow()),
+      safe_call("Himalayas",fetch_himalayas()),safe_call("Company boards",fetch_company_jobs(cfg)))
+    jobs={}; errors=[]; raw_counts={}; eligible_counts={}; excluded_counts={}; excluded_reasons={}
+    for name,result,error in results:
         if error:
-            errors.append(error); counts[name]=0; continue
-        if name == "Company boards":
-            raw_jobs, board_errors = result
-            errors.extend(board_errors)
-        else:
-            raw_jobs=result
-        counts[name]=0
+            errors.append(error); raw_counts[name]=eligible_counts[name]=excluded_counts[name]=0; continue
+        if name=="Company boards":
+            raw_jobs,board_errors=result; errors.extend(board_errors)
+        else: raw_jobs=result
+        raw_counts[name]=len(raw_jobs); eligible_counts[name]=excluded_counts[name]=0
         for raw in raw_jobs:
-            job=normalize(raw, name)
-            if not job["url"] or not job["title"]:
+            job=normalize(raw,name)
+            if not job["url"] or not job["title"]: continue
+            eligible,reason=assess_vietnam_eligibility(job)
+            if not eligible:
+                excluded_counts[name]+=1
+                excluded_reasons[reason]=excluded_reasons.get(reason,0)+1
                 continue
+            eligible_counts[name]+=1
             key=job["url"].split("?")[0].rstrip("/").lower()
             if key in jobs:
-                existing=jobs[key]
-                existing["sources"]=sorted(set(existing.get("sources", [existing.get("source")])) | {name})
-                if len(job.get("description", "")) > len(existing.get("description", "")):
-                    existing["description"]=job["description"]
+                jobs[key]["sources"]=sorted(set(jobs[key].get("sources",[jobs[key]["source"]]))|{name})
+                if len(job["description"])>len(jobs[key]["description"]): jobs[key]["description"]=job["description"]
                 continue
-            score,reasons,gaps,breakdown=score_job(job, profile)
-            job.update({"score":score,"match_reasons":reasons,"skill_gaps":gaps,"score_breakdown":breakdown,"sources":[name]})
+            score,reasons,gaps,breakdown=score_job(job,profile)
+            job.update({"score":score,"match_reasons":reasons,"skill_gaps":gaps,"score_breakdown":breakdown,"sources":[name],"vietnam_eligible":True,"eligibility_reason":reason})
             jobs[key]=job
-            counts[name]+=1
-    ordered=sorted(jobs.values(), key=lambda x:(x.get("score",0), x.get("posted_at") or ""), reverse=True)
-    OUT.mkdir(parents=True, exist_ok=True)
-    (OUT/"jobs.json").write_text(json.dumps(ordered, ensure_ascii=False, indent=2))
-    (OUT/"metadata.json").write_text(json.dumps({
-        "updated_at":datetime.now(timezone.utc).isoformat(),
-        "job_count":len(ordered), "source_counts":counts,
-        "sources":[name for name,count in counts.items() if count>0], "errors":errors
-    }, ensure_ascii=False, indent=2))
-    print(f"Wrote {len(ordered)} unique jobs; errors={len(errors)}; sources={counts}")
-    if not ordered:
-        raise RuntimeError("No jobs were collected from any source; refusing to publish an empty feed.")
-
-if __name__=="__main__":
-    asyncio.run(main())
+    ordered=sorted(jobs.values(),key=lambda j:(j.get("score",0),j.get("posted_at") or ""),reverse=True)
+    OUT.mkdir(parents=True,exist_ok=True)
+    (OUT/"jobs.json").write_text(json.dumps(ordered,ensure_ascii=False,indent=2))
+    (OUT/"metadata.json").write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"job_count":len(ordered),"raw_source_counts":raw_counts,"source_counts":eligible_counts,"excluded_source_counts":excluded_counts,"excluded_reason_counts":excluded_reasons,"sources":[k for k,v in eligible_counts.items() if v],"eligibility_policy":"Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.","errors":errors},ensure_ascii=False,indent=2))
+    print("Published",len(ordered),"Vietnam-eligible jobs; excluded",sum(excluded_counts.values()))
+    if not ordered: raise RuntimeError("No explicitly Vietnam-eligible jobs found; do not publish an empty feed.")
+if __name__=="__main__": asyncio.run(main())
