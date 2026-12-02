@@ -1,0 +1,218 @@
+[
+  {
+    "id": "company-1",
+    "name": "Axon Enterprise",
+    "sector": "Public safety technology",
+    "careers_url": "https://www.axon.com/careers",
+    "locations": "Global / Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-2",
+    "name": "Techcombank",
+    "sector": "Banking technology",
+    "careers_url": "https://techcombankjobs.com/",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-3",
+    "name": "Grab Vietnam",
+    "sector": "Superapp & platform",
+    "careers_url": "https://www.grab.careers/en/vietnam-openings/",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-4",
+    "name": "NAB Innovation Centre Vietnam",
+    "sector": "Banking technology",
+    "careers_url": "https://www.nab.com.au/about-us/careers/nabvietnam",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-5",
+    "name": "NVIDIA Vietnam",
+    "sector": "AI & accelerated computing",
+    "careers_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-6",
+    "name": "Qualcomm Vietnam",
+    "sector": "Semiconductor & AI",
+    "careers_url": "https://www.qualcomm.com/company/careers",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-7",
+    "name": "Amazon Web Services",
+    "sector": "Cloud computing",
+    "careers_url": "https://www.amazon.jobs/en/search?country=VNM&base_query=",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-8",
+    "name": "McKinsey & Company",
+    "sector": "Consulting & technology",
+    "careers_url": "https://www.mckinsey.com/careers/search-jobs?countries=Vietnam",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-9",
+    "name": "Microsoft Vietnam",
+    "sector": "Cloud & enterprise software",
+    "careers_url": "https://careers.microsoft.com/v2/global/en/search?lc=Vietnam",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-10",
+    "name": "SAP Vietnam",
+    "sector": "Enterprise software",
+    "careers_url": "https://jobs.sap.com/en/jobs/?location=Vietnam",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-11",
+    "name": "VPBank",
+    "sector": "Digital banking",
+    "careers_url": "https://tuyendung.vpbank.com.vn/",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-12",
+    "name": "Marvell Technology",
+    "sector": "Semiconductor",
+    "careers_url": "https://www.marvell.com/company/careers.html",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-13",
+    "name": "NashTech",
+    "sector": "Software services",
+    "careers_url": "https://careers.nashtechglobal.com/jobs-finder/",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-14",
+    "name": "DXC Technology",
+    "sector": "IT services",
+    "careers_url": "https://careers.dxc.com/global/en",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-15",
+    "name": "KMS Technology",
+    "sector": "Product engineering",
+    "careers_url": "https://kms-technology.com/careers/",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-16",
+    "name": "Thoughtworks Vietnam",
+    "sector": "Software consultancy",
+    "careers_url": "https://www.thoughtworks.com/careers/vietnam",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-17",
+    "name": "VinSmart Future",
+    "sector": "Vingroup technology",
+    "careers_url": "https://vingroup.net/careers",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-18",
+    "name": "OPSWAT Vietnam",
+    "sector": "Cybersecurity",
+    "careers_url": "https://www.opswat.com/careers/open-positions",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-19",
+    "name": "Backbase Vietnam",
+    "sector": "Banking software",
+    "careers_url": "https://www.backbase.com/company/careers",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-20",
+    "name": "Galaxy FinX",
+    "sector": "Fintech",
+    "careers_url": "https://galaxyholdings.vn/tuyen-dung",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-21",
+    "name": "HCLTech Vietnam",
+    "sector": "IT services",
+    "careers_url": "https://www.hcltech.com/careers",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-22",
+    "name": "MoMo",
+    "sector": "Fintech & AI",
+    "careers_url": "https://momo.careers/",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-23",
+    "name": "VNG Corporation",
+    "sector": "Technology & AI cloud",
+    "careers_url": "https://career.vng.com.vn/",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-24",
+    "name": "Zalo",
+    "sector": "Messaging & AI",
+    "careers_url": "https://career.zalo.me/",
+    "locations": "Vietnam",
+    "source": "Official careers portal",
+    "feed_status": "careers_link_only"
+  }
+]
