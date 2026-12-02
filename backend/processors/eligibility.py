@@ -7,7 +7,7 @@ def _text(value):
         value = " ".join(str(x) for x in value)
     return re.sub(r"\s+", " ", unescape(re.sub(r"<[^>]+>", " ", str(value or "")))).strip().lower()
 
-VN = ("vietnam", "viet nam", "ho chi minh", "hanoi", "ha noi", "da nang", "danang")
+VN = ("vietnam", "viet nam", "vnm", "ho chi minh", "hanoi", "ha noi", "da nang", "danang")
 ASIA_LOCATIONS = ("asia", "apac", "asia pacific", "asia-pacific", "southeast asia", "south east asia")
 GLOBAL_LOCATIONS = ("worldwide", "global", "anywhere", "all locations", "all countries")
 REMOTE = ("remote", "work from home", "work remotely", "distributed")
@@ -51,7 +51,7 @@ def is_relevant_role(job):
     if any(word in title for word in ("interviewer", "accountant", "sales", "copywriter", "writer", "office assistant", "recruiter")):
         return False
     terms = (
-        "software engineer", "software developer", "backend", "back-end",
+        "software engineer", "software developer", "software development engineer", "solutions architect", "backend", "back-end",
         "python engineer", "python developer", "ai engineer", "machine learning engineer",
         "ml engineer", "platform engineer", "site reliability", " sre", "devops engineer",
         "infrastructure engineer", "data engineer", "full-stack engineer", "full stack engineer",
