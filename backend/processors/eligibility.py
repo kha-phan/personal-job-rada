@@ -51,7 +51,7 @@ def is_relevant_role(job):
     if any(word in title for word in ("interviewer", "accountant", "sales", "copywriter", "writer", "office assistant", "recruiter")):
         return False
     terms = (
-        "software engineer", "software developer", "software development engineer", "solutions architect", "backend", "back-end",
+        "software engineer", "software developer", "software development engineer", "backend", "back-end",
         "python engineer", "python developer", "ai engineer", "machine learning engineer",
         "ml engineer", "platform engineer", "site reliability", " sre", "devops engineer",
         "infrastructure engineer", "data engineer", "full-stack engineer", "full stack engineer",
