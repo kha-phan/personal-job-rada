@@ -73,7 +73,7 @@ async def main():
             score,reasons,gaps,breakdown=score_job(job,profile)
             job.update({"score":score,"match_reasons":reasons,"skill_gaps":gaps,"score_breakdown":breakdown,"sources":[name],"vietnam_eligible":True,"eligibility_reason":reason})
             jobs[key]=job
-    ordered=sorted(jobs.values(),key=lambda j:(j.get("score",0),j.get("posted_at") or ""),reverse=True)
+    ordered=sorted(jobs.values(),key=lambda j:(int(j.get("score") or 0),str(j.get("posted_at") or "")),reverse=True)
     OUT.mkdir(parents=True,exist_ok=True)
     (OUT/"jobs.json").write_text(json.dumps(ordered,ensure_ascii=False,indent=2))
     (OUT/"metadata.json").write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"job_count":len(ordered),"raw_source_counts":raw_counts,"source_counts":eligible_counts,"excluded_source_counts":excluded_counts,"excluded_reason_counts":excluded_reasons,"sources":[k for k,v in eligible_counts.items() if v],"eligibility_policy":"Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.","errors":errors},ensure_ascii=False,indent=2))
