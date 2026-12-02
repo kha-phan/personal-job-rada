@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-02T14:21:13.186760+00:00",
+  "updated_at": "2026-12-02T18:12:22.414707+00:00",
   "job_count": 4,
-  "official_job_count": 7,
-  "official_company_count": 2,
+  "official_job_count": 6,
+  "official_company_count": 1,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
     "Remotive": 16,
     "Arbeitnow": 300,
     "Himalayas": 20,
-    "Company boards": 514
+    "Company boards": 485
   },
   "source_counts": {
     "RemoteOK": 1,
@@ -17,7 +17,7 @@
     "Remotive": 3,
     "Arbeitnow": 0,
     "Himalayas": 0,
-    "Company boards": 7
+    "Company boards": 6
   },
   "excluded_source_counts": {
     "RemoteOK": 97,
@@ -25,7 +25,7 @@
     "Remotive": 8,
     "Arbeitnow": 300,
     "Himalayas": 20,
-    "Company boards": 457
+    "Company boards": 459
   },
   "excluded_role_counts": {
     "RemoteOK": 2,
@@ -33,25 +33,29 @@
     "Remotive": 5,
     "Arbeitnow": 0,
     "Himalayas": 0,
-    "Company boards": 50
+    "Company boards": 20
   },
   "excluded_reason_counts": {
-    "Excluded: job location is outside Vietnam or not specified.": 741,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 86,
-    "Excluded: role is restricted to another country.": 79
+    "Excluded: role is restricted to another country.": 78,
+    "Excluded: job location is outside Vietnam or not specified.": 734,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 96
   },
   "sources": [
     "RemoteOK",
     "Remotive"
   ],
   "official_source_counts": {
-    "Official company careers": 7
+    "Official company careers": 6
   },
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 465,
+      "jobs": 472,
       "sample": [
+        {
+          "title": "Account Executive, CEW",
+          "location": "Chicago, Illinois, United States"
+        },
         {
           "title": "Account Executive, CEW",
           "location": "Wisconsin-Remote"
@@ -61,20 +65,16 @@
           "location": "Ohio-Remote, United States"
         },
         {
-          "title": "Account Executive, CEW",
-          "location": "Chicago, Illinois, United States"
+          "title": "Account Executive, Corrections",
+          "location": "Columbia, South Carolina, United States"
         },
         {
           "title": "Account Executive, Corrections",
           "location": "New York, New York, United States"
-        },
-        {
-          "title": "Account Executive, Corrections",
-          "location": "Columbia, South Carolina, United States"
         }
       ],
       "eligible": 6,
-      "excluded_location": 452,
+      "excluded_location": 459,
       "excluded_role": 7
     },
     "Techcombank": {
@@ -102,33 +102,12 @@
       "excluded_role": 0
     },
     "NVIDIA Vietnam": {
-      "status": "ok",
-      "jobs": 36,
-      "sample": [
-        {
-          "title": "Senior Infrastructure Manufacture Engineer",
-          "location": "2 Locations"
-        },
-        {
-          "title": "Senior Product Engineer",
-          "location": "Vietnam, Hanoi"
-        },
-        {
-          "title": "Senior HR Business Partner",
-          "location": "Vietnam, Ho Chi Minh City"
-        },
-        {
-          "title": "Inventory Control Analyst",
-          "location": "Vietnam, Remote"
-        },
-        {
-          "title": "Inventory Control Analyst",
-          "location": "Vietnam, Remote"
-        }
-      ],
-      "eligible": 1,
-      "excluded_location": 5,
-      "excluded_role": 30
+      "status": "blocked",
+      "jobs": 0,
+      "error": "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "eligible": 0,
+      "excluded_location": 0,
+      "excluded_role": 0
     },
     "Qualcomm Vietnam": {
       "status": "no_structured_data",
@@ -200,9 +179,9 @@
       "excluded_role": 0
     },
     "Marvell Technology": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "Marvell Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.marvell.com/company/careers.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -240,9 +219,9 @@
       "excluded_role": 0
     },
     "VinSmart Future": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -306,11 +285,10 @@
   },
   "eligibility_policy": "Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.",
   "errors": [
+    "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "McKinsey & Company: ReadTimeout: ",
-    "Marvell Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.marvell.com/company/careers.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-    "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "OPSWAT Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.opswat.com/careers/open-positions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "Backbase Vietnam: HTTPStatusError: Client error '404 Not Found' for url 'https://www.backbase.com/company/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
     "Galaxy FinX: ConnectError: [Errno -5] No address associated with hostname",
