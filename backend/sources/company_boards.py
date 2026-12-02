@@ -124,6 +124,25 @@ def _find_facet_value(value, parent_parameter=""):
                     return found
     return None
 
+async def _amazon_jobs(client, item):
+    url = "https://www.amazon.jobs/en/search.json"
+    jobs, offset, limit = [], 0, 100
+    while True:
+        data = await _json(client, url, params={"base_query": "", "loc_query": "Vietnam", "country": "VNM", "offset": offset, "result_limit": limit, "sort": "recent"})
+        rows = data.get("jobs", [])
+        for x in rows:
+            path = x.get("job_path") or ""
+            if not path:
+                continue
+            description = " ".join(x.get(k) or "" for k in ("description", "basic_qualifications", "preferred_qualifications"))
+            jobs.append(_normalise(item, company=x.get("company_name") or item["company"], source="Amazon Jobs", title=x.get("title"), location=x.get("normalized_location") or x.get("location"), description=description, url=urljoin("https://www.amazon.jobs", path), job_id=x.get("id_icims") or x.get("id"), posted_at=x.get("posted_date"), employment_type=x.get("job_type") or "Full Time"))
+        offset += len(rows)
+        total = int(data.get("hits", 0) or 0)
+        if not rows or offset >= total or len(rows) < limit:
+            break
+        await asyncio.sleep(0.5)
+    return jobs
+
 async def _workday(client, item):
     company, tenant, cluster, site = item["company"], item["tenant"], item.get("cluster", "wd5"), item["site"]
     base = f"https://{tenant}.{cluster}.myworkdayjobs.com"
@@ -213,6 +232,8 @@ async def _fetch_one(client, item):
         return await _smartrecruiters(client, item)
     if source == "workday":
         return await _workday(client, item)
+    if source == "amazon_jobs":
+        return await _amazon_jobs(client, item)
     return await _career_page(client, item)
 
 async def fetch_company_jobs(config):
