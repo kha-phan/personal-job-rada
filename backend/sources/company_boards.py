@@ -178,13 +178,18 @@ async def _workday(client, item):
         await asyncio.sleep(0.5)
         payload = dict(first_payload, offset=offset)
         page = await _json(client, list_url, method="POST", payload=payload)
-    # Fetch detailed descriptions only for Vietnam-filtered results to improve relevance scoring.
-    if vietnam_facet or item.get("applied_facets"):
-        for job in jobs:
-            external_path = job.pop("_external_path", "")
-            if not external_path:
-                continue
-            await asyncio.sleep(0.35)
+    # Enrich only likely Vietnam software roles. A detail endpoint may rate-limit;
+    # keep the public list record rather than dropping the entire company feed.
+    for job in jobs:
+        external_path = job.pop("_external_path", "")
+        location_text = job.get("location", "").lower()
+        title_text = job.get("title", "").lower()
+        likely_vietnam = any(term in location_text for term in ("vietnam", "viet nam", "ho chi minh", "hanoi", "ha noi"))
+        likely_role = any(term in title_text for term in ("software", "backend", "python", "platform", "machine learning", "ai engineer", "data engineer"))
+        if not external_path or not likely_vietnam or not likely_role:
+            continue
+        await asyncio.sleep(1.0)
+        try:
             detail = await _json(client, f"{api_base}{external_path}")
             info = detail.get("jobPostingInfo", {})
             if info:
@@ -194,8 +199,9 @@ async def _workday(client, item):
                 job["salary"] = _plain(info.get("compensation") or job["salary"])
                 if info.get("externalUrl"):
                     job["url"] = info["externalUrl"]
-    for job in jobs:
-        job.pop("_external_path", None)
+        except httpx.HTTPStatusError:
+            # Keep list-level title/location/apply URL; do not bypass anti-bot controls.
+            continue
     return jobs
 
 async def _career_page(client, item):
