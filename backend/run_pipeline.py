@@ -41,7 +41,7 @@ async def main():
       safe_call("RemoteOK",fetch_remoteok()),safe_call("We Work Remotely",asyncio.to_thread(fetch_wwr)),
       safe_call("Remotive",fetch_remotive()),safe_call("Arbeitnow",fetch_arbeitnow()),
       safe_call("Himalayas",fetch_himalayas()),safe_call("Company boards",fetch_company_jobs(cfg)))
-    jobs={}; official_jobs={}; errors=[]; raw_counts={}; eligible_counts={}; excluded_counts={}; role_excluded_counts={}; excluded_reasons={}; official_excluded=0; official_statuses={}
+    jobs={}; official_jobs={}; errors=[]; raw_counts={}; eligible_counts={}; excluded_counts={}; role_excluded_counts={}; excluded_reasons={}; official_excluded=0; official_statuses={}; official_eligible_counts={}; official_role_excluded={}; official_location_excluded={}
     for name,result,error in results:
         if error:
             errors.append(error)
@@ -61,15 +61,21 @@ async def main():
             if not job["url"] or not job["title"]: continue
             eligible,reason=assess_vietnam_eligibility(job)
             if not eligible:
+                if name=="Company boards":
+                    official_location_excluded[job.get("company","Unknown")]=official_location_excluded.get(job.get("company","Unknown"),0)+1
                 excluded_counts[name]+=1
                 excluded_reasons[reason]=excluded_reasons.get(reason,0)+1
                 continue
             if not is_relevant_role(job):
+                if name=="Company boards":
+                    official_role_excluded[job.get("company","Unknown")]=official_role_excluded.get(job.get("company","Unknown"),0)+1
                 role_excluded_counts[name]+=1
                 continue
             eligible_counts[name]+=1
             key=job["url"].split("?")[0].rstrip("/").lower()
             if name=="Company boards":
+                company_key=job.get("company","Unknown")
+                official_eligible_counts[company_key]=official_eligible_counts.get(company_key,0)+1
                 if key in official_jobs: continue
                 score,reasons,gaps,breakdown=score_job(job,profile)
                 job.update({"score":score,"match_reasons":reasons,"skill_gaps":gaps,"score_breakdown":breakdown,"sources":[name],"vietnam_eligible":True,"eligibility_reason":reason,"job_type":"official"})
@@ -87,7 +93,7 @@ async def main():
     OUT.mkdir(parents=True,exist_ok=True)
     (OUT/"jobs.json").write_text(json.dumps(ordered,ensure_ascii=False,indent=2))
     (OUT/"official_jobs.json").write_text(json.dumps(official_ordered,ensure_ascii=False,indent=2))
-    (OUT/"metadata.json").write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"job_count":len(ordered),"official_job_count":len(official_ordered),"official_company_count":len({j.get("company") for j in official_ordered}),"raw_source_counts":raw_counts,"source_counts":eligible_counts,"excluded_source_counts":excluded_counts,"excluded_role_counts":role_excluded_counts,"excluded_reason_counts":excluded_reasons,"sources":[k for k,v in eligible_counts.items() if v and k!="Company boards"],"official_source_counts":{"Official company careers":len(official_ordered)},"official_company_status":official_statuses,"eligibility_policy":"Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.","errors":errors},ensure_ascii=False,indent=2))
+    (OUT/"metadata.json").write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"job_count":len(ordered),"official_job_count":len(official_ordered),"official_company_count":len({j.get("company") for j in official_ordered}),"raw_source_counts":raw_counts,"source_counts":eligible_counts,"excluded_source_counts":excluded_counts,"excluded_role_counts":role_excluded_counts,"excluded_reason_counts":excluded_reasons,"sources":[k for k,v in eligible_counts.items() if v and k!="Company boards"],"official_source_counts":{"Official company careers":len(official_ordered)},"official_company_status":{name:{**status,"eligible":official_eligible_counts.get(name,0),"excluded_location":official_location_excluded.get(name,0),"excluded_role":official_role_excluded.get(name,0)} for name,status in official_statuses.items()},"eligibility_policy":"Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.","errors":errors},ensure_ascii=False,indent=2))
     print("Published",len(ordered),"Vietnam-eligible relevant engineering jobs; excluded",sum(excluded_counts.values()),"location and",sum(role_excluded_counts.values()),"role mismatches")
     if not ordered: raise RuntimeError("No explicitly Vietnam-eligible jobs found; do not publish an empty feed.")
 if __name__=="__main__": asyncio.run(main())
