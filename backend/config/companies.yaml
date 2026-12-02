@@ -1,5 +1,73 @@
-# Optional company career boards. Add verified public board identifiers only.
-# Greenhouse: {source: greenhouse, board: "board-token", company: "Company"}
-# Lever:      {source: lever, site: "lever-site-slug", company: "Company"}
-# Ashby:      {source: ashby, board: "ashby-board-slug", company: "Company"}
-companies: []
+companies:
+  - company: "Axon Enterprise"
+    source: career_page
+    careers_url: "https://www.axon.com/careers"
+  - company: "Techcombank"
+    source: career_page
+    careers_url: "https://techcombankjobs.com/"
+  - company: "Grab Vietnam"
+    source: career_page
+    careers_url: "https://www.grab.careers/en/vietnam-openings/"
+  - company: "NAB Innovation Centre Vietnam"
+    source: career_page
+    careers_url: "https://www.nab.com.au/about-us/careers/nabvietnam"
+  - company: "NVIDIA Vietnam"
+    source: career_page
+    careers_url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
+  - company: "Qualcomm Vietnam"
+    source: career_page
+    careers_url: "https://www.qualcomm.com/company/careers"
+  - company: "Amazon Web Services"
+    source: career_page
+    careers_url: "https://www.amazon.jobs/en/search?country=VNM"
+  - company: "McKinsey & Company"
+    source: career_page
+    careers_url: "https://www.mckinsey.com/careers/search-jobs?countries=Vietnam"
+  - company: "Microsoft Vietnam"
+    source: career_page
+    careers_url: "https://careers.microsoft.com/v2/global/en/search?lc=Vietnam"
+  - company: "SAP Vietnam"
+    source: career_page
+    careers_url: "https://jobs.sap.com/en/jobs/?location=Vietnam"
+  - company: "VPBank"
+    source: career_page
+    careers_url: "https://tuyendung.vpbank.com.vn/"
+  - company: "Marvell Technology"
+    source: career_page
+    careers_url: "https://www.marvell.com/company/careers.html"
+  - company: "NashTech"
+    source: career_page
+    careers_url: "https://careers.nashtechglobal.com/jobs-finder/"
+  - company: "DXC Technology"
+    source: career_page
+    careers_url: "https://careers.dxc.com/global/en"
+  - company: "KMS Technology"
+    source: career_page
+    careers_url: "https://kms-technology.com/careers/"
+  - company: "Thoughtworks Vietnam"
+    source: career_page
+    careers_url: "https://www.thoughtworks.com/careers/vietnam"
+  - company: "VinSmart Future"
+    source: career_page
+    careers_url: "https://vingroup.net/careers"
+  - company: "OPSWAT Vietnam"
+    source: career_page
+    careers_url: "https://www.opswat.com/careers/open-positions"
+  - company: "Backbase Vietnam"
+    source: career_page
+    careers_url: "https://www.backbase.com/company/careers"
+  - company: "Galaxy FinX"
+    source: career_page
+    careers_url: "https://galaxyholdings.vn/tuyen-dung"
+  - company: "HCLTech Vietnam"
+    source: career_page
+    careers_url: "https://www.hcltech.com/careers"
+  - company: "MoMo"
+    source: career_page
+    careers_url: "https://momo.careers/"
+  - company: "VNG Corporation"
+    source: career_page
+    careers_url: "https://career.vng.com.vn/"
+  - company: "Zalo"
+    source: career_page
+    careers_url: "https://career.zalo.me/"
