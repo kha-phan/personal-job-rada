@@ -48,9 +48,27 @@ def _normalise(item, *, company, source, title, location, description, url, job_
     }
 
 async def _json(client, url, *, params=None, method="GET", payload=None):
-    response = await client.request(method, url, params=params, json=payload)
-    response.raise_for_status()
-    return response.json()
+    last = None
+    for attempt in range(4):
+        try:
+            response = await client.request(method, url, params=params, json=payload)
+            if response.status_code == 429 or response.status_code in (500, 502, 503, 504):
+                delay = min(2 ** attempt, 12)
+                retry_after = response.headers.get("Retry-After")
+                if retry_after and retry_after.isdigit():
+                    delay = min(int(retry_after), 20)
+                await asyncio.sleep(delay)
+                last = httpx.HTTPStatusError(f"Retryable HTTP {response.status_code}", request=response.request, response=response)
+                continue
+            response.raise_for_status()
+            return response.json()
+        except (httpx.TimeoutException, httpx.TransportError) as exc:
+            last = exc
+            if attempt < 3:
+                await asyncio.sleep(min(2 ** attempt, 12))
+    if last:
+        raise last
+    raise RuntimeError("ATS request failed without a response")
 
 async def _greenhouse(client, item):
     company, board = item["company"], item["board"]
@@ -147,8 +165,12 @@ async def _fetch_one(client, item):
 
 async def fetch_company_jobs(config):
     limits = httpx.Limits(max_connections=8, max_keepalive_connections=4)
+    semaphore = asyncio.Semaphore(2)
     async with httpx.AsyncClient(timeout=TIMEOUT, headers=HEADERS, follow_redirects=True, limits=limits) as client:
-        tasks = [(item["company"], _fetch_one(client, item)) for item in config.get("companies", [])]
+        async def limited(item):
+            async with semaphore:
+                return await _fetch_one(client, item)
+        tasks = [(item["company"], limited(item)) for item in config.get("companies", [])]
         results = await asyncio.gather(*(task for _, task in tasks), return_exceptions=True)
     jobs, errors, statuses = [], [], {}
     for (company, _), result in zip(tasks, results):
@@ -158,5 +180,7 @@ async def fetch_company_jobs(config):
             statuses[company] = {"status": "error", "jobs": 0, "error": message}
         else:
             jobs.extend(result)
-            statuses[company] = {"status": "ok" if result else "no_openings", "jobs": len(result), "sample": [{"title": x.get("title", ""), "location": x.get("location", "")} for x in result[:5]]}
+            source = next((x.get("source", "career_page").lower() for x in config.get("companies", []) if x.get("company") == company), "career_page")
+            empty_status = "no_structured_data" if source == "career_page" else "no_openings"
+            statuses[company] = {"status": "ok" if result else empty_status, "jobs": len(result), "sample": [{"title": x.get("title", ""), "location": x.get("location", "")} for x in result[:5]]}
     return jobs, errors, statuses
