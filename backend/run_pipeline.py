@@ -48,8 +48,11 @@ async def main():
             raw_jobs=[]
             if name=="Company boards": errors.append("Company boards source unavailable; continuing with other feeds.")
         elif name=="Company boards":
-            raw_jobs,board_errors=result
-            errors.extend(board_errors)
+            if isinstance(result, tuple):
+                raw_jobs,board_errors=result
+                errors.extend(board_errors)
+            else:
+                raw_jobs=result
         else:
             raw_jobs=result
         raw_counts[name]=len(raw_jobs); eligible_counts[name]=excluded_counts[name]=0
