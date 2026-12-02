@@ -10,7 +10,7 @@ from backend.sources.arbeitnow import fetch_jobs as fetch_arbeitnow
 from backend.sources.himalayas import fetch_jobs as fetch_himalayas
 from backend.sources.company_boards import fetch_company_jobs
 from backend.processors.matcher import score_job
-from backend.processors.eligibility import assess_vietnam_eligibility
+from backend.processors.eligibility import assess_vietnam_eligibility, is_relevant_role
 ROOT=Path(__file__).resolve().parents[1]
 OUT=ROOT/"frontend"/"public"/"data"
 def normalize(raw,source,company_name=None):
@@ -41,7 +41,7 @@ async def main():
       safe_call("RemoteOK",fetch_remoteok()),safe_call("We Work Remotely",asyncio.to_thread(fetch_wwr)),
       safe_call("Remotive",fetch_remotive()),safe_call("Arbeitnow",fetch_arbeitnow()),
       safe_call("Himalayas",fetch_himalayas()),safe_call("Company boards",fetch_company_jobs(cfg)))
-    jobs={}; errors=[]; raw_counts={}; eligible_counts={}; excluded_counts={}; excluded_reasons={}
+    jobs={}; errors=[]; raw_counts={}; eligible_counts={}; excluded_counts={}; role_excluded_counts={}; excluded_reasons={}
     for name,result,error in results:
         if error:
             errors.append(error)
@@ -55,7 +55,7 @@ async def main():
                 raw_jobs=result
         else:
             raw_jobs=result
-        raw_counts[name]=len(raw_jobs); eligible_counts[name]=excluded_counts[name]=0
+        raw_counts[name]=len(raw_jobs); eligible_counts[name]=excluded_counts[name]=role_excluded_counts[name]=0
         for raw in raw_jobs:
             job=normalize(raw,name)
             if not job["url"] or not job["title"]: continue
@@ -63,6 +63,9 @@ async def main():
             if not eligible:
                 excluded_counts[name]+=1
                 excluded_reasons[reason]=excluded_reasons.get(reason,0)+1
+                continue
+            if not is_relevant_role(job):
+                role_excluded_counts[name]+=1
                 continue
             eligible_counts[name]+=1
             key=job["url"].split("?")[0].rstrip("/").lower()
@@ -76,7 +79,7 @@ async def main():
     ordered=sorted(jobs.values(),key=lambda j:(int(j.get("score") or 0),str(j.get("posted_at") or "")),reverse=True)
     OUT.mkdir(parents=True,exist_ok=True)
     (OUT/"jobs.json").write_text(json.dumps(ordered,ensure_ascii=False,indent=2))
-    (OUT/"metadata.json").write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"job_count":len(ordered),"raw_source_counts":raw_counts,"source_counts":eligible_counts,"excluded_source_counts":excluded_counts,"excluded_reason_counts":excluded_reasons,"sources":[k for k,v in eligible_counts.items() if v],"eligibility_policy":"Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.","errors":errors},ensure_ascii=False,indent=2))
-    print("Published",len(ordered),"Vietnam-eligible jobs; excluded",sum(excluded_counts.values()))
+    (OUT/"metadata.json").write_text(json.dumps({"updated_at":datetime.now(timezone.utc).isoformat(),"job_count":len(ordered),"raw_source_counts":raw_counts,"source_counts":eligible_counts,"excluded_source_counts":excluded_counts,"excluded_role_counts":role_excluded_counts,"excluded_reason_counts":excluded_reasons,"sources":[k for k,v in eligible_counts.items() if v],"eligibility_policy":"Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.","errors":errors},ensure_ascii=False,indent=2))
+    print("Published",len(ordered),"Vietnam-eligible relevant engineering jobs; excluded",sum(excluded_counts.values()),"location and",sum(role_excluded_counts.values()),"role mismatches")
     if not ordered: raise RuntimeError("No explicitly Vietnam-eligible jobs found; do not publish an empty feed.")
 if __name__=="__main__": asyncio.run(main())
