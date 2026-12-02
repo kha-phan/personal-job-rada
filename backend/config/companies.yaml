@@ -22,8 +22,8 @@ companies:
     source: career_page
     careers_url: "https://www.qualcomm.com/company/careers"
   - company: "Amazon Web Services"
-    source: career_page
-    careers_url: "https://www.amazon.jobs/en/search?country=VNM"
+    source: amazon_jobs
+    careers_url: "https://www.amazon.jobs/en/search?country=VNM&loc_query=Vietnam"
   - company: "McKinsey & Company"
     source: career_page
     careers_url: "https://www.mckinsey.com/careers/search-jobs?countries=Vietnam"
