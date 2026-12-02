@@ -33,7 +33,7 @@ async def _career_page(client: httpx.AsyncClient, item: dict):
     response=await client.get(url)
     response.raise_for_status()
     html=response.text
-    scripts=re.findall(r"<script[^>]+type=[\'\"]application/ld\\+json[\'\"][^>]*>(.*?)</script>",html,re.I|re.S)
+    scripts=re.findall(r"<script[^>]+type=[\'\"]application/ld\+json[\'\"][^>]*>(.*?)</script>",html,re.I|re.S)
     postings=[]
     for script in scripts:
         try: postings.extend(_jobposting_objects(json.loads(script.strip())))
