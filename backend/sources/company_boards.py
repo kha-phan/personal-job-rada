@@ -158,5 +158,5 @@ async def fetch_company_jobs(config):
             statuses[company] = {"status": "error", "jobs": 0, "error": message}
         else:
             jobs.extend(result)
-            statuses[company] = {"status": "ok" if result else "no_openings", "jobs": len(result)}
+            statuses[company] = {"status": "ok" if result else "no_openings", "jobs": len(result), "sample": [{"title": x.get("title", ""), "location": x.get("location", "")} for x in result[:5]]}
     return jobs, errors, statuses
