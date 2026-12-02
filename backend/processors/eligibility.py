@@ -5,7 +5,7 @@ from html import unescape
 def _text(value):
     if isinstance(value, (list, tuple)):
         value = " ".join(str(x) for x in value)
-    return re.sub(r"\\s+", " ", unescape(re.sub(r"<[^>]+>", " ", str(value or "")))).strip().lower()
+    return re.sub(r"\s+, " ", unescape(re.sub(r"<[^>]+>", " ", str(value or "")))).strip().lower()
 
 VN = ("vietnam", "viet nam", "ho chi minh", "hanoi", "ha noi", "da nang", "danang")
 ASIA_LOCATIONS = ("asia", "apac", "asia pacific", "asia-pacific", "southeast asia", "south east asia")
