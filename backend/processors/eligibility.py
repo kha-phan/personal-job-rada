@@ -15,6 +15,7 @@ DENY = (
  r"must be authorized to work in (?:the )?(?:us|usa|united states|canada|uk|united kingdom)"
 )
 def assess_vietnam_eligibility(job):
+    # Conservative by design: never treat unspecified remote as Vietnam-eligible.
     loc, desc = _text(job.get("location")), _text(job.get("description"))
     full = " ".join((loc, desc[:12000]))
     if any(re.search(p, full) for p in DENY):
