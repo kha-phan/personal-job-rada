@@ -1,6 +1,8 @@
 {
-  "updated_at": "2026-12-02T13:57:12.733997+00:00",
+  "updated_at": "2026-12-02T14:01:03.855767+00:00",
   "job_count": 4,
+  "official_job_count": 0,
+  "official_company_count": 0,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
@@ -34,14 +36,26 @@
     "Company boards": 0
   },
   "excluded_reason_counts": {
+    "Excluded: job location is outside Vietnam or not specified.": 331,
     "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 39,
-    "Excluded: role is restricted to another country.": 80,
-    "Excluded: job location is outside Vietnam or not specified.": 330
+    "Excluded: role is restricted to another country.": 79
   },
   "sources": [
     "RemoteOK",
     "Remotive"
   ],
+  "official_source_counts": {
+    "Official company careers": 0
+  },
   "eligibility_policy": "Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.",
-  "errors": []
+  "errors": [
+    "Axon Enterprise: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.axon.com/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+    "McKinsey & Company: ReadTimeout: ",
+    "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "Backbase Vietnam: HTTPStatusError: Client error '404 Not Found' for url 'https://www.backbase.com/company/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
+    "Galaxy FinX: ConnectError: [Errno -5] No address associated with hostname",
+    "Zalo: ConnectError: [Errno -2] Name or service not known"
+  ]
 }
