@@ -148,7 +148,9 @@ async def _workday(client, item):
             loc = x.get("locationsText") or x.get("location") or ""
             requisition = (x.get("bulletFields") or [""])[0]
             description = " ".join(x.get("bulletFields") or [])
-            jobs.append(_normalise(item, company=company, source="Workday", title=x.get("title"), location=loc, description=description, url=job_url, job_id=requisition or ext, posted_at=x.get("postedOn"), employment_type=x.get("timeType")))
+            job = _normalise(item, company=company, source="Workday", title=x.get("title"), location=loc, description=description, url=job_url, job_id=requisition or ext, posted_at=x.get("postedOn"), employment_type=x.get("timeType"))
+            job["_external_path"] = ext
+            jobs.append(job)
         offset += len(rows)
         if not rows or offset >= total or offset >= 2000:
             break
@@ -158,7 +160,7 @@ async def _workday(client, item):
     # Fetch detailed descriptions only for Vietnam-filtered results to improve relevance scoring.
     if vietnam_facet or item.get("applied_facets"):
         for job in jobs:
-            external_path = next((x.get("externalPath") for x in first.get("jobPostings", []) if str(x.get("bulletFields", [""])[0]) == str(job["id"])), "")
+            external_path = job.pop("_external_path", "")
             if not external_path:
                 continue
             await asyncio.sleep(0.35)
@@ -171,6 +173,8 @@ async def _workday(client, item):
                 job["salary"] = _plain(info.get("compensation") or job["salary"])
                 if info.get("externalUrl"):
                     job["url"] = info["externalUrl"]
+    for job in jobs:
+        job.pop("_external_path", None)
     return jobs
 
 async def _career_page(client, item):
