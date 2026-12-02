@@ -1,7 +1,8 @@
 companies:
   - company: "Axon Enterprise"
-    source: career_page
-    careers_url: "https://www.axon.com/careers"
+    source: greenhouse
+    board: axon
+    careers_url: "https://job-boards.greenhouse.io/axon"
   - company: "Techcombank"
     source: career_page
     careers_url: "https://techcombankjobs.com/"
@@ -12,7 +13,10 @@ companies:
     source: career_page
     careers_url: "https://www.nab.com.au/about-us/careers/nabvietnam"
   - company: "NVIDIA Vietnam"
-    source: career_page
+    source: workday
+    tenant: nvidia
+    cluster: wd5
+    site: NVIDIAExternalCareerSite
     careers_url: "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite"
   - company: "Qualcomm Vietnam"
     source: career_page
