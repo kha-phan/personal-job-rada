@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:15:14.823573+00:00",
+  "updated_at": "2026-12-02T14:16:39.364358+00:00",
   "job_count": 4,
   "official_job_count": 6,
   "official_company_count": 1,
@@ -9,7 +9,7 @@
     "Remotive": 16,
     "Arbeitnow": 300,
     "Himalayas": 20,
-    "Company boards": 465
+    "Company boards": 478
   },
   "source_counts": {
     "RemoteOK": 1,
@@ -25,7 +25,7 @@
     "Remotive": 8,
     "Arbeitnow": 300,
     "Himalayas": 20,
-    "Company boards": 452
+    "Company boards": 459
   },
   "excluded_role_counts": {
     "RemoteOK": 2,
@@ -33,10 +33,10 @@
     "Remotive": 5,
     "Arbeitnow": 0,
     "Himalayas": 0,
-    "Company boards": 7
+    "Company boards": 13
   },
   "excluded_reason_counts": {
-    "Excluded: job location is outside Vietnam or not specified.": 736,
+    "Excluded: job location is outside Vietnam or not specified.": 743,
     "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 86,
     "Excluded: role is restricted to another country.": 79
   },
@@ -118,9 +118,30 @@
       "excluded_role": 0
     },
     "Amazon Web Services": {
-      "status": "no_structured_data",
-      "jobs": 0,
-      "sample": [],
+      "status": "ok",
+      "jobs": 13,
+      "sample": [
+        {
+          "title": "Seller Supply Chain and Carrier PM, Global Selling Vietnam",
+          "location": "VNM"
+        },
+        {
+          "title": "Solutions Architect Manager, AI & Growth - ASEAN, ASEAN APO PSA Team",
+          "location": "VNM"
+        },
+        {
+          "title": "Manufacturing Test Engr Intern, Advanced Manufacturing Engineering",
+          "location": "Hanoi, VNM"
+        },
+        {
+          "title": "AI Solution Architect",
+          "location": "VNM"
+        },
+        {
+          "title": "Service Provider Network(SPN) Development Manager, Amazon Global Selling Southeast Asia",
+          "location": "VNM"
+        }
+      ],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
