@@ -5,8 +5,8 @@ type Meta={updated_at?:string;job_count?:number;raw_source_counts?:Record<string
 export default function App(){
  const [jobs,setJobs]=useState<Job[]>([]),[meta,setMeta]=useState<Meta>({}),[query,setQuery]=useState(""),[minScore,setMinScore]=useState(0),[onlySaved,setOnlySaved]=useState(false),[loading,setLoading]=useState(true),[error,setError]=useState("");
  const [saved,setSaved]=useState<string[]>(()=>{try{return JSON.parse(localStorage.getItem("radar-saved")||"[]")}catch{return[]}});
- useEffect(()=>{Promise.all([fetch("./data/jobs.json").then(r=>{if(!r.ok)throw Error("jobs.json unavailable");return r.json()}),fetch("./data/metadata.json").then(r=>{if(!r.ok)throw Error("metadata.json unavailable");return r.json()})]).then(([j,m])=>{setJobs(Array.isArray(j)?j:[]);setMeta(m||{})}).catch(e=>setError(String(e))).finally(()=>setLoading(false))},[]);
- useEffect(()=>{localStorage.setItem("radar-saved",JSON.stringify(saved))},[saved]);
+ useEffect(()=>{Promise.all([fetch(`${import.meta.env.BASE_URL}data/jobs.json`).then(r=>{if(!r.ok)throw Error("jobs.json unavailable");return r.json()}),fetch(`${import.meta.env.BASE_URL}data/metadata.json`).then(r=>{if(!r.ok)throw Error("metadata.json unavailable");return r.json()})]).then(([j,m])=>{setJobs(Array.isArray(j)?j:[]);setMeta(m||{})}).catch(e=>setError(String(e))).finally(()=>setLoading(false))},[]);
+ useEffect(()=>{try{localStorage.setItem("radar-saved",JSON.stringify(saved))}catch{/* Saved jobs remain available for this session if storage is blocked. */}},[saved]);
  const visible=useMemo(()=>jobs.filter(j=>(j.score||0)>=minScore).filter(j=>!onlySaved||saved.includes(j.id)).filter(j=>[j.title,j.company,j.location,j.description,j.source].join(" ").toLowerCase().includes(query.toLowerCase())).sort((a,b)=>b.score-a.score),[jobs,query,minScore,onlySaved,saved]);
  const raw=Object.values(meta.raw_source_counts||{}).reduce((a,b)=>a+b,0),excluded=Object.values(meta.excluded_source_counts||{}).reduce((a,b)=>a+b,0)+Object.values(meta.excluded_role_counts||{}).reduce((a,b)=>a+b,0);
  const updated=meta.updated_at?new Date(meta.updated_at).toLocaleString():"Not refreshed yet";
