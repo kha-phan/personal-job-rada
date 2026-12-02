@@ -45,3 +45,16 @@ def assess_vietnam_eligibility(job):
     if remote and any(x in desc[:6000] for x in ("remote in vietnam", "based in vietnam", "candidates in vietnam", "applicants in vietnam", "vietnam is an eligible location")):
         return True, "Eligible: description explicitly includes Vietnam-based candidates."
     return False, "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope."
+
+def is_relevant_role(job):
+    title = _text(job.get("title"))
+    if any(word in title for word in ("interviewer", "accountant", "sales", "copywriter", "writer", "office assistant", "recruiter")):
+        return False
+    terms = (
+        "software engineer", "software developer", "backend", "back-end",
+        "python engineer", "python developer", "ai engineer", "machine learning engineer",
+        "ml engineer", "platform engineer", "site reliability", " sre", "devops engineer",
+        "infrastructure engineer", "data engineer", "full-stack engineer", "full stack engineer",
+        "full-stack developer", "full stack developer", "api engineer"
+    )
+    return any(term in title for term in terms)
