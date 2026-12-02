@@ -214,6 +214,47 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "JR2026438",
+    "title": "Senior NPI Infrastructure Engineer",
+    "company": "NVIDIA Vietnam",
+    "location": "Vietnam, Remote",
+    "description": "JR2026438",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Remote/Senior-NPI-Infrastructure-Engineer_JR2026438",
+    "source": "Workday · NVIDIA Vietnam",
+    "posted_at": "Posted 30+ Days Ago",
+    "tags": [],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 35,
+    "match_reasons": [
+      "Senior/lead-level signal",
+      "Remote/location preference match"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "Django",
+      "Flask",
+      "REST",
+      "microservices",
+      "AWS",
+      "Lambda"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 5,
+      "seniority": 15,
+      "location": 15,
+      "domain": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "7336166003",
     "title": "Senior Backend Software Engineer II",
     "company": "Axon Enterprise",
@@ -250,92 +291,6 @@
       "seniority": 15,
       "location": 4,
       "domain": 8
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
-    "id": "10486995",
-    "title": "Solutions Architect, APJ Early Career Talent",
-    "company": "Amazon Web Services",
-    "location": "VNM",
-    "description": "*Position starts on January 2027. The solutions architects (SA) organization is a diverse team that focuses on helping customers build infrastructures and applications at scale using AWS solutions. We are passionate about technology and relish the chances to dive deep and wide within the AWS platform in our quest to delight customers. Are you a motivated technologist with a unique blend of curiosity, technical chops, and strong interpersonal skills? Do you want to help us build new things and evangelize use of AWS with customers? Do you enjoy being a guiding force, enabling customers to use best practices and design their applications and platforms for the cloud? As an Associate solutions architect, you will receive AWS technical training, immerse yourself in cloud computing concepts, have the opportunity to develop business acumen. If this sounds exciting to you - come build the future with us! #auta-sg #auta-asean #auta-apjc - Expected graduation in 2027 or graduated within the past 24 months. - Candidates must be able to legally work in Vietnam. - Excellent written and verbal Vietnamese and English communication skills. - Bachelor's degree or higher in Computer Science, Computer Engineering, or a related science/technical field, OR equivalent training, certifications, and/or experience. - Experience with at least one of the following programming languages: Java, Python, Ruby, Node.js, C#, C++, or other modern programming languages. - Experience with networking fundamentals, security, databases (relational and/or NoSQL), or operating systems (Unix, Linux, and/or Windows). - Experience implementing a cloud-based technology solution in a school project or while working for a company. - Experience with one or more of the following domains: Big Data, Analytics, Security, DevOps, Application Development, or Machine Learning Awareness of AWS or cloud computing. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
-    "url": "https://www.amazon.jobs/en/jobs/10486995/solutions-architect-apj-early-career-talent",
-    "source": "Amazon Jobs · Amazon Web Services",
-    "posted_at": "July 29, 2026",
-    "tags": [
-      "Full Time"
-    ],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 17,
-    "match_reasons": [
-      "Matched skills: Python, AWS",
-      "Relevant domain: cloud"
-    ],
-    "skill_gaps": [
-      "FastAPI",
-      "Django",
-      "Flask",
-      "REST",
-      "microservices",
-      "Lambda",
-      "SQS",
-      "SNS"
-    ],
-    "score_breakdown": {
-      "skills": 6,
-      "role": 5,
-      "seniority": 0,
-      "location": 4,
-      "domain": 2
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
-    "id": "10590847",
-    "title": "Solutions Architect Manager, AI & Growth - ASEAN, ASEAN APO PSA Team",
-    "company": "Amazon Web Services",
-    "location": "VNM",
-    "description": "Are you passionate about helping AI-driven consulting partners to scale across ASEAN using the cloud and AI services? We are looking for an experienced and technically strong people manager to lead our Partner Solutions Architect (PSA) teams within the ASEAN Partner Organization. This role owns the technical strategy, team development, and partner engagement for: • AI Partner PSAs: A team of Partner Solutions Architects who support AI/ML Consulting Partners to co-build solutions on AWS, co-sell through AWS Marketplace, and scale globally across AWS Regions. These partners are building next-generation AI applications leveraging Amazon Bedrock, SageMaker, and other AWS AI/ML services. • Growth Partner PSAs: A team of Partner Solutions Architects supporting AWS Growth Partners, driving technical enablement, solution design, and scale motions through the channel partners to accelerate Cloud and AI adoption across ASEAN markets. This is a highly visible, dual-charter leadership role that requires to cover ASEAN countries (Singapore, Indonesia, Thailand, Vietnam, Malaysia, Philippines) to engage directly with partners, lead executive briefings, and represent AWS at area and country events. Key job responsibilities Technical Strategy, Migration & Modernization & AI Enablement • Set the technical vision, Migration & Modernization and AI acceleration strategy across teams, identifying common enablement needs and opportunities for shared tooling, mechanisms, agentic tools and AI/ML reference architectures. • Stay current on AWS AI/ML services (Amazon Bedrock, SageMaker, Quick, Kiro etc.) and industry trends to inform partner technical guidance and co-build motions. • Build mechanisms to measure and improve partner technical outcomes including Migration & Modernization, AI competency and Managed Services certifications, validated AI solution designs, Marketplace listings, and customer wins. • Drive partner enablement programs for both AI Partners and Growth Partners, ensuring partners can effectively leverage generative AI, agentic tools, foundation models, and ML services in their solutions. • Establish technical bar-raising mechanisms to ensure partners deliver production-quality AI/ML solutions to end customers. Stakeholder & Partner Engagement • Serve as a senior technical voice to AI Partner and Growth Partner executives, building trusted advisor relationships at the CTO/VP Engineering level. • Represent partner technical needs internally, influencing AWS AI service teams, partner programs, and product roadmaps to better serve the ASEAN partner ecosystem. • Partner cross-functionally with Partner Development Managers (PDMs), Sales, Marketing, Training, and Professional Services to drive holistic partner success across the AI and distribution segments. • Present at partner events, executive briefings, AWS Summits, and industry forums across ASEAN to elevate AWS partner technical thought leadership in AI. • Cultivate relationships with AI Partner founders and Growth Partner technical leadership to drive co-innovation and joint go-to-market motions. People Management and Operational Excellence • Define and track team goals and performance metrics aligned to ASEAN Partner organizational priorities and business outcomes. • Recruit, hire, and retain top technical talent across ASEAN; build a diverse, inclusive, and high-performing team culture that spans multiple countries and cultures. • Establish scalable operating rhythms, reporting mechanisms, and continuous improvement practices across both team charters. • Manage resource allocation, capacity planning, and prioritization across AI Partner and Growth Partner engagement models. About the team The Partner Solutions Architecture (PSA) organization is the technical backbone of the AWS Partner community. PSAs work hands-on with AWS Partners to raise their technical bar, help them build differentiated solutions, and ensure customers receive world-class outcomes through the partner channel. The ASEAN Cloud and AI Acceleration team is at the forefront of driving AI adoption across Southeast Asia’s diverse and rapidly growing markets. This role offers a unique leadership opportunity: you will shape how AWS engages technically with both the fast-moving Partner segment (startups and ISVs building AI-first solutions) and the high-scale Growth Partner channel (distributors enabling downstream resellers). By leading across these two domains, you will develop cross-pollination strategies, identify common AI enablement patterns, and build mechanisms that amplify partner impact at scale. You will work closely with Partner Development Managers, AWS service teams, and regional leadership to ensure ASEAN partners are equipped to deliver AI solutions to customers. - 10+ years of enterprise IT application work that includes at least 2 years of hands-on software development or DevOps engineering experience - 2+ years of architecting/operating solutions built on any cloud service provider like Azure, AWS, GCP, OCI, etc. experience - 8+ years of technology solutions development and evangelising end-to-end technology roadmaps that guide IT transformations toward cloud computing experience - Bachelor's degree - Experience leading and growing teams of senior technology professionals, ideally in customer facing roles - Experience architecting, migrating, transforming or modernizing customer requirements to the cloud - Knowledge of cloud technology partner ecosystem and related products - Experience in a technical role within a sales organization Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner.",
-    "url": "https://www.amazon.jobs/en/jobs/10590847/solutions-architect-manager-ai-growth-asean-asean-apo-psa-team",
-    "source": "Amazon Jobs · Amazon Web Services",
-    "posted_at": "October 28, 2026",
-    "tags": [
-      "Full Time"
-    ],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 16,
-    "match_reasons": [
-      "Matched skills: AWS",
-      "Relevant domain: AI, cloud"
-    ],
-    "skill_gaps": [
-      "Python",
-      "FastAPI",
-      "Django",
-      "Flask",
-      "REST",
-      "microservices",
-      "Lambda",
-      "SQS"
-    ],
-    "score_breakdown": {
-      "skills": 3,
-      "role": 5,
-      "seniority": 0,
-      "location": 4,
-      "domain": 4
     },
     "sources": [
       "Company boards"
