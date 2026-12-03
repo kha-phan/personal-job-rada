@@ -43,17 +43,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # A user/config commit may land while the scanner is running. Rebase
-          # it before committing generated data so the bot never pushes stale main.
+          # Stage and commit generated files FIRST so the working tree is clean.
+          git add frontend/public/data
+          if git diff --cached --quiet; then
+            echo "No generated data changes to publish."
+            exit 0
+          fi
+          git commit -m "chore: refresh job listings [skip ci]"
+          # Rebase the data commit on any config/code commits pushed during scanning.
           git fetch origin main
           git rebase origin/main
-          git add frontend/public/data
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh job listings [skip ci]"
-            git push origin HEAD:main
-          else
-            echo "No generated data changes to publish."
-          fi
+          git push origin HEAD:main
       - uses: actions/setup-node@v4
         with:
           node-version: 22
