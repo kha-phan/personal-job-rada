@@ -79,3 +79,12 @@ companies:
   - company: "Zalo"
     source: career_page
     careers_url: "https://career.zalo.me/"
+  - company: "Symbotic"
+    source: workday
+    tenant: symbotic
+    cluster: wd504
+    site: symbotic
+    careers_url: "https://symbotic.wd504.myworkdayjobs.com/symbotic"
+  - company: "Employment Hero"
+    source: career_page
+    careers_url: "https://employmenthero.com/careers/"
