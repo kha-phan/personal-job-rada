@@ -15,9 +15,11 @@ permissions:
   contents: write
   pages: write
   id-token: write
+# Do not cancel an in-progress refresh: each run must finish publishing its data.
+# Queued runs execute against the latest main revision.
 concurrency:
   group: refresh-and-pages
-  cancel-in-progress: true
+  cancel-in-progress: false
 jobs:
   refresh-build-deploy:
     runs-on: ubuntu-latest
@@ -26,6 +28,8 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -39,9 +43,17 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # A user/config commit may land while the scanner is running. Rebase
+          # it before committing generated data so the bot never pushes stale main.
+          git fetch origin main
+          git rebase origin/main
           git add frontend/public/data
-          git diff --cached --quiet || git commit -m "chore: refresh job listings [skip ci]"
-          git push
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh job listings [skip ci]"
+            git push origin HEAD:main
+          else
+            echo "No generated data changes to publish."
+          fi
       - uses: actions/setup-node@v4
         with:
           node-version: 22
