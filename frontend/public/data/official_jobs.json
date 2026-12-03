@@ -12,71 +12,28 @@
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
-    "score": 81,
+    "score": 80,
     "match_reasons": [
-      "Matched skills: Python, FastAPI, Flask, Kafka, Docker, SQL, PostgreSQL",
-      "Target title match: Senior Software Engineer",
-      "Senior/lead-level signal",
-      "Relevant domain: backend, API, AI, event-driven"
+      "Core skills evidenced: Python, FastAPI, Docker, SQL, PostgreSQL, event-driven architecture",
+      "Adjacent skills evidenced: Flask, CI/CD",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, data_storage"
     ],
     "skill_gaps": [
-      "Django",
       "REST",
       "microservices",
       "AWS",
-      "Lambda",
-      "SQS",
-      "SNS",
-      "RDS"
+      "distributed systems"
     ],
     "score_breakdown": {
-      "skills": 29,
+      "skills": 16,
       "role": 25,
       "seniority": 15,
-      "location": 4,
-      "domain": 8
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
-    "id": "4732667006",
-    "title": "Software Engineer (Java/Python)",
-    "company": "WorldQuant",
-    "location": "Hanoi OR Ho Chi Minh City",
-    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.    What You’ll Do:      Build and enhance backend services and data pipelines in Java or Python to process data from multiple sources.   Work on various parts of the system and learn how data flows from ingestion through processing to downstream applications.   Write well-tested code and participate in code reviews, design discussions, and agile team practices.   Write and optimize SQL queries for high-volume datasets.   Help deploy, monitor, and support production systems with guidance from senior engineers.   Investigate data quality and processing issues, identify root causes, and help implement fixes.   Collaborate with engineering teams and business stakeholders to understand requirements.&nbsp;      What You’ll Bring:      0-3 years of professional software engineering experience, or strong internships and projects, with proficiency in  Java or Python :    Java: solid object-oriented design, collections, and basic concurrency   Python: solid fundamentals, and familiarity with pandas/NumPy and virtual environments or packaging tools   Willingness to work in a mixed Java/Python codebase       Strong foundation in data structures, algorithms, and software design   Working knowledge of  SQL : joins, aggregations, window functions, and basic query tuning, on a relational database such as Oracle, PostgreSQL, or SQL Server   Exposure to  data processing and distributed systems  concepts, such as messaging, parallel processing, and handling failures and retries, through coursework, internships, or projects   Interest in building reliable, correct, and latency-sensitive systems   Familiarity with automated testing (JUnit or pytest) and version control (Git)   Strong communication skills and a collaborative attitude   BS/MS in Computer Science, Engineering, Mathematics, or equivalent experience   Nice to Have:    Experience in or exposure to investment banking, asset management, or a trading firm, or coursework in finance or capital markets   Familiarity with positions, PNL, risk, market data, or reference data   Knowledge of asset classes such as equities, FX, futures, and derivatives   Internship or project experience with Kafka, Spark, Flink, Snowflake, Databricks, or similar technologies   Exposure to concurrency, REST services, or Linux   Familiarity with Docker, Kubernetes, CI/CD, or cloud platforms   Contributions to open source or substantial personal projects          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events, monthly team lunch – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!     #LI-VP1        By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
-    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4732667006",
-    "source": "Greenhouse · WorldQuant",
-    "posted_at": "2026-12-02T05:33:12-05:00",
-    "tags": [],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 55,
-    "match_reasons": [
-      "Matched skills: Python, Kafka, Docker, Kubernetes, SQL, PostgreSQL, distributed systems",
-      "Relevant engineering role",
-      "Relevant domain: backend, distributed systems, cloud"
-    ],
-    "skill_gaps": [
-      "FastAPI",
-      "Django",
-      "Flask",
-      "REST",
-      "microservices",
-      "AWS",
-      "Lambda",
-      "SQS"
-    ],
-    "score_breakdown": {
-      "skills": 23,
-      "role": 17,
-      "seniority": 5,
-      "location": 4,
-      "domain": 6
+      "responsibilities": 20,
+      "domain": 4,
+      "location": 0,
+      "penalty": 0
     },
     "sources": [
       "Company boards"
@@ -97,72 +54,31 @@
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
-    "score": 48,
+    "score": 67,
     "match_reasons": [
-      "Matched skills: SQL, system design",
-      "Relevant engineering role",
-      "Senior/lead-level signal",
-      "Relevant domain: backend, AI, cloud"
+      "Core skills evidenced: SQL, system design",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, data_storage"
     ],
     "skill_gaps": [
       "Python",
       "FastAPI",
-      "Django",
-      "Flask",
       "REST",
       "microservices",
       "AWS",
-      "Lambda"
+      "Docker",
+      "PostgreSQL",
+      "distributed systems"
     ],
     "score_breakdown": {
-      "skills": 6,
-      "role": 17,
+      "skills": 4,
+      "role": 25,
       "seniority": 15,
-      "location": 4,
-      "domain": 6
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
-    "id": "7852740003",
-    "title": "Senior Embedded Software Engineer I",
-    "company": "Axon Enterprise",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "description": "   Join Axon and be a Force for Good.    At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.  Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.    Your Impact    You’ll be part of an engineering team, participate in multiple activities to develop features of Axon’s camera products from inception, through design, development, and release. You live and breathe device software that require high stability and fast, consistent performance. You love working with the latest open source technologies, and can leverage your system design skills to make the right technical decisions on a system that needs to be bullet-proof.  Not only can you drive decisions among competing engineering trade-offs, your empathy with customers allows you to intuit innovative solutions for our customer problems. You will be working closely with product managers and designers to ensure we are building the right solution for our customers. You also enjoy mentoring other engineers, and love to be a hands-on teacher helping to up level the engineers around you as of a senior engineer.  Join us to work with a passionate, mission-driven group of folks who want to positively impact the lives of first responders and those that they serve.    What You’ll Do       Work Location:    This role is based out of our Ho Chi Minh Office and follows a hybrid schedule. We rely on in-person collaboration and ask that team members work onsite Tuesdays through Fridays, with the flexibility to work remotely on Mondays, unless there is an approved workplace accommodation. We believe that connection fuels innovation, and our in-office culture is designed to foster meaningful teamwork, mentorship, and shared success.   Report to : Software engineering manager  Responsibilities:      Design, develop, and deploy new features for Axon’s camera systems in in a secure, privacy preserving way.   Coordinate across teams on a breadth of platforms including desktop, mobile applications, and backend services.   Set a high technical bar for the team through code and architecture design reviews.   Participate in technical issues troubleshooting and solving of the team.   Resolve ambiguity in product requirements potentially resolve conflicting requirements.   Mentor and coach junior engineers.     What you bring    Requirements       Bachelor’s degree  in Computer Science, Engineering, Electronics, or an equivalent technical field.    6+ years of professional experience  in embedded software development.   Proficiency in  C/C++ ,  Golang , and other relevant programming languages.   Strong understanding of  computer science fundamentals  including data structures, algorithms, runtime analysis, object-oriented design, and code quality verification.   Experience with writing unit test, integration and/or system level tests    Excellent troubleshooting and problem-solving skills  in embedded software development.   Proven experience with  Embedded Linux  development.   Solid  networking knowledge  (TCP/IP, DNS, DHCP, TLS/SSL, etc.) with hands-on experience in WiFi, LTE, and GPS technologies.   Quick to learn and adapt to new technologies and systems.   Strong communication skills in  English  (both written and verbal).      Referred      Master’s degree in Computer Science, Engineering, Electronics, or a related technical field.   Familiarity with CI/CD tools (e.g., Jenkins, TeamCity), source code repositories (e.g., Git), and Jira.   Knowledge of security in computing and best practices.   Experience with Yocto and embedded Linux-based build systems.   Knowledge of Cloud services   Agile Software Development Lifecycle methodology.     Compensation and Benefits     Medical and Dental Insurance   Vision Insurance   Robust Paid Time Off policy   Bonuses   Lunch allowance   Cell phone stipend   Free LinkedIn Learning and Udemy account   Access to 24/7 online emotional and mental support   Free parking   Stocked fridges and pantries - free coffee, cold beverages, snacks   Annual Company Outing Trip   Monthly team social activities     Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.   Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.     Some roles may also require legal eligibility to work in a firearms environment.     We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;  axongreenhousesupport@axon.com  &nbsp;or via our&nbsp; Axon Privacy Web Form . For more information, please see the Your California Privacy Rights section of our&nbsp; Applicant and Candidate Privacy Notice.      Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.     We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email  recruitingops@axon.com.  &nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at  https://www.axon.com/careers . &nbsp;If you receive a suspicious offer or outreach from an email address that is not  @axon.com , or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to  recruitingops@axon.com .   &nbsp;  ",
-    "url": "https://job-boards.greenhouse.io/axon/jobs/7852740003",
-    "source": "Greenhouse · Axon Enterprise",
-    "posted_at": "2026-12-02T10:48:20-05:00",
-    "tags": [],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 46,
-    "match_reasons": [
-      "Matched skills: system design, CI/CD",
-      "Relevant engineering role",
-      "Senior/lead-level signal",
-      "Relevant domain: backend, cloud"
-    ],
-    "skill_gaps": [
-      "Python",
-      "FastAPI",
-      "Django",
-      "Flask",
-      "REST",
-      "microservices",
-      "AWS",
-      "Lambda"
-    ],
-    "score_breakdown": {
-      "skills": 6,
-      "role": 17,
-      "seniority": 15,
-      "location": 4,
-      "domain": 4
+      "responsibilities": 20,
+      "domain": 3,
+      "location": 0,
+      "penalty": 0
     },
     "sources": [
       "Company boards"
@@ -183,114 +99,31 @@
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
-    "score": 46,
+    "score": 61,
     "match_reasons": [
-      "Matched skills: Python, Kafka, SQL, PostgreSQL, system design, CI/CD",
-      "Relevant engineering role",
-      "Relevant domain: backend"
+      "Core skills evidenced: Python, SQL, PostgreSQL, system design, Kafka",
+      "Adjacent skills evidenced: CI/CD",
+      "Strong target-title alignment",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: backend_services, architecture, data_storage, production_quality"
     ],
     "skill_gaps": [
       "FastAPI",
-      "Django",
-      "Flask",
       "REST",
       "microservices",
       "AWS",
-      "Lambda",
-      "SQS"
+      "Docker",
+      "distributed systems",
+      "event-driven architecture"
     ],
     "score_breakdown": {
-      "skills": 18,
-      "role": 17,
-      "seniority": 5,
-      "location": 4,
-      "domain": 2
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
-    "id": "8222648003",
-    "title": "Senior Frontend Software Engineer I",
-    "company": "Axon Enterprise",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "description": "   Join Axon and be a Force for Good.    At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.  Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.   Your Impact   Axon Fleet 3 is our in-car video system for police vehicles. The Fleet 3 Dashboard is the app officers use inside their vehicle, every shift, to see live camera views, control recording, review evidence, get license plate (ALPR) alerts and manage the devices connected to the car. It is a TypeScript and React web app, served by the in-vehicle hub and run inside an Electron desktop app on the Windows computers mounted in patrol cars, and it has to be fast and dependable the moment an officer needs it, on in-vehicle hardware and on cellular networks that come and go.   As a Senior Software Engineer I on the Windows Dashboard team, you will be the technical lead for the Dashboard work delivered from Ho Chi Minh City. You will shape and drive the technical solutions and architecture of this mission-critical desktop application, lead design reviews, and work directly with engineers, engineering managers, product managers and QA across Vietnam and the US to make decisions and ship. You will review designs and steer them toward more reliable and sustainable outcomes, set a high bar through code and design reviews, and help grow the engineers around you. You are a force multiplier: the team ships better software because you are on it. You foster a friendly, open culture where everyone speaks their mind, and you embody our company value of Join Forces.   Join us to work with a passionate, mission-driven group of people who want to positively impact the lives of first responders and those they serve.   Who you are   You have years of experience building large, complex applications in TypeScript and React, and you have shipped desktop applications with Electron. You understand what happens underneath: the Electron main and renderer processes, React rendering and state, memory and the network. You have owned features of several months from requirements to release, and you can explain the trade-offs you made.   You communicate clearly in English, in writing and in meetings, and you are comfortable leading a technical discussion with partners in another time zone. You care about quality and test your work thoroughly. You enjoy coaching others, and you share your knowledge candidly and respectfully for the good of the team, the code and the product.   What you’ll do    Work Location:  This role is based out of our Ho Chi Minh City office and follows a hybrid schedule: onsite Tuesday through Friday and remote on Mondays, unless an approved accommodation applies. We place a high value on in-person collaboration and building a strong in-office culture.     Build and own the technical roadmap for the Windows Dashboard, both the web app and the Electron desktop app that hosts it.   Develop robust, reusable and maintainable code in TypeScript and React, in both the web app and the Electron desktop app.   Keep the Electron platform healthy: version upgrades, packaging, auto-update and security.   Keep the app fast and reliable on in-vehicle hardware: rendering performance, memory, startup time, and behavior when the connection drops.   Lead architecture and design reviews, and set a high technical bar through code reviews and design feedback.   Work with the in-vehicle hub, cloud and mobile teams, Product, Design and QA, across Vietnam and US time zones, to design solutions for the team's biggest technical challenges.   Define the test strategy for your features (unit, integration and end-to-end) and set the quality bar for releases.   Mentor and grow engineers, and foster a collaborative and inclusive engineering culture.   Use AI coding tools in your daily work and help the team adopt them well.   Improve how the team works, including sprint planning, stand-ups and long-term architectural thinking.     Basic Qualifications     Bachelor's degree in Computer Science, Engineering or a related field.   7+ years of professional software development experience.   Expertise in TypeScript and React, with strong JavaScript fundamentals, on large production applications.   Experience building and shipping cross-platform desktop applications with Electron.   Experience working with cloud-based APIs and infrastructure.   Strong experience with build and bundling tools such as Webpack, Vite or Rollup.   Proficiency in unit, integration and end-to-end testing.   Experience optimizing application performance: code splitting, lazy loading, rendering, memory and time to interactive.   Deep familiarity with Git and collaborative workflows (GitHub or GitLab).   Has led design or architecture reviews and mentored other engineers.   Clear spoken and written English.     Preferred Qualifications     Electron on Windows: main and renderer processes, IPC, Node.js in the main process, packaging, auto-update and security (CSP, context isolation, sandboxing).   Electron or Node.js version upgrades on a large production app.   State management at scale with Redux.   Real-time applications on unreliable networks: WebSockets or other streams, reconnect and backoff, stale data, caching and offline behavior.   CI/CD with GitHub Actions.   Uses AI coding tools such as Claude Code or Cursor every day, and checks the output with tests and reviews.   Experience working with engineers in other countries and time zones.     Nice-to-have     Video in the browser or on the desktop (MSE, fMP4, WebRTC, HLS).   Maps and WebGL (for example Mapbox GL, Google Maps or Leaflet).   Networking (TCP/IP, HTTP, DNS), Bluetooth and Wi-Fi, IoT or device apps, automotive or telematics.   Mission-critical or public safety software.     Benefits that benefit you     Medical and Dental Insurance   Vision Insurance   Robust Paid Time Off policy   Bonuses   Lunch allowance   Cell phone stipend   Free LinkedIn Learning account or similar learning platforms   Access to 24/7 online emotional and mental support   Free motorbike parking   Stocked fridges and pantries — free coffee, cold beverages, snacks   Annual company outing trip   Monthly team social activities     &nbsp;    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.    &nbsp;    Some roles may also require legal eligibility to work in a firearms environment.     Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.    &nbsp;    We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email recruitingops@axon.com.     &nbsp;    Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.   Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.     Some roles may also require legal eligibility to work in a firearms environment.     We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;  axongreenhousesupport@axon.com  &nbsp;or via our&nbsp; Axon Privacy Web Form . For more information, please see the Your California Privacy Rights section of our&nbsp; Applicant and Candidate Privacy Notice.      Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.     We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email  recruitingops@axon.com.  &nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at  https://www.axon.com/careers . &nbsp;If you receive a suspicious offer or outreach from an email address that is not  @axon.com , or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to  recruitingops@axon.com .   &nbsp;  ",
-    "url": "https://job-boards.greenhouse.io/axon/jobs/8222648003",
-    "source": "Greenhouse · Axon Enterprise",
-    "posted_at": "2026-12-02T14:52:44-05:00",
-    "tags": [],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 43,
-    "match_reasons": [
-      "Matched skills: CI/CD",
-      "Relevant engineering role",
-      "Senior/lead-level signal",
-      "Relevant domain: AI, cloud"
-    ],
-    "skill_gaps": [
-      "Python",
-      "FastAPI",
-      "Django",
-      "Flask",
-      "REST",
-      "microservices",
-      "AWS",
-      "Lambda"
-    ],
-    "score_breakdown": {
-      "skills": 3,
-      "role": 17,
-      "seniority": 15,
-      "location": 4,
-      "domain": 4
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
-    "id": "7675624003",
-    "title": "Senior Embedded Software Engineer II",
-    "company": "Axon Enterprise",
-    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "description": "   Join Axon and be a Force for Good.    At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.  Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.   Your Impact   As a Senior Software Engineer II on our Connected Devices team, you will set the technical direction for embedded software that powers Axon's next generation of public safety devices, including body-worn cameras, in-car cameras and the related devices. You will shape architecture decisions that directly impact mission-critical moments for law enforcement and first responders around the world.  You bring deep expertise in embedded systems and a strong ability to translate product and business goals into engineering strategy. You thrive at the intersection of technical leadership and mentorship, guiding engineers around you while driving the squad's roadmap and raising the quality bar across the team. Join a passionate, mission-driven group of engineers committed to making the world safer.   What You'll Do    Location:  This role is based out of our Ho Chi Minh Office and follows a hybrid schedule. We rely on in-person collaboration and ask that team members work onsite Tuesdays through Fridays, with the flexibility to work remotely on Mondays, unless there is an approved workplace accommodation. We believe that connection fuels innovation, and our in-office culture is designed to foster meaningful teamwork, mentorship, and shared success.   Reports to:  Sr. Engineering Manager / Engineering Director     Own the technical direction for the squad, translating product goals into a clear engineering strategy and driving architectural decisions for embedded software systems.   Lead design and architecture reviews for major components, features, and systems, holding a high bar on stability, performance, and safety-critical quality.   Write well-tested, maintainable code and lead technical design and code reviews that elevate standards across the team.   Mentor and coach middle and senior engineers, actively growing the next generation of technical leaders on the team.   Drive AI-assisted development practices within the squad, establishing quality gates, review protocols, and reusable workflows that make AI adoption practical and safe.   Collaborate closely with Product Management, Design, and cross-functional Engineering teams to deliver integrated solutions that delight customers.   Identify and integrate the latest open source technologies to advance product capabilities while maintaining reliability in a mission-critical environment.   Improve engineering processes, including long-term technical planning, sprint execution, and continuous operational readiness improvements.     What You Bring   Required Skills     10+ years experience of professional software development in C/C++, Go, Python and/or another systems programming language   Strong experience developing, debugging, and shipping embedded software on Linux-based or RTOS-based devices.   Demonstrated track record of building well-tested software, including unit, integration, and system-level testing.   5+ years mentoring junior team members and/or leading small teams   Understanding of Computer Science fundamentals in data structures, algorithms, run-time analysis, object-oriented design and code quality verification   Networking knowledge (such as TCP/IP, VPN, DNS, DHCP, tunneling to support a diverse array of network configurations) is a plus     Preferred Qualifications     Familiarity with Linux-based embedded environments and real-time constraints.   Experience working on consumer or professional hardware products with tight security, low latency and high stability requirements.   You follow the latest developments in embedded software and open source technologies, and can distinguish between promising new practices and passing trends.   Experience using AI-assisted development tools across the software development lifecycle, with a strong understanding of review, validation, and safety guardrails.     Benefits that Benefit You     Medical, Dental and Vision Insurance   Robust Paid Time Off policy   Bonuses   Lunch allowance   Cell phone stipend   Free LinkedIn Learning account or Udemy account   Access to 24/7 online emotional and mental support   Free parking   Stocked fridges and pantries - free coffee, cold beverages, snacks   Annual Company Outing Trip   Monthly team social activities     Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.   Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.     Some roles may also require legal eligibility to work in a firearms environment.     We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;  axongreenhousesupport@axon.com  &nbsp;or via our&nbsp; Axon Privacy Web Form . For more information, please see the Your California Privacy Rights section of our&nbsp; Applicant and Candidate Privacy Notice.      Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.     We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email  recruitingops@axon.com.  &nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at  https://www.axon.com/careers . &nbsp;If you receive a suspicious offer or outreach from an email address that is not  @axon.com , or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to  recruitingops@axon.com .   &nbsp;  ",
-    "url": "https://job-boards.greenhouse.io/axon/jobs/7675624003",
-    "source": "Greenhouse · Axon Enterprise",
-    "posted_at": "2026-12-02T10:48:20-05:00",
-    "tags": [],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 43,
-    "match_reasons": [
-      "Matched skills: Python",
-      "Relevant engineering role",
-      "Senior/lead-level signal",
-      "Relevant domain: AI, cloud"
-    ],
-    "skill_gaps": [
-      "FastAPI",
-      "Django",
-      "Flask",
-      "REST",
-      "microservices",
-      "AWS",
-      "Lambda",
-      "SQS"
-    ],
-    "score_breakdown": {
-      "skills": 3,
-      "role": 17,
-      "seniority": 15,
-      "location": 4,
-      "domain": 4
+      "skills": 10,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 16,
+      "domain": 1,
+      "location": 0,
+      "penalty": 0
     },
     "sources": [
       "Company boards"
@@ -311,29 +144,31 @@
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
-    "score": 43,
+    "score": 60,
     "match_reasons": [
-      "Matched skills: system design",
-      "Relevant engineering role",
-      "Senior/lead-level signal",
-      "Relevant domain: AI, cloud"
+      "Core skills evidenced: system design",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality"
     ],
     "skill_gaps": [
       "Python",
       "FastAPI",
-      "Django",
-      "Flask",
       "REST",
       "microservices",
       "AWS",
-      "Lambda"
+      "Docker",
+      "SQL",
+      "PostgreSQL"
     ],
     "score_breakdown": {
-      "skills": 3,
-      "role": 17,
+      "skills": 2,
+      "role": 25,
       "seniority": 15,
-      "location": 4,
-      "domain": 4
+      "responsibilities": 16,
+      "domain": 2,
+      "location": 0,
+      "penalty": 0
     },
     "sources": [
       "Company boards"
@@ -342,124 +177,43 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
-    "id": "4699962006",
-    "title": "Software Engineer (C/C++)",
-    "company": "WorldQuant",
-    "location": "Hanoi OR Ho Chi Minh City",
-    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.   Technologists at WorldQuant research, design, code, test and deploy firmwide platforms and tooling while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.      The Role:  Our distributed platform combines high-performance storage, compute, and service layers for processing and serving massive, structured, time-series datasets - built in C++ with a distributed system architecture, real-time streaming, RPC-based data transfer, and columnar on-disk storage that powers data processing and analytics workflows.      What You'll Do:        Design, develop, and maintain core components across our distributed storage, compute, and service platforms - including storage engines, query and compute execution, RPC/networking layers, and distributed coordination (routing, partitioning, replication).   Partner with internal stakeholders across research and engineering teams to translate data-access, compute, and performance requirements into concrete design and implementation work.   Investigate and resolve production issues - from correctness bugs to performance regressions.   Participate in code review, system design, feature development, and productionization.        What You’ll Bring:      Degree in Computer Science or a related field.   2+ years of professional software engineering experience.   Strong fundamentals in data structures, algorithms, and systems-level thinking (memory management, concurrency, I/O).   Proficiency in modern C++ (C++11 or higher); comfort with STL.   Solid working knowledge of UNIX/Linux development environments.   Experience using AI-assisted coding tools (e.g., Claude Code, OpenCode) to accelerate development.   A clear, proactive communicator who works well with a globally distributed team.   Nice to have:    Python skills.   Exposure to distributed systems concepts (replication, sharding, consensus), query/compute engines, or columnar/analytical storage formats.   Experience with RPC frameworks          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!  #LI-VP1     &nbsp;   By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
-    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4699962006",
-    "source": "Greenhouse · WorldQuant",
-    "posted_at": "2026-07-27T22:42:19-04:00",
-    "tags": [],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 39,
-    "match_reasons": [
-      "Matched skills: Python, distributed systems, system design",
-      "Relevant engineering role",
-      "Relevant domain: distributed systems, AI"
-    ],
-    "skill_gaps": [
-      "FastAPI",
-      "Django",
-      "Flask",
-      "REST",
-      "microservices",
-      "AWS",
-      "Lambda",
-      "SQS"
-    ],
-    "score_breakdown": {
-      "skills": 9,
-      "role": 17,
-      "seniority": 5,
-      "location": 4,
-      "domain": 4
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
-    "id": "7852733003",
-    "title": "Embedded Software Engineer I",
+    "id": "8222648003",
+    "title": "Senior Frontend Software Engineer I",
     "company": "Axon Enterprise",
     "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
-    "description": "   Join Axon and be a Force for Good.    At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.  Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.    Your Impact    You’ll be part of an engineering team, participate in multiple activities to develop features of Axon’s camera products from inception, through design, development, and release. You live and breathe device software that require high stability and fast, consistent performance. You love working with the latest open source technologies, and can leverage your system design skills to make the right technical decisions on a system that needs to be bullet-proof.  Not only can you drive decisions among competing engineering trade-offs, your empathy with customers allows you to intuit innovative solutions for our customer problems. You will be working closely with product managers and designers to ensure we are building the right solution for our customers. You also enjoy mentoring other engineers, and love to be a hands-on teacher helping to up level the engineers around you as of a senior engineer.  Join us to work with a passionate, mission-driven group of folks who want to positively impact the lives of first responders and those that they serve.       What You’ll Do       Work Location:    This role is based out of our Ho Chi Minh Office and follows a hybrid schedule. We rely on in-person collaboration and ask that team members work onsite Tuesdays through Fridays, with the flexibility to work remotely on Mondays, unless there is an approved workplace accommodation. We believe that connection fuels innovation, and our in-office culture is designed to foster meaningful teamwork, mentorship, and shared success.   Report to: Software Engineering Manager Responsibilities:       Design, develop, and deploy new features for Axon’s camera systems in in a secure, privacy preserving way.   Coordinate across teams on a breadth of platforms including desktop, mobile applications, and backend services.   Set a high technical bar for the team through code and architecture design reviews.   Participate in technical issues troubleshooting and solving of the team.   Resolve ambiguity in product requirements potentially resolve conflicting requirements.   Mentor and coach junior engineers.     What you bring    Requirements       Bachelor’s Degree in Computer Science, Engineering, Electronics, or an equivalent technical field.   0-2 years experience of professional embedded software development. Understanding of computer science fundamentals in data structures, algorithms, run-time analysis, object-oriented design and code quality verification.   Solid programming skills, and programming language experience with C/C++, Golang.   Experience with embedded Linux development, writing unit test, integration and/or system level tests.   Strong in embedded software problems troubleshooting and solving skills.   Have knowledge of embedded networking tech stack (network protocols TCP/IP, UDP, Bluetooth, DNS, WiFi, etc.).   Ability of quick learning and adapt to new technologies and systems.   Good English communication.      Referred       Master’s Degree in Computer Science, Engineering, Electronics, or an equivalent technical field.   Familiarity with CI/CD tools (such as Jenkins, TeamCity), source code repositories (i.e. Git), Jira   Knowledge of security in computing.   Yocto experience.   Agile Software Development Lifecycle methodology.      Benefits that Benefit You      Medical and Dental Insurance   Vision Insurance   Robust Paid Time Off policy   Bonuses   Lunch allowance   Cell phone stipend   Free LinkedIn Learning and Udemy account   Access to 24/7 online emotional and mental support   Free parking   Stocked fridges and pantries - free coffee, cold beverages, snacks   Annual Company Outing Trip   Monthly team social activities     Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.   Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.     Some roles may also require legal eligibility to work in a firearms environment.     We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;  axongreenhousesupport@axon.com  &nbsp;or via our&nbsp; Axon Privacy Web Form . For more information, please see the Your California Privacy Rights section of our&nbsp; Applicant and Candidate Privacy Notice.      Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.     We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email  recruitingops@axon.com.  &nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at  https://www.axon.com/careers . &nbsp;If you receive a suspicious offer or outreach from an email address that is not  @axon.com , or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to  recruitingops@axon.com .   &nbsp;  ",
-    "url": "https://job-boards.greenhouse.io/axon/jobs/7852733003",
+    "description": "   Join Axon and be a Force for Good.    At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.  Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.   Your Impact   Axon Fleet 3 is our in-car video system for police vehicles. The Fleet 3 Dashboard is the app officers use inside their vehicle, every shift, to see live camera views, control recording, review evidence, get license plate (ALPR) alerts and manage the devices connected to the car. It is a TypeScript and React web app, served by the in-vehicle hub and run inside an Electron desktop app on the Windows computers mounted in patrol cars, and it has to be fast and dependable the moment an officer needs it, on in-vehicle hardware and on cellular networks that come and go.   As a Senior Software Engineer I on the Windows Dashboard team, you will be the technical lead for the Dashboard work delivered from Ho Chi Minh City. You will shape and drive the technical solutions and architecture of this mission-critical desktop application, lead design reviews, and work directly with engineers, engineering managers, product managers and QA across Vietnam and the US to make decisions and ship. You will review designs and steer them toward more reliable and sustainable outcomes, set a high bar through code and design reviews, and help grow the engineers around you. You are a force multiplier: the team ships better software because you are on it. You foster a friendly, open culture where everyone speaks their mind, and you embody our company value of Join Forces.   Join us to work with a passionate, mission-driven group of people who want to positively impact the lives of first responders and those they serve.   Who you are   You have years of experience building large, complex applications in TypeScript and React, and you have shipped desktop applications with Electron. You understand what happens underneath: the Electron main and renderer processes, React rendering and state, memory and the network. You have owned features of several months from requirements to release, and you can explain the trade-offs you made.   You communicate clearly in English, in writing and in meetings, and you are comfortable leading a technical discussion with partners in another time zone. You care about quality and test your work thoroughly. You enjoy coaching others, and you share your knowledge candidly and respectfully for the good of the team, the code and the product.   What you’ll do    Work Location:  This role is based out of our Ho Chi Minh City office and follows a hybrid schedule: onsite Tuesday through Friday and remote on Mondays, unless an approved accommodation applies. We place a high value on in-person collaboration and building a strong in-office culture.     Build and own the technical roadmap for the Windows Dashboard, both the web app and the Electron desktop app that hosts it.   Develop robust, reusable and maintainable code in TypeScript and React, in both the web app and the Electron desktop app.   Keep the Electron platform healthy: version upgrades, packaging, auto-update and security.   Keep the app fast and reliable on in-vehicle hardware: rendering performance, memory, startup time, and behavior when the connection drops.   Lead architecture and design reviews, and set a high technical bar through code reviews and design feedback.   Work with the in-vehicle hub, cloud and mobile teams, Product, Design and QA, across Vietnam and US time zones, to design solutions for the team's biggest technical challenges.   Define the test strategy for your features (unit, integration and end-to-end) and set the quality bar for releases.   Mentor and grow engineers, and foster a collaborative and inclusive engineering culture.   Use AI coding tools in your daily work and help the team adopt them well.   Improve how the team works, including sprint planning, stand-ups and long-term architectural thinking.     Basic Qualifications     Bachelor's degree in Computer Science, Engineering or a related field.   7+ years of professional software development experience.   Expertise in TypeScript and React, with strong JavaScript fundamentals, on large production applications.   Experience building and shipping cross-platform desktop applications with Electron.   Experience working with cloud-based APIs and infrastructure.   Strong experience with build and bundling tools such as Webpack, Vite or Rollup.   Proficiency in unit, integration and end-to-end testing.   Experience optimizing application performance: code splitting, lazy loading, rendering, memory and time to interactive.   Deep familiarity with Git and collaborative workflows (GitHub or GitLab).   Has led design or architecture reviews and mentored other engineers.   Clear spoken and written English.     Preferred Qualifications     Electron on Windows: main and renderer processes, IPC, Node.js in the main process, packaging, auto-update and security (CSP, context isolation, sandboxing).   Electron or Node.js version upgrades on a large production app.   State management at scale with Redux.   Real-time applications on unreliable networks: WebSockets or other streams, reconnect and backoff, stale data, caching and offline behavior.   CI/CD with GitHub Actions.   Uses AI coding tools such as Claude Code or Cursor every day, and checks the output with tests and reviews.   Experience working with engineers in other countries and time zones.     Nice-to-have     Video in the browser or on the desktop (MSE, fMP4, WebRTC, HLS).   Maps and WebGL (for example Mapbox GL, Google Maps or Leaflet).   Networking (TCP/IP, HTTP, DNS), Bluetooth and Wi-Fi, IoT or device apps, automotive or telematics.   Mission-critical or public safety software.     Benefits that benefit you     Medical and Dental Insurance   Vision Insurance   Robust Paid Time Off policy   Bonuses   Lunch allowance   Cell phone stipend   Free LinkedIn Learning account or similar learning platforms   Access to 24/7 online emotional and mental support   Free motorbike parking   Stocked fridges and pantries — free coffee, cold beverages, snacks   Annual company outing trip   Monthly team social activities     &nbsp;    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.    &nbsp;    Some roles may also require legal eligibility to work in a firearms environment.     Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.    &nbsp;    We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email recruitingops@axon.com.     &nbsp;    Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.   Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.     Some roles may also require legal eligibility to work in a firearms environment.     We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;  axongreenhousesupport@axon.com  &nbsp;or via our&nbsp; Axon Privacy Web Form . For more information, please see the Your California Privacy Rights section of our&nbsp; Applicant and Candidate Privacy Notice.      Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.     We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email  recruitingops@axon.com.  &nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at  https://www.axon.com/careers . &nbsp;If you receive a suspicious offer or outreach from an email address that is not  @axon.com , or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to  recruitingops@axon.com .   &nbsp;  ",
+    "url": "https://job-boards.greenhouse.io/axon/jobs/8222648003",
     "source": "Greenhouse · Axon Enterprise",
-    "posted_at": "2026-12-02T10:48:20-05:00",
+    "posted_at": "2026-12-02T14:52:44-05:00",
     "tags": [],
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
-    "score": 36,
+    "score": 59,
     "match_reasons": [
-      "Matched skills: system design, CI/CD",
-      "Relevant engineering role",
-      "Relevant domain: backend, cloud"
+      "Adjacent skills evidenced: CI/CD",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality"
     ],
     "skill_gaps": [
       "Python",
       "FastAPI",
-      "Django",
-      "Flask",
       "REST",
       "microservices",
       "AWS",
-      "Lambda"
+      "Docker",
+      "SQL",
+      "PostgreSQL"
     ],
     "score_breakdown": {
-      "skills": 6,
-      "role": 17,
-      "seniority": 5,
-      "location": 4,
-      "domain": 4
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
-    "id": "4065713006",
-    "title": "Software Engineer",
-    "company": "WorldQuant",
-    "location": "Hanoi OR Ho Chi Minh City",
-    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.   Technologists at WorldQuant research, design, code, test and deploy projects while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.    The Role:  We are looking for an exceptionally strong software engineer to join our Technology organization at WorldQuant. You will be part of a business-facing team responsible for building and evolving the core systems that power our Quant strategies. This is an AI-forward team: large language models (LLMs) and AI agents are part of our daily workflow — from writing and reviewing code, to automating operational toil, to building internal copilots and agentic tools that the whole team relies on. You won't just use AI to move faster; you'll help shape how it's applied across our engineering practice.     Design and build data pipelines and the data layer.   Develop and maintain the computational frameworks and infrastructure that run our quantitative strategies at scale.   Implement and enhance quant-related software systems for data, research, portfolio construction, and trading.   Work closely with Researchers, and Quants as a hands-on engineering partner, helping them turn ideas into robust production solutions.   Gain exposure to the full lifecycle of the systematic/quant business, from data ingestion through research, implementation.   Build and integrate AI-powered tooling - LLM agents, copilots, and automation - into engineering and research workflows.   Use AI coding assistants and agentic developer tools to ship higher-quality software faster.      What You’ll Bring:      Degree in a technical or quantitative discipline from a top tier institution.   3 to 8 years of working experience in software engineering.   Demonstrated ability to program in Python (preferred) or C++ on Linux/Unix platforms, familiarity with scripting languages.   Experience with effective code version control, as well as Continuous Integration and Deployment.   Exceptional communication skills in both verbal and written form.   Excellent problem-solving abilities and judgment with strong attention to detail.   Mature and thoughtful, with the ability to operate in a collaborative, team-oriented culture.   Motivated by the transformational effects of technology-at-scale.   Experience with AI technologies, such as LLMs and agentic AI, along with their use cases would be beneficial.   Experience in finance is a plus but not required.      What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events, monthly team lunch – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!     #LI-VP1   By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
-    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4065713006",
-    "source": "Greenhouse · WorldQuant",
-    "posted_at": "2026-11-28T06:18:06-05:00",
-    "tags": [],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 34,
-    "match_reasons": [
-      "Matched skills: Python, CI/CD",
-      "Relevant engineering role",
-      "Relevant domain: AI"
-    ],
-    "skill_gaps": [
-      "FastAPI",
-      "Django",
-      "Flask",
-      "REST",
-      "microservices",
-      "AWS",
-      "Lambda",
-      "SQS"
-    ],
-    "score_breakdown": {
-      "skills": 6,
-      "role": 17,
-      "seniority": 5,
-      "location": 4,
-      "domain": 2
+      "skills": 1,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 16,
+      "domain": 2,
+      "location": 0,
+      "penalty": 0
     },
     "sources": [
       "Company boards"
@@ -480,30 +234,32 @@
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
-    "score": 29,
+    "score": 54,
     "match_reasons": [
-      "Matched skills: AWS, Docker, Kubernetes, SQL, distributed systems, system design, CI/CD",
-      "Relevant engineering role",
-      "Senior/lead-level signal",
-      "Relevant domain: backend, distributed systems, AI, cloud",
-      "Potential exclusion keyword: junior"
+      "Core skills evidenced: AWS, Docker, SQL, distributed systems, system design",
+      "Adjacent skills evidenced: Kubernetes, CI/CD",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, data_storage",
+      "Exclusion signal: junior"
     ],
     "skill_gaps": [
       "Python",
       "FastAPI",
-      "Django",
-      "Flask",
       "REST",
       "microservices",
-      "Lambda",
-      "SQS"
+      "PostgreSQL",
+      "event-driven architecture",
+      "Kafka"
     ],
     "score_breakdown": {
-      "skills": 20,
-      "role": 17,
+      "skills": 10,
+      "role": 25,
       "seniority": 15,
-      "location": 4,
-      "domain": 8
+      "responsibilities": 20,
+      "domain": 4,
+      "location": 0,
+      "penalty": -20
     },
     "sources": [
       "Company boards"
@@ -512,39 +268,134 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
-    "id": "4658486006",
-    "title": "Full Stack Engineer",
+    "id": "4699962006",
+    "title": "Software Engineer (C/C++)",
     "company": "WorldQuant",
     "location": "Hanoi OR Ho Chi Minh City",
-    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.   &nbsp;   Technologists at WorldQuant research, design, code, test and deploy firmwide platforms and tooling while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.    The Role:  We're seeking an experienced full-stack engineer to join our development team. In this role, you'll design, develop, and maintain web applications across the entire technology stack, from frontend interfaces to backend systems, databases, and API integrations.       Develop and maintain full-stack web applications from concept to deployment   Design and implement backend services, APIs, and database solutions   Ensure application performance, security, and scalability across the stack   Build responsive, interactive user interfaces using modern frontend technologies   Participate in code reviews and provide constructive feedback to team members   Stay current with emerging technologies and industry trends   Troubleshoot and debug issues across the entire stack        What You’ll Bring:      5+ years professional software development experience across full stack systems    Backend Capabilities: &nbsp;Experience building and maintaining server-side applications and services    API Development: &nbsp;Experience designing, building, and consuming RESTful APIs    Database Knowledge: &nbsp;Understanding of database design, query optimization, and data modeling    Frontend Expertise: &nbsp;Strong knowledge of HTML, CSS, JavaScript, and modern frontend frameworks/libraries    Web Architecture: &nbsp;Solid understanding of web application architecture, including client-server communication    Cross-Browser Development: &nbsp;Ability to build applications that work consistently across browsers and devices    Responsive Design: &nbsp;Knowledge of responsive design principles and implementation techniques    Preferred Qualifications:     Experience developing backend systems with Python   Experience with modern JavaScript frameworks (React, Angular, Vue, etc.)   Familiarity with state management solutions   Experience with various API technologies and patterns   Experience with containerization and deployment automation   Understanding of CI/CD principles and tools   Background in performance optimization for web applications   Knowledge of accessibility standards and implementation          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!  #LI-VP1     &nbsp;   &nbsp;   By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
-    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4658486006",
+    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.   Technologists at WorldQuant research, design, code, test and deploy firmwide platforms and tooling while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.      The Role:  Our distributed platform combines high-performance storage, compute, and service layers for processing and serving massive, structured, time-series datasets - built in C++ with a distributed system architecture, real-time streaming, RPC-based data transfer, and columnar on-disk storage that powers data processing and analytics workflows.      What You'll Do:        Design, develop, and maintain core components across our distributed storage, compute, and service platforms - including storage engines, query and compute execution, RPC/networking layers, and distributed coordination (routing, partitioning, replication).   Partner with internal stakeholders across research and engineering teams to translate data-access, compute, and performance requirements into concrete design and implementation work.   Investigate and resolve production issues - from correctness bugs to performance regressions.   Participate in code review, system design, feature development, and productionization.        What You’ll Bring:      Degree in Computer Science or a related field.   2+ years of professional software engineering experience.   Strong fundamentals in data structures, algorithms, and systems-level thinking (memory management, concurrency, I/O).   Proficiency in modern C++ (C++11 or higher); comfort with STL.   Solid working knowledge of UNIX/Linux development environments.   Experience using AI-assisted coding tools (e.g., Claude Code, OpenCode) to accelerate development.   A clear, proactive communicator who works well with a globally distributed team.   Nice to have:    Python skills.   Exposure to distributed systems concepts (replication, sharding, consensus), query/compute engines, or columnar/analytical storage formats.   Experience with RPC frameworks          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!  #LI-VP1     &nbsp;   By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4699962006",
     "source": "Greenhouse · WorldQuant",
-    "posted_at": "2026-07-28T05:58:42-04:00",
+    "posted_at": "2026-07-27T22:42:19-04:00",
     "tags": [],
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
-    "score": 27,
+    "score": 54,
     "match_reasons": [
-      "Matched skills: Python, REST, CI/CD",
-      "Relevant domain: backend, API"
+      "Core skills evidenced: Python, distributed systems, system design",
+      "Strong target-title alignment",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: backend_services, architecture, production_quality"
     ],
     "skill_gaps": [
       "FastAPI",
-      "Django",
-      "Flask",
+      "REST",
       "microservices",
       "AWS",
-      "Lambda",
-      "SQS",
-      "SNS"
+      "Docker",
+      "SQL",
+      "PostgreSQL",
+      "event-driven architecture"
     ],
     "score_breakdown": {
-      "skills": 9,
-      "role": 5,
-      "seniority": 5,
-      "location": 4,
-      "domain": 4
+      "skills": 6,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 12,
+      "domain": 2,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "4732667006",
+    "title": "Software Engineer (Java/Python)",
+    "company": "WorldQuant",
+    "location": "Hanoi OR Ho Chi Minh City",
+    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.    What You’ll Do:      Build and enhance backend services and data pipelines in Java or Python to process data from multiple sources.   Work on various parts of the system and learn how data flows from ingestion through processing to downstream applications.   Write well-tested code and participate in code reviews, design discussions, and agile team practices.   Write and optimize SQL queries for high-volume datasets.   Help deploy, monitor, and support production systems with guidance from senior engineers.   Investigate data quality and processing issues, identify root causes, and help implement fixes.   Collaborate with engineering teams and business stakeholders to understand requirements.&nbsp;      What You’ll Bring:      0-3 years of professional software engineering experience, or strong internships and projects, with proficiency in  Java or Python :    Java: solid object-oriented design, collections, and basic concurrency   Python: solid fundamentals, and familiarity with pandas/NumPy and virtual environments or packaging tools   Willingness to work in a mixed Java/Python codebase       Strong foundation in data structures, algorithms, and software design   Working knowledge of  SQL : joins, aggregations, window functions, and basic query tuning, on a relational database such as Oracle, PostgreSQL, or SQL Server   Exposure to  data processing and distributed systems  concepts, such as messaging, parallel processing, and handling failures and retries, through coursework, internships, or projects   Interest in building reliable, correct, and latency-sensitive systems   Familiarity with automated testing (JUnit or pytest) and version control (Git)   Strong communication skills and a collaborative attitude   BS/MS in Computer Science, Engineering, Mathematics, or equivalent experience   Nice to Have:    Experience in or exposure to investment banking, asset management, or a trading firm, or coursework in finance or capital markets   Familiarity with positions, PNL, risk, market data, or reference data   Knowledge of asset classes such as equities, FX, futures, and derivatives   Internship or project experience with Kafka, Spark, Flink, Snowflake, Databricks, or similar technologies   Exposure to concurrency, REST services, or Linux   Familiarity with Docker, Kubernetes, CI/CD, or cloud platforms   Contributions to open source or substantial personal projects          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events, monthly team lunch – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!     #LI-VP1        By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4732667006",
+    "source": "Greenhouse · WorldQuant",
+    "posted_at": "2026-12-02T05:33:12-05:00",
+    "tags": [],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 49,
+    "match_reasons": [
+      "Core skills evidenced: Python, Docker, SQL, PostgreSQL, distributed systems, Kafka",
+      "Adjacent skills evidenced: Kubernetes, CI/CD",
+      "Strong target-title alignment",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, data_storage",
+      "Exclusion signal: internship"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "event-driven architecture",
+      "system design"
+    ],
+    "score_breakdown": {
+      "skills": 12,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 20,
+      "domain": 3,
+      "location": 0,
+      "penalty": -20
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "4065713006",
+    "title": "Software Engineer",
+    "company": "WorldQuant",
+    "location": "Hanoi OR Ho Chi Minh City",
+    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.   Technologists at WorldQuant research, design, code, test and deploy projects while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.    The Role:  We are looking for an exceptionally strong software engineer to join our Technology organization at WorldQuant. You will be part of a business-facing team responsible for building and evolving the core systems that power our Quant strategies. This is an AI-forward team: large language models (LLMs) and AI agents are part of our daily workflow — from writing and reviewing code, to automating operational toil, to building internal copilots and agentic tools that the whole team relies on. You won't just use AI to move faster; you'll help shape how it's applied across our engineering practice.     Design and build data pipelines and the data layer.   Develop and maintain the computational frameworks and infrastructure that run our quantitative strategies at scale.   Implement and enhance quant-related software systems for data, research, portfolio construction, and trading.   Work closely with Researchers, and Quants as a hands-on engineering partner, helping them turn ideas into robust production solutions.   Gain exposure to the full lifecycle of the systematic/quant business, from data ingestion through research, implementation.   Build and integrate AI-powered tooling - LLM agents, copilots, and automation - into engineering and research workflows.   Use AI coding assistants and agentic developer tools to ship higher-quality software faster.      What You’ll Bring:      Degree in a technical or quantitative discipline from a top tier institution.   3 to 8 years of working experience in software engineering.   Demonstrated ability to program in Python (preferred) or C++ on Linux/Unix platforms, familiarity with scripting languages.   Experience with effective code version control, as well as Continuous Integration and Deployment.   Exceptional communication skills in both verbal and written form.   Excellent problem-solving abilities and judgment with strong attention to detail.   Mature and thoughtful, with the ability to operate in a collaborative, team-oriented culture.   Motivated by the transformational effects of technology-at-scale.   Experience with AI technologies, such as LLMs and agentic AI, along with their use cases would be beneficial.   Experience in finance is a plus but not required.      What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events, monthly team lunch – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!     #LI-VP1   By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4065713006",
+    "source": "Greenhouse · WorldQuant",
+    "posted_at": "2026-11-28T06:18:06-05:00",
+    "tags": [],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 46,
+    "match_reasons": [
+      "Core skills evidenced: Python",
+      "Adjacent skills evidenced: CI/CD",
+      "Strong target-title alignment",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: cloud_infrastructure, production_quality"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL",
+      "distributed systems"
+    ],
+    "score_breakdown": {
+      "skills": 3,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 8,
+      "domain": 1,
+      "location": 0,
+      "penalty": 0
     },
     "sources": [
       "Company boards"
@@ -565,30 +416,217 @@
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
-    "score": 24,
+    "score": 46,
     "match_reasons": [
-      "Matched skills: Python, distributed systems, system design",
-      "Target title match: Senior Backend Engineer",
-      "Senior/lead-level signal",
-      "Relevant domain: backend, API, distributed systems",
-      "Potential exclusion keyword: junior"
+      "Core skills evidenced: Python, Docker, distributed systems, system design",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, data_storage, production_quality",
+      "Exclusion signal: junior"
     ],
     "skill_gaps": [
       "FastAPI",
-      "Django",
-      "Flask",
       "REST",
       "microservices",
       "AWS",
-      "Lambda",
-      "SQS"
+      "SQL",
+      "PostgreSQL",
+      "event-driven architecture",
+      "Kafka"
     ],
     "score_breakdown": {
-      "skills": 9,
+      "skills": 7,
       "role": 25,
       "seniority": 15,
-      "location": 4,
-      "domain": 6
+      "responsibilities": 16,
+      "domain": 3,
+      "location": 0,
+      "penalty": -20
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "7852740003",
+    "title": "Senior Embedded Software Engineer I",
+    "company": "Axon Enterprise",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "description": "   Join Axon and be a Force for Good.    At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.  Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.    Your Impact    You’ll be part of an engineering team, participate in multiple activities to develop features of Axon’s camera products from inception, through design, development, and release. You live and breathe device software that require high stability and fast, consistent performance. You love working with the latest open source technologies, and can leverage your system design skills to make the right technical decisions on a system that needs to be bullet-proof.  Not only can you drive decisions among competing engineering trade-offs, your empathy with customers allows you to intuit innovative solutions for our customer problems. You will be working closely with product managers and designers to ensure we are building the right solution for our customers. You also enjoy mentoring other engineers, and love to be a hands-on teacher helping to up level the engineers around you as of a senior engineer.  Join us to work with a passionate, mission-driven group of folks who want to positively impact the lives of first responders and those that they serve.    What You’ll Do       Work Location:    This role is based out of our Ho Chi Minh Office and follows a hybrid schedule. We rely on in-person collaboration and ask that team members work onsite Tuesdays through Fridays, with the flexibility to work remotely on Mondays, unless there is an approved workplace accommodation. We believe that connection fuels innovation, and our in-office culture is designed to foster meaningful teamwork, mentorship, and shared success.   Report to : Software engineering manager  Responsibilities:      Design, develop, and deploy new features for Axon’s camera systems in in a secure, privacy preserving way.   Coordinate across teams on a breadth of platforms including desktop, mobile applications, and backend services.   Set a high technical bar for the team through code and architecture design reviews.   Participate in technical issues troubleshooting and solving of the team.   Resolve ambiguity in product requirements potentially resolve conflicting requirements.   Mentor and coach junior engineers.     What you bring    Requirements       Bachelor’s degree  in Computer Science, Engineering, Electronics, or an equivalent technical field.    6+ years of professional experience  in embedded software development.   Proficiency in  C/C++ ,  Golang , and other relevant programming languages.   Strong understanding of  computer science fundamentals  including data structures, algorithms, runtime analysis, object-oriented design, and code quality verification.   Experience with writing unit test, integration and/or system level tests    Excellent troubleshooting and problem-solving skills  in embedded software development.   Proven experience with  Embedded Linux  development.   Solid  networking knowledge  (TCP/IP, DNS, DHCP, TLS/SSL, etc.) with hands-on experience in WiFi, LTE, and GPS technologies.   Quick to learn and adapt to new technologies and systems.   Strong communication skills in  English  (both written and verbal).      Referred      Master’s degree in Computer Science, Engineering, Electronics, or a related technical field.   Familiarity with CI/CD tools (e.g., Jenkins, TeamCity), source code repositories (e.g., Git), and Jira.   Knowledge of security in computing and best practices.   Experience with Yocto and embedded Linux-based build systems.   Knowledge of Cloud services   Agile Software Development Lifecycle methodology.     Compensation and Benefits     Medical and Dental Insurance   Vision Insurance   Robust Paid Time Off policy   Bonuses   Lunch allowance   Cell phone stipend   Free LinkedIn Learning and Udemy account   Access to 24/7 online emotional and mental support   Free parking   Stocked fridges and pantries - free coffee, cold beverages, snacks   Annual Company Outing Trip   Monthly team social activities     Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.   Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.     Some roles may also require legal eligibility to work in a firearms environment.     We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;  axongreenhousesupport@axon.com  &nbsp;or via our&nbsp; Axon Privacy Web Form . For more information, please see the Your California Privacy Rights section of our&nbsp; Applicant and Candidate Privacy Notice.      Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.     We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email  recruitingops@axon.com.  &nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at  https://www.axon.com/careers . &nbsp;If you receive a suspicious offer or outreach from an email address that is not  @axon.com , or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to  recruitingops@axon.com .   &nbsp;  ",
+    "url": "https://job-boards.greenhouse.io/axon/jobs/7852740003",
+    "source": "Greenhouse · Axon Enterprise",
+    "posted_at": "2026-12-02T10:48:20-05:00",
+    "tags": [],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 41,
+    "match_reasons": [
+      "Core skills evidenced: system design",
+      "Adjacent skills evidenced: CI/CD",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality",
+      "Exclusion signal: junior"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 3,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 16,
+      "domain": 2,
+      "location": 0,
+      "penalty": -20
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "7675624003",
+    "title": "Senior Embedded Software Engineer II",
+    "company": "Axon Enterprise",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "description": "   Join Axon and be a Force for Good.    At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.  Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.   Your Impact   As a Senior Software Engineer II on our Connected Devices team, you will set the technical direction for embedded software that powers Axon's next generation of public safety devices, including body-worn cameras, in-car cameras and the related devices. You will shape architecture decisions that directly impact mission-critical moments for law enforcement and first responders around the world.  You bring deep expertise in embedded systems and a strong ability to translate product and business goals into engineering strategy. You thrive at the intersection of technical leadership and mentorship, guiding engineers around you while driving the squad's roadmap and raising the quality bar across the team. Join a passionate, mission-driven group of engineers committed to making the world safer.   What You'll Do    Location:  This role is based out of our Ho Chi Minh Office and follows a hybrid schedule. We rely on in-person collaboration and ask that team members work onsite Tuesdays through Fridays, with the flexibility to work remotely on Mondays, unless there is an approved workplace accommodation. We believe that connection fuels innovation, and our in-office culture is designed to foster meaningful teamwork, mentorship, and shared success.   Reports to:  Sr. Engineering Manager / Engineering Director     Own the technical direction for the squad, translating product goals into a clear engineering strategy and driving architectural decisions for embedded software systems.   Lead design and architecture reviews for major components, features, and systems, holding a high bar on stability, performance, and safety-critical quality.   Write well-tested, maintainable code and lead technical design and code reviews that elevate standards across the team.   Mentor and coach middle and senior engineers, actively growing the next generation of technical leaders on the team.   Drive AI-assisted development practices within the squad, establishing quality gates, review protocols, and reusable workflows that make AI adoption practical and safe.   Collaborate closely with Product Management, Design, and cross-functional Engineering teams to deliver integrated solutions that delight customers.   Identify and integrate the latest open source technologies to advance product capabilities while maintaining reliability in a mission-critical environment.   Improve engineering processes, including long-term technical planning, sprint execution, and continuous operational readiness improvements.     What You Bring   Required Skills     10+ years experience of professional software development in C/C++, Go, Python and/or another systems programming language   Strong experience developing, debugging, and shipping embedded software on Linux-based or RTOS-based devices.   Demonstrated track record of building well-tested software, including unit, integration, and system-level testing.   5+ years mentoring junior team members and/or leading small teams   Understanding of Computer Science fundamentals in data structures, algorithms, run-time analysis, object-oriented design and code quality verification   Networking knowledge (such as TCP/IP, VPN, DNS, DHCP, tunneling to support a diverse array of network configurations) is a plus     Preferred Qualifications     Familiarity with Linux-based embedded environments and real-time constraints.   Experience working on consumer or professional hardware products with tight security, low latency and high stability requirements.   You follow the latest developments in embedded software and open source technologies, and can distinguish between promising new practices and passing trends.   Experience using AI-assisted development tools across the software development lifecycle, with a strong understanding of review, validation, and safety guardrails.     Benefits that Benefit You     Medical, Dental and Vision Insurance   Robust Paid Time Off policy   Bonuses   Lunch allowance   Cell phone stipend   Free LinkedIn Learning account or Udemy account   Access to 24/7 online emotional and mental support   Free parking   Stocked fridges and pantries - free coffee, cold beverages, snacks   Annual Company Outing Trip   Monthly team social activities     Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.   Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.     Some roles may also require legal eligibility to work in a firearms environment.     We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;  axongreenhousesupport@axon.com  &nbsp;or via our&nbsp; Axon Privacy Web Form . For more information, please see the Your California Privacy Rights section of our&nbsp; Applicant and Candidate Privacy Notice.      Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.     We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email  recruitingops@axon.com.  &nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at  https://www.axon.com/careers . &nbsp;If you receive a suspicious offer or outreach from an email address that is not  @axon.com , or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to  recruitingops@axon.com .   &nbsp;  ",
+    "url": "https://job-boards.greenhouse.io/axon/jobs/7675624003",
+    "source": "Greenhouse · Axon Enterprise",
+    "posted_at": "2026-12-02T10:48:20-05:00",
+    "tags": [],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 36,
+    "match_reasons": [
+      "Core skills evidenced: Python",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: architecture, cloud_infrastructure, production_quality",
+      "Exclusion signal: junior"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL",
+      "distributed systems"
+    ],
+    "score_breakdown": {
+      "skills": 2,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 12,
+      "domain": 2,
+      "location": 0,
+      "penalty": -20
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "7852733003",
+    "title": "Embedded Software Engineer I",
+    "company": "Axon Enterprise",
+    "location": "Ho Chi Minh City, Ho Chi Minh City, Vietnam",
+    "description": "   Join Axon and be a Force for Good.    At Axon, we’re on a mission to Protect Life. We’re explorers, pursuing society’s most critical safety and justice issues with our ecosystem of devices and cloud software. Like our products, we work better together. We connect with candor and care, seeking out diverse perspectives from our customers, communities and each other.  Life at Axon is fast-paced, challenging and meaningful. Here, you’ll take ownership and drive real change. Constantly grow as you work hard for a mission that matters at a company where you matter.    Your Impact    You’ll be part of an engineering team, participate in multiple activities to develop features of Axon’s camera products from inception, through design, development, and release. You live and breathe device software that require high stability and fast, consistent performance. You love working with the latest open source technologies, and can leverage your system design skills to make the right technical decisions on a system that needs to be bullet-proof.  Not only can you drive decisions among competing engineering trade-offs, your empathy with customers allows you to intuit innovative solutions for our customer problems. You will be working closely with product managers and designers to ensure we are building the right solution for our customers. You also enjoy mentoring other engineers, and love to be a hands-on teacher helping to up level the engineers around you as of a senior engineer.  Join us to work with a passionate, mission-driven group of folks who want to positively impact the lives of first responders and those that they serve.       What You’ll Do       Work Location:    This role is based out of our Ho Chi Minh Office and follows a hybrid schedule. We rely on in-person collaboration and ask that team members work onsite Tuesdays through Fridays, with the flexibility to work remotely on Mondays, unless there is an approved workplace accommodation. We believe that connection fuels innovation, and our in-office culture is designed to foster meaningful teamwork, mentorship, and shared success.   Report to: Software Engineering Manager Responsibilities:       Design, develop, and deploy new features for Axon’s camera systems in in a secure, privacy preserving way.   Coordinate across teams on a breadth of platforms including desktop, mobile applications, and backend services.   Set a high technical bar for the team through code and architecture design reviews.   Participate in technical issues troubleshooting and solving of the team.   Resolve ambiguity in product requirements potentially resolve conflicting requirements.   Mentor and coach junior engineers.     What you bring    Requirements       Bachelor’s Degree in Computer Science, Engineering, Electronics, or an equivalent technical field.   0-2 years experience of professional embedded software development. Understanding of computer science fundamentals in data structures, algorithms, run-time analysis, object-oriented design and code quality verification.   Solid programming skills, and programming language experience with C/C++, Golang.   Experience with embedded Linux development, writing unit test, integration and/or system level tests.   Strong in embedded software problems troubleshooting and solving skills.   Have knowledge of embedded networking tech stack (network protocols TCP/IP, UDP, Bluetooth, DNS, WiFi, etc.).   Ability of quick learning and adapt to new technologies and systems.   Good English communication.      Referred       Master’s Degree in Computer Science, Engineering, Electronics, or an equivalent technical field.   Familiarity with CI/CD tools (such as Jenkins, TeamCity), source code repositories (i.e. Git), Jira   Knowledge of security in computing.   Yocto experience.   Agile Software Development Lifecycle methodology.      Benefits that Benefit You      Medical and Dental Insurance   Vision Insurance   Robust Paid Time Off policy   Bonuses   Lunch allowance   Cell phone stipend   Free LinkedIn Learning and Udemy account   Access to 24/7 online emotional and mental support   Free parking   Stocked fridges and pantries - free coffee, cold beverages, snacks   Annual Company Outing Trip   Monthly team social activities     Don’t meet every single requirement? That's ok. At Axon, we Aim Far. We think big with a long-term view because we want to reinvent the world to be a safer, better place. We are also committed to building diverse teams that reflect the communities we serve.   Studies have shown that women and people of color are less likely to apply to jobs unless they check every box in the job description. If you’re excited about this role and our mission to Protect Life but your experience doesn’t align perfectly with every qualification listed here, we encourage you to apply anyways. You may be just the right candidate for this or other roles.    Important Notes     The above job description is not intended as, nor should it be construed as, exhaustive of all duties, responsibilities, skills, efforts, or working conditions associated with this job. The job description may change or be supplemented at any time in accordance with business needs and conditions.     Some roles may also require legal eligibility to work in a firearms environment.     We collect personal information from applicants to evaluate candidates for employment. You may request access, deletion, or exercise other CCPA rights at&nbsp;  axongreenhousesupport@axon.com  &nbsp;or via our&nbsp; Axon Privacy Web Form . For more information, please see the Your California Privacy Rights section of our&nbsp; Applicant and Candidate Privacy Notice.      Axon’s mission is to Protect Life and is committed to the well-being and safety of its employees as well as Axon’s impact on the environment. All Axon employees must be aware of and committed to the appropriate environmental, health, and safety regulations, policies, and procedures. Axon employees are empowered to report safety concerns as they arise and activities potentially impacting the environment.     We are an equal opportunity employer that promotes justice, advances equity, values diversity and fosters inclusion. We’re committed to hiring the best talent — regardless of race, creed, color, ancestry, religion, sex (including pregnancy), national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, genetic information, veteran status, or any other characteristic protected by applicable laws, regulations and ordinances — and empowering all of our employees so they can do their best work. If you have a disability or special need that requires assistance or accommodation during the application or the recruiting process, please email  recruitingops@axon.com.  &nbsp;Please note that this email address is for accommodation purposes only. Axon will not respond to inquiries for other purposes.    Phishing alert:&nbsp; Axon will never ask you to pay for any part of the hiring process, including training, equipment, or background checks. We do not make job offers via text message, WhatsApp, or instant messaging platforms without a formal interview process.&nbsp; All legitimate job openings are listed on our official careers page at  https://www.axon.com/careers . &nbsp;If you receive a suspicious offer or outreach from an email address that is not  @axon.com , or if you are asked for sensitive personal information (bank details, Social Security Number) prematurely, please ignore the message and report it to  recruitingops@axon.com .   &nbsp;  ",
+    "url": "https://job-boards.greenhouse.io/axon/jobs/7852733003",
+    "source": "Greenhouse · Axon Enterprise",
+    "posted_at": "2026-12-02T10:48:20-05:00",
+    "tags": [],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 35,
+    "match_reasons": [
+      "Core skills evidenced: system design",
+      "Adjacent skills evidenced: CI/CD",
+      "Strong target-title alignment",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality",
+      "Exclusion signal: junior"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 3,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 16,
+      "domain": 2,
+      "location": 0,
+      "penalty": -20
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "4658486006",
+    "title": "Full Stack Engineer",
+    "company": "WorldQuant",
+    "location": "Hanoi OR Ho Chi Minh City",
+    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.   &nbsp;   Technologists at WorldQuant research, design, code, test and deploy firmwide platforms and tooling while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.    The Role:  We're seeking an experienced full-stack engineer to join our development team. In this role, you'll design, develop, and maintain web applications across the entire technology stack, from frontend interfaces to backend systems, databases, and API integrations.       Develop and maintain full-stack web applications from concept to deployment   Design and implement backend services, APIs, and database solutions   Ensure application performance, security, and scalability across the stack   Build responsive, interactive user interfaces using modern frontend technologies   Participate in code reviews and provide constructive feedback to team members   Stay current with emerging technologies and industry trends   Troubleshoot and debug issues across the entire stack        What You’ll Bring:      5+ years professional software development experience across full stack systems    Backend Capabilities: &nbsp;Experience building and maintaining server-side applications and services    API Development: &nbsp;Experience designing, building, and consuming RESTful APIs    Database Knowledge: &nbsp;Understanding of database design, query optimization, and data modeling    Frontend Expertise: &nbsp;Strong knowledge of HTML, CSS, JavaScript, and modern frontend frameworks/libraries    Web Architecture: &nbsp;Solid understanding of web application architecture, including client-server communication    Cross-Browser Development: &nbsp;Ability to build applications that work consistently across browsers and devices    Responsive Design: &nbsp;Knowledge of responsive design principles and implementation techniques    Preferred Qualifications:     Experience developing backend systems with Python   Experience with modern JavaScript frameworks (React, Angular, Vue, etc.)   Familiarity with state management solutions   Experience with various API technologies and patterns   Experience with containerization and deployment automation   Understanding of CI/CD principles and tools   Background in performance optimization for web applications   Knowledge of accessibility standards and implementation          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!  #LI-VP1     &nbsp;   &nbsp;   By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
+    "url": "https://job-boards.greenhouse.io/worldquant/jobs/4658486006",
+    "source": "Greenhouse · WorldQuant",
+    "posted_at": "2026-07-28T05:58:42-04:00",
+    "tags": [],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 34,
+    "match_reasons": [
+      "Core skills evidenced: Python, REST, Docker",
+      "Adjacent skills evidenced: CI/CD",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: backend_services, architecture, data_storage, production_quality"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "microservices",
+      "AWS",
+      "SQL",
+      "PostgreSQL",
+      "distributed systems",
+      "event-driven architecture",
+      "system design"
+    ],
+    "score_breakdown": {
+      "skills": 7,
+      "role": 0,
+      "seniority": 9,
+      "responsibilities": 16,
+      "domain": 2,
+      "location": 0,
+      "penalty": 0
     },
     "sources": [
       "Company boards"
@@ -609,26 +647,30 @@
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
-    "score": 12,
+    "score": 23,
     "match_reasons": [
-      "Matched skills: Python"
+      "Core skills evidenced: Python",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: backend_services, cloud_infrastructure, production_quality"
     ],
     "skill_gaps": [
       "FastAPI",
-      "Django",
-      "Flask",
       "REST",
       "microservices",
       "AWS",
-      "Lambda",
-      "SQS"
+      "Docker",
+      "SQL",
+      "PostgreSQL",
+      "distributed systems"
     ],
     "score_breakdown": {
-      "skills": 3,
-      "role": 5,
-      "seniority": 0,
-      "location": 4,
-      "domain": 0
+      "skills": 2,
+      "role": 0,
+      "seniority": 9,
+      "responsibilities": 12,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
     },
     "sources": [
       "Company boards"
