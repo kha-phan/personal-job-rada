@@ -32,6 +32,8 @@ jobs:
           cache: pip
           cache-dependency-path: backend/requirements.txt
       - run: pip install -r backend/requirements.txt
+      - name: Run scanner regression tests
+        run: python -m unittest discover -s backend/tests -v
       - run: python -m backend.run_pipeline
       - name: Commit refreshed data
         run: |
