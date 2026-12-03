@@ -214,5 +214,14 @@
     "locations": "Vietnam",
     "source": "Official careers portal",
     "feed_status": "careers_link_only"
+  },
+  {
+    "id": "company-25",
+    "name": "WorldQuant",
+    "sector": "Quantitative finance, research & technology",
+    "careers_url": "https://www.worldquant.com/careers/",
+    "locations": "Vietnam / Global",
+    "source": "Greenhouse public job board",
+    "feed_status": "greenhouse_connected"
   }
 ]
