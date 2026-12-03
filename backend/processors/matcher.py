@@ -36,7 +36,7 @@ RESPONSIBILITY_GROUPS = {
     "data_storage": ("database", "sql", "postgres", "dynamodb", "mongodb", "data model"),
     "production_quality": ("production", "reliability", "monitoring", "testing", "observability", "performance"),
 }
-GENERIC_TITLE_WORDS = {"senior", "sr", "lead", "staff", "principal", "engineer", "software", "developer", "the", "and"}
+GENERIC_TITLE_WORDS = {"senior", "sr", "lead", "staff", "principal", "engineer", "developer", "the", "and"}
 
 def clean_text(value):
     if isinstance(value, (list, tuple, set)):
