@@ -52,16 +52,21 @@ async def _json(client, url, *, params=None, method="GET", payload=None):
     for attempt in range(4):
         try:
             response = await client.request(method, url, params=params, json=payload)
-            if response.status_code == 429:
+            if response.status_code in (408, 425, 429, 500, 502, 503, 504):
+                last = httpx.HTTPStatusError(
+                    f"Retryable HTTP {response.status_code}",
+                    request=response.request,
+                    response=response,
+                )
+                if attempt < 3:
+                    retry_after = response.headers.get("Retry-After", "")
+                    delay = min(2 ** attempt, 12)
+                    if retry_after.isdigit():
+                        delay = min(max(int(retry_after), 1), 30)
+                    await asyncio.sleep(delay)
+                    continue
                 response.raise_for_status()
-            if response.status_code in (500, 502, 503, 504):
-                delay = min(2 ** attempt, 12)
-                retry_after = response.headers.get("Retry-After")
-                if retry_after and retry_after.isdigit():
-                    delay = min(int(retry_after), 20)
-                await asyncio.sleep(delay)
-                last = httpx.HTTPStatusError(f"Retryable HTTP {response.status_code}", request=response.request, response=response)
-                continue
+            response.raise_for_status()
             response.raise_for_status()
             return response.json()
         except (httpx.TimeoutException, httpx.TransportError) as exc:
