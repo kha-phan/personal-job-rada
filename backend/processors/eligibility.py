@@ -55,6 +55,7 @@ def is_relevant_role(job):
         "python engineer", "python developer", "ai engineer", "machine learning engineer",
         "ml engineer", "platform engineer", "site reliability", " sre", "devops engineer",
         "infrastructure engineer", "data engineer", "full-stack engineer", "full stack engineer",
-        "full-stack developer", "full stack developer", "api engineer"
+        "full-stack developer", "full stack developer", "api engineer",
+        "quantitative developer", "quant developer"
     )
     return any(term in title for term in terms)
