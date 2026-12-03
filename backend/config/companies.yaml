@@ -3,6 +3,10 @@ companies:
     source: greenhouse
     board: axon
     careers_url: "https://job-boards.greenhouse.io/axon"
+  - company: "WorldQuant"
+    source: greenhouse
+    board: worldquant
+    careers_url: "https://job-boards.greenhouse.io/worldquant"
   - company: "Techcombank"
     source: career_page
     careers_url: "https://techcombankjobs.com/"
