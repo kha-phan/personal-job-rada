@@ -223,5 +223,23 @@
     "locations": "Vietnam / Global",
     "source": "Greenhouse public job board",
     "feed_status": "greenhouse_connected"
+  },
+  {
+    "id": "company-26",
+    "name": "Symbotic",
+    "sector": "Robotics, warehouse automation & AI",
+    "careers_url": "https://symbotic.wd504.myworkdayjobs.com/symbotic",
+    "locations": "Vietnam / Ho Chi Minh City / Global",
+    "source": "Workday public job board",
+    "feed_status": "workday_connected"
+  },
+  {
+    "id": "company-27",
+    "name": "Employment Hero",
+    "sector": "HR technology & SaaS",
+    "careers_url": "https://employmenthero.com/careers/",
+    "locations": "Vietnam / Remote / Global",
+    "source": "Official careers page",
+    "feed_status": "career_page_scan"
   }
 ]
