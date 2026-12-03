@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T14:48:49.658589+00:00",
-  "job_count": 8,
+  "updated_at": "2026-12-03T15:11:27.579725+00:00",
+  "job_count": 7,
   "official_job_count": 21,
   "official_company_count": 3,
   "raw_source_counts": {
@@ -9,15 +9,15 @@
     "Remotive": 15,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 243,
-    "Company boards": 716
+    "Jobicy": 241,
+    "Company boards": 717
   },
   "source_counts": {
     "RemoteOK": 0,
     "We Work Remotely": 0,
     "Remotive": 3,
     "Arbeitnow": 0,
-    "Himalayas": 1,
+    "Himalayas": 0,
     "Jobicy": 4,
     "Company boards": 21
   },
@@ -26,27 +26,26 @@
     "We Work Remotely": 24,
     "Remotive": 8,
     "Arbeitnow": 299,
-    "Himalayas": 98,
-    "Jobicy": 234,
-    "Company boards": 666
+    "Himalayas": 100,
+    "Jobicy": 232,
+    "Company boards": 667
   },
   "excluded_role_counts": {
     "RemoteOK": 7,
     "We Work Remotely": 1,
     "Remotive": 4,
     "Arbeitnow": 1,
-    "Himalayas": 1,
+    "Himalayas": 0,
     "Jobicy": 5,
     "Company boards": 29
   },
   "excluded_reason_counts": {
-    "Excluded: job location is outside Vietnam or not specified.": 1196,
+    "Excluded: job location is outside Vietnam or not specified.": 1204,
     "Excluded: role is restricted to another country.": 72,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 154
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 147
   },
   "sources": [
     "Remotive",
-    "Himalayas",
     "Jobicy"
   ],
   "official_source_counts": {
@@ -120,9 +119,9 @@
       "excluded_role": 0
     },
     "Grab Vietnam": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "Grab Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.grab.careers/en/vietnam-openings/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -213,9 +212,9 @@
       "excluded_role": 0
     },
     "Marvell Technology": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "Marvell Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.marvell.com/company/careers.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -253,9 +252,9 @@
       "excluded_role": 0
     },
     "VinSmart Future": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -318,8 +317,12 @@
     },
     "Symbotic": {
       "status": "ok",
-      "jobs": 145,
+      "jobs": 146,
       "sample": [
+        {
+          "title": "Technical Program Manager - Software",
+          "location": "USA Wilmington, MA - HQ"
+        },
         {
           "title": "Embedded Software Engineer",
           "location": "USA Wilmington, MA - HQ"
@@ -335,14 +338,10 @@
         {
           "title": "Cell Operator",
           "location": "USA Joliet, IL"
-        },
-        {
-          "title": "Cell Operator",
-          "location": "USA Las Vegas, NV"
         }
       ],
       "eligible": 6,
-      "excluded_location": 136,
+      "excluded_location": 137,
       "excluded_role": 3
     },
     "Employment Hero": {
@@ -356,13 +355,10 @@
   },
   "eligibility_policy": "Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.",
   "errors": [
-    "Grab Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.grab.careers/en/vietnam-openings/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "McKinsey & Company: ReadTimeout: ",
-    "Marvell Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.marvell.com/company/careers.html'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-    "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "OPSWAT Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.opswat.com/careers/open-positions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "Backbase Vietnam: HTTPStatusError: Client error '404 Not Found' for url 'https://www.backbase.com/company/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
     "Galaxy FinX: ConnectError: [Errno -5] No address associated with hostname",
