@@ -8,6 +8,7 @@ from backend.sources.wwr import fetch_jobs as fetch_wwr
 from backend.sources.remotive import fetch_jobs as fetch_remotive
 from backend.sources.arbeitnow import fetch_jobs as fetch_arbeitnow
 from backend.sources.himalayas import fetch_jobs as fetch_himalayas
+from backend.sources.jobicy import fetch_jobs as fetch_jobicy
 from backend.sources.company_boards import fetch_company_jobs
 from backend.processors.matcher import score_job
 from backend.processors.eligibility import assess_vietnam_eligibility, is_relevant_role
@@ -40,7 +41,7 @@ async def main():
     results=await asyncio.gather(
       safe_call("RemoteOK",fetch_remoteok()),safe_call("We Work Remotely",asyncio.to_thread(fetch_wwr)),
       safe_call("Remotive",fetch_remotive()),safe_call("Arbeitnow",fetch_arbeitnow()),
-      safe_call("Himalayas",fetch_himalayas()),safe_call("Company boards",fetch_company_jobs(cfg)))
+      safe_call("Himalayas",fetch_himalayas()),safe_call("Jobicy",fetch_jobicy()),safe_call("Company boards",fetch_company_jobs(cfg)))
     jobs={}; official_jobs={}; errors=[]; raw_counts={}; eligible_counts={}; excluded_counts={}; role_excluded_counts={}; excluded_reasons={}; official_excluded=0; official_statuses={}; official_eligible_counts={}; official_role_excluded={}; official_location_excluded={}
     for name,result,error in results:
         if error:
