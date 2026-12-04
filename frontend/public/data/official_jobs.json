@@ -42,6 +42,53 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "R8421",
+    "title": "Senior Software Engineer (DevOps, Platform)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "Who we are With its A.I.-powered robotic technology platform, Symbotic is changing the way consumer goods move through the supply chain. Intelligent software orchestrates advanced robots in a high-density, end-to-end system – reinventing warehouse automation for increased efficiency, speed and flexibility. What we need Symbotic is seeking a highly skilled Senior Software Engineer (DevOps, Platform) to join our team. This role is heavily focused on software deployment, Kubernetes platform operations, production troubleshooting, and robotics system support rather than traditional software development. The ideal candidate will possess deep expertise in Kubernetes administration, deployment management, distributed systems troubleshooting, and production operations. This individual will play a critical role in deploying, maintaining, and supporting the software platforms that power Symbotic's advanced warehouse automation and robotics solutions. What we do The T3 Software Engineer team is responsible for building, deploying, operating, and supporting mission-critical software systems that drive warehouse automation at scale. We partner closely with Robotics, Controls, Infrastructure, DevOps, QA, and Product teams to ensure reliable deployments and stable operations across development, staging, customer, and production environments. What you’ll do Deploy, manage, upgrade, and support containerized applications across multiple Kubernetes environments. Own end-to-end deployment activities, including release planning, execution, validation, rollback, and production readiness. Manage and troubleshoot Kubernetes clusters, ensuring reliability, availability, and operational excellence. Support software releases across customer, staging, and production environments. Drive operational improvements to increase deployment efficiency and platform stability. Support large-scale Kubernetes environments including deployment, scaling, upgrades, cluster administration, and incident response. Troubleshoot complex infrastructure issues involving networking, storage, compute, service communication, and application performance. Partner with Robotics, Controls, Infrastructure, QA, and Software Engineering teams to diagnose and resolve deployment and production issues. Participate in release readiness reviews and ensure successful deployment execution across multiple environments. Improve deployment processes, operational procedures, and platform stability through continuous process improvement. What you’ll need Minimum 7 years of experience in software engineering, release engineering, site reliability engineering, platform engineering, or deployment engineering roles. Deep hands-on Kubernetes experience, including: Cluster administration, Application deployment, Scaling and performance tuning, Networking and ingress troubleshooting, Storage management, Cluster upgrades and lifecycle management, Production incident response Strong troubleshooting and debugging skills in complex distributed systems. Strong Linux administration experience and working knowledge of Windows environments. Experience with container technologies including Docker and Kubernetes. Experience with CI/CD platforms such as Jenkins, GitHub Actions, Azure DevOps, or similar technologies. Strong knowledge of Git workflows, release management, and deployment practices. Working proficiency in Python and Shell scripting, with an emphasis on operational automation rather than application development. Understanding of microservices architectures and distributed application deployments. Ability to independently manage high-priority production issues and drive them through resolution. A track record of working effectively across multiple teams in a globally distributed environment. Preferred qualifications Experience supporting robotics, warehouse automation, industrial automation, or autonomous systems. Understanding how robotics software, edge services, backend platforms, and infrastructure interact in large-scale operational environments. Experience with observability platforms including Prometheus, Grafana, ELK, Open Telemetry, or similar tools. Experience with GitOps technologies such as ArgoCD or Flux. Exposure to enterprise Kubernetes platforms including Rancher, OpenShift, or Tanzu. Experience supporting deployments in customer-facing or operational environments. Familiarity with cloud platforms such as AWS, Azure, or GCP. Strong judgment under pressure and the ability to communicate effectively during critical production incidents. Ability to identify operational inefficiencies and proactively automate repetitive tasks. Our Environment Up to 10% of travel may be required. Employees must have a valid driver’s license and the ability to drive and/or fly to client and other customer locations. Employees may be required to use a personal credit card for business travel expenses, which are reimbursed based on the program guidelines. Eligible employees may receive a corporate credit card based on role and travel requirements, but a personal credit card may be needed during onboarding until the corporate card is issued. About Symbotic Symbotic is an automation technology leader reimagining the supply chain with its end-to-end, AI-powered robotic and software platform. Symbotic reinvents the warehouse as a strategic asset for the world’s largest retail, wholesale, and food & beverage companies. Applying next-gen technology, high-density storage and machine learning to solve today's complex distribution challenges, Symbotic enables companies to move goods with unmatched speed, agility, accuracy and efficiency. As the backbone of commerce the Symbotic platform transforms the flow of goods and the economics of supply chain for its customers. For more information, visit www.symbotic.com . We are a community of innovators, collaborators and pioneers who embrace our differences, because we know unique perspectives make us stronger and smarter. Every perspective matters. We depend on the collective voices of our employees, customers and community to help guide us as we build a better place to work – for you and the world. That’s why we’re proud to be an equal opportunity employer. We do not discriminate based on race, color, ethnicity, ancestry, religion, sex, national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, gender expression, veteran status, or genetic information.",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-Engineer--Python--Kubernetes-_R8421",
+    "source": "Workday · Symbotic",
+    "posted_at": "2026-11-16",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 70,
+    "match_reasons": [
+      "Core skills evidenced: Python, microservices, AWS, Docker, distributed systems",
+      "Adjacent skills evidenced: Kubernetes, CI/CD",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "SQL",
+      "PostgreSQL",
+      "event-driven architecture",
+      "system design",
+      "Kafka"
+    ],
+    "score_breakdown": {
+      "skills": 10,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 16,
+      "domain": 4,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "7694613003",
     "title": "Senior Backend Software Engineer I",
     "company": "Axon Enterprise",
@@ -212,6 +259,53 @@
       "seniority": 15,
       "responsibilities": 16,
       "domain": 2,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "R7947",
+    "title": "Senior Software Engineer (C#, React)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "Who we are With its A.I.-powered robotic technology platform, Symbotic is changing the way consumer goods move through the supply chain. Intelligent software orchestrates advanced robots in a high-density, end-to-end system – reinventing warehouse automation for increased efficiency, speed and flexibility. What we need We are looking for a Senior Software Engineer (C#, React) to join our Software Engineering team within our Technology organization . Your job will be to design, build, and deliver real-time applications that support the production management of mobile robots, lifts, cases, and warehouse automation hardware. As a senior technical contributor, you will help develop production-quality software across web, desktop, mobile, and backend platforms while collaborating closely with engineers, product managers, and cross-functional teams. What we do The Software Engineering Team is part of the Technology organization , which is responsible for building and delivering the software platforms that power Symbotic's AI-driven warehouse automation solutions. Our teams develop the applications, services, and user experiences that enable real-time control, monitoring, and optimization of robotic systems used by some of the world's largest retail, wholesale, and food & beverage companies. What you’ll do Design and develop real-time applications for production management of mobile robots, lifts, cases, and hardware Develop applications that span desktop, mobile and web technology stacks utilizing the following technologies: recent React or Angular, C# .NET, XAML, RabbitMQ, SQL Build responsive React components and modules (HTML, CSS/SCSS, TypeScript) with a focus on reusable patterns Integrate with backend services: consume REST APIs, exchange messages via RabbitMQ, and leverage SignalR for real-time updates Write maintainable code with unit tests; contribute to end-to-end and component tests as needed Collaborate with other development teams and product managers to break down requirements, define API contracts, and execute new business requirements Communicate effectively with engineers, UX/UI, DevOps, and management; provide clear written designs, status updates, and documentation Implement and maintain internationalization and localization across the product Maintain regular collaboration overlap during 9am–5pm Eastern Time What you’ll need Degree in Computer Science, a related technical discipline, or related experience 4–8 years’ professional experience developing software applications Excellent verbal and written communication skills, including with engineers, UX/UI, DevOps, and management Minimum 3 years of experience with HTML, CSS/SCSS, TypeScript, and React or Angular Minimum 3 years of experience in C# and .NET Experience with RabbitMQ and SignalR Self-motivated, with an ability to learn quickly and independently, and work in a dynamic agile environment with cross functional and remote teams Our Environment Up to 10% of travel may be required. Employees must have a valid driver’s license and the ability to drive and/or fly to client and other customer locations. Employees may be required to use a personal credit card for business travel expenses, which are reimbursed based on the program guidelines. Eligible employees may receive a corporate credit card based on role and travel requirements, but a personal credit card may be needed during onboarding until the corporate card is issued. About Symbotic Symbotic is an automation technology leader reimagining the supply chain with its end-to-end, AI-powered robotic and software platform. Symbotic reinvents the warehouse as a strategic asset for the world’s largest retail, wholesale, and food & beverage companies. Applying next-gen technology, high-density storage and machine learning to solve today's complex distribution challenges, Symbotic enables companies to move goods with unmatched speed, agility, accuracy and efficiency. As the backbone of commerce the Symbotic platform transforms the flow of goods and the economics of supply chain for its customers. For more information, visit www.symbotic.com . We are a community of innovators, collaborators and pioneers who embrace our differences, because we know unique perspectives make us stronger and smarter. Every perspective matters. We depend on the collective voices of our employees, customers and community to help guide us as we build a better place to work – for you and the world. That’s why we’re proud to be an equal opportunity employer. We do not discriminate based on race, color, ethnicity, ancestry, religion, sex, national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, gender expression, veteran status, or genetic information.",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-Engineer--C---React-_R7947",
+    "source": "Workday · Symbotic",
+    "posted_at": "2026-11-16",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 57,
+    "match_reasons": [
+      "Core skills evidenced: SQL",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, data_storage, production_quality"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "PostgreSQL",
+      "distributed systems"
+    ],
+    "score_breakdown": {
+      "skills": 2,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 12,
+      "domain": 3,
       "location": 0,
       "penalty": 0
     },
@@ -497,6 +591,96 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "R8422",
+    "title": "Staff Software Engineer (DevOps, Platform)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R8422",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Staff-Software-Engineer--Python--Kubernetes-_R8422",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 18 Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 40,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "R7941",
+    "title": "Staff Software Engineer (C#, React)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R7941",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Staff-Software-Engineer--C---React-_R7941",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 18 Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 40,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "7675624003",
     "title": "Senior Embedded Software Engineer II",
     "company": "Axon Enterprise",
@@ -590,6 +774,51 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "R8420",
+    "title": "Software Engineer (DevOps, Platform)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R8420",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 23 Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 34,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Seniority not explicit in title"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "4658486006",
     "title": "Full Stack Engineer",
     "company": "WorldQuant",
@@ -625,6 +854,94 @@
       "seniority": 9,
       "responsibilities": 16,
       "domain": 2,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "JR2026438",
+    "title": "Senior NPI Infrastructure Engineer",
+    "company": "NVIDIA Vietnam",
+    "location": "Vietnam, Remote",
+    "description": "JR2026438",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Remote/Senior-NPI-Infrastructure-Engineer_JR2026438",
+    "source": "Workday · NVIDIA Vietnam",
+    "posted_at": "Posted 30+ Days Ago",
+    "tags": [],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 31,
+    "match_reasons": [
+      "Adjacent platform/SRE role family",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 16,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "R8517",
+    "title": "Lead/ Manager, Deployment and Support (DevOps, SRE)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R8517",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Senior-Manager--Tier-3-Deployment-and-Support_R8517",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 15 Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 31,
+    "match_reasons": [
+      "Adjacent platform/SRE role family",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 16,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
       "location": 0,
       "penalty": 0
     },
