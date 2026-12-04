@@ -1,19 +1,19 @@
 {
-  "updated_at": "2026-12-03T22:06:23.184506+00:00",
-  "job_count": 7,
+  "updated_at": "2026-12-04T11:31:52.908088+00:00",
+  "job_count": 8,
   "official_job_count": 21,
   "official_company_count": 3,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
-    "Remotive": 15,
+    "Remotive": 16,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 253,
-    "Company boards": 718
+    "Jobicy": 257,
+    "Company boards": 722
   },
   "source_counts": {
-    "RemoteOK": 0,
+    "RemoteOK": 1,
     "We Work Remotely": 0,
     "Remotive": 3,
     "Arbeitnow": 0,
@@ -25,26 +25,27 @@
     "RemoteOK": 91,
     "We Work Remotely": 24,
     "Remotive": 8,
-    "Arbeitnow": 300,
-    "Himalayas": 100,
-    "Jobicy": 244,
-    "Company boards": 668
+    "Arbeitnow": 299,
+    "Himalayas": 99,
+    "Jobicy": 248,
+    "Company boards": 671
   },
   "excluded_role_counts": {
-    "RemoteOK": 9,
+    "RemoteOK": 8,
     "We Work Remotely": 1,
-    "Remotive": 4,
-    "Arbeitnow": 0,
-    "Himalayas": 0,
+    "Remotive": 5,
+    "Arbeitnow": 1,
+    "Himalayas": 1,
     "Jobicy": 5,
-    "Company boards": 29
+    "Company boards": 30
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 70,
-    "Excluded: job location is outside Vietnam or not specified.": 1204,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 161
+    "Excluded: role is restricted to another country.": 71,
+    "Excluded: job location is outside Vietnam or not specified.": 1256,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 113
   },
   "sources": [
+    "RemoteOK",
     "Remotive",
     "Jobicy"
   ],
@@ -54,12 +55,8 @@
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 481,
+      "jobs": 482,
       "sample": [
-        {
-          "title": "Account Executive, CEW",
-          "location": "Ohio-Remote, United States"
-        },
         {
           "title": "Account Executive, CEW",
           "location": "Wisconsin-Remote"
@@ -67,6 +64,10 @@
         {
           "title": "Account Executive, CEW",
           "location": "Chicago, Illinois, United States"
+        },
+        {
+          "title": "Account Executive, CEW",
+          "location": "Ohio-Remote, United States"
         },
         {
           "title": "Account Executive, Corrections",
@@ -79,7 +80,7 @@
       ],
       "eligible": 7,
       "excluded_location": 467,
-      "excluded_role": 7
+      "excluded_role": 8
     },
     "WorldQuant": {
       "status": "ok",
@@ -91,11 +92,11 @@
         },
         {
           "title": "AI Software Developer",
-          "location": "Yerevan"
+          "location": "Budapest"
         },
         {
           "title": "AI Software Developer",
-          "location": "Budapest"
+          "location": "Yerevan"
         },
         {
           "title": "Analyst - Portfolio and Treasury Services",
@@ -317,8 +318,20 @@
     },
     "Symbotic": {
       "status": "ok",
-      "jobs": 144,
+      "jobs": 147,
       "sample": [
+        {
+          "title": "BIM Coordinator",
+          "location": "USA Remote & Travel"
+        },
+        {
+          "title": "BIM Coordinator",
+          "location": "USA Wilmington, MA - HQ"
+        },
+        {
+          "title": "Technical Program Manager",
+          "location": "USA Austin, TX"
+        },
         {
           "title": "Technical Program Manager - Software",
           "location": "USA Wilmington, MA - HQ"
@@ -326,22 +339,10 @@
         {
           "title": "Embedded Software Engineer",
           "location": "USA Wilmington, MA - HQ"
-        },
-        {
-          "title": "Site Engineer",
-          "location": "USA Lathrop, CA"
-        },
-        {
-          "title": "General Manager",
-          "location": "USA West Jefferson, OH"
-        },
-        {
-          "title": "Cell Operator",
-          "location": "USA Joliet, IL"
         }
       ],
       "eligible": 6,
-      "excluded_location": 135,
+      "excluded_location": 138,
       "excluded_role": 3
     },
     "Employment Hero": {

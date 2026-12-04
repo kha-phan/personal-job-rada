@@ -153,6 +153,61 @@
     "eligibility_reason": "Eligible: location explicitly allows worldwide / any location."
   },
   {
+    "slug": "remote-staff-software-engineer-freenome-1138495",
+    "id": "remoteok-1138495",
+    "epoch": 1796276422,
+    "date": "2026-12-03T05:40:22+00:00",
+    "company": "Freenome",
+    "company_logo": "",
+    "position": "Staff Software Engineer",
+    "tags": [
+      "programming"
+    ],
+    "description": "  About this opportunity:     \n  In this role, you will design and build reliable, maintainable, scalable architectures that drive our life-saving mission to transform cancer detection. You will join a cross-functional group of scientists and engineers, navigating complex technical challenges in a dynamic and regulated environment to deliver impactful commercial screening and diagnostic solutions. We are looking for an experienced technical leader who excels at communication, values constructive collaboration, passionate about best practices and producing quality software, and brings a mindful, transparent approach to software development. This role will have a significant impact on the continued growth of an organization dedicated to changing the entire landscape of cancer.  \n  The role reports to Senior Manager, Clinical Interfaces. This is a remote position, based out of our headquarters in Brisbane, California.Â    \n  What youâll do:  \n  As a Staff Software Engineer in the Clinical Interfaces team, you will spearhead key product initiatives aligned with broader business objectives, guiding technical strategy from initial concept through successful execution. In this role, you will operate with high autonomy, collaborate cross-functionally across engineering, and serve as a champion for software engineering hygiene and culture within and across teams.  \n \n  Guide technical design across complex, mission-critical systems. Weigh impacts across teams, contribute to architectural decisions, and help shape long-term roadmaps.   \n  Establish clear initiative priorities while guiding teams to align efforts with broader objectives and capacity, continuously recalibrating focus as needs evolve.   \n  Deliver high-quality, maintainable software. Plan complex technical work into manageable changes without disrupting business or dependent teams.   \n  Work across engineering, product, science, and design to move shared objectives forward. Communicate technical topics clearly to different audiences and choose effective forums for decisions and updates.   \n  Collaborate within and across teams for design review, integration and dependency planning. Develop best practices for these processes, taking a mindful, transparent, and humane approach to your work and your interactions with others.   \n  Coach and delegate problem solving through code reviews and pairing. Give actionable technical feedback, and facilitate debriefs that recognize accomplishments and identify lessons.   \n  Guide and champion engineering hygiene and culture as a core part of the engineering backbone.   \n  Proactively look for potential roadblocks, characterize root causes to problems, and collaborate with appropriate stakeholders to effectively plan solutions.   \n  Model our values and principles in daily work. Look for ways to reinforce them, support othersâ growth, and strengthen our culture.   \n \n  Must haves:  \n \n  BS or higher in computer science or a related technical field, or comparable experience.  \n  Typically 12 years hands-on experience as a part of a software development team successfully shipping a software product (or equivalent combination of graduate education and experience).  \n  Extensive hands-on experience delivering production software, with deep expertise in multiple areas of a codebase or related technical disciplines.  \n  Strong experience designing and building scalable backend and frontend applications and service-oriented cloud-native architectures. Proficiency in Python, Javascript/Typescript or similar languages, and experience with modern web frameworks.  \n  A consistent track record of producing high-quality, maintainable code, breaking complex work into manageable releases, and addressing technical debt.  \n  Experience verifying software quality through testing at multiple levels, including unit, integration, and end-to-end testing.  \n  Excellent written and verbal communication skills.  \n  Skill in coaching and delegating problem solving, working across functions, and communicating technical information clearly to varied audiences.  \n  A record of leading technical work across complex, mission-critical systems, including architectural decisions that account for impacts across teams and systems.  \n  Experience working with Cloud Infrastructure services (Event Messaging, Cloud Storage, Caching, Load Balancing, Monitoring and Alerts) and Infrastructure As Code (Terraform, Pulumi).   \n \n  Nice to haves:  \n \n  Experience working with Software as a Medical Device, or similar software in healthcare that comply with a high degree of quality and regulatory standards.  \n  Direct experience with clinical interoperability standards such as FHIR and HL7.  \n  Experience building transactional or analytical data interfaces with EHR/EHR systems.  \n  Experience designing, developing, and managing production software with high PHI/PII exposure.   \n \n  Benefits and additional information:  \n  The US target range of our   base salary rate   for new hires is $188,275.00 - $270,375.00  . You will also be eligible to receive equity, cash bonuses, and a full range of medical, financial, and other benefits depending on the position offered.Â  Please note that individual total compensation for this position will be determined at the Companyâs sole discretion and may vary based on several factors, including but not limited to, location, skill level, years and depth of relevant experience, and education. We invite you to check out our career page @   freenome.com/job-openings/     for additional company information.Â Â   \n  Freenome is proud to be an equal-opportunity employer, and we value diversity. Freenome does not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local   law.  \n   Applicants have rights under Federal Employment Laws.Â Â    \n \n    Family &amp; Medical Leave Act (FMLA)    \n    Equal Employment Opportunity (EEO)    \n    Employee Polygraph Protection Act (EPPA)    \n \n   California applicants please review the CCPA Notice at Collection here:   \n \n    California Consumer Privacy Act (CCPA)    \n \n    #LI-REMOTE      Please mention the word **HUMOUR** and tag RNC4yNDYuNjIuMjMw when applying to show you read the job post completely (#RNC4yNDYuNjIuMjMw). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+    "location": "Worldwide",
+    "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+    "original": true,
+    "salary_min": 0,
+    "salary_max": 0,
+    "logo": "",
+    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-freenome-1138495",
+    "title": "Staff Software Engineer",
+    "posted_at": "2026-12-03T05:40:22+00:00",
+    "source": "RemoteOK",
+    "salary": "",
+    "score": 60,
+    "match_reasons": [
+      "Core skills evidenced: Python",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL",
+      "distributed systems"
+    ],
+    "score_breakdown": {
+      "skills": 2,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 16,
+      "domain": 2,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "RemoteOK"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: location explicitly allows worldwide / any location."
+  },
+  {
     "id": "2091137",
     "title": "Senior Data Engineer",
     "company": "Lemon.io",
