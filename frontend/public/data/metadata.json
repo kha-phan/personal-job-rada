@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T15:35:55.164435+00:00",
+  "updated_at": "2026-12-06T21:17:12.235872+00:00",
   "job_count": 10,
   "official_job_count": 22,
   "official_company_count": 4,
@@ -9,7 +9,7 @@
     "Remotive": 14,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 263,
+    "Jobicy": 264,
     "Company boards": 751
   },
   "source_counts": {
@@ -23,26 +23,26 @@
   },
   "excluded_source_counts": {
     "RemoteOK": 89,
-    "We Work Remotely": 24,
+    "We Work Remotely": 25,
     "Remotive": 6,
-    "Arbeitnow": 299,
+    "Arbeitnow": 298,
     "Himalayas": 100,
-    "Jobicy": 241,
+    "Jobicy": 242,
     "Company boards": 672
   },
   "excluded_role_counts": {
     "RemoteOK": 8,
-    "We Work Remotely": 1,
+    "We Work Remotely": 0,
     "Remotive": 5,
-    "Arbeitnow": 0,
+    "Arbeitnow": 1,
     "Himalayas": 0,
     "Jobicy": 18,
     "Company boards": 57
   },
   "excluded_reason_counts": {
     "Excluded: role is restricted to another country.": 73,
-    "Excluded: job location is outside Vietnam or not specified.": 1241,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 117
+    "Excluded: job location is outside Vietnam or not specified.": 1252,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 107
   },
   "sources": [
     "RemoteOK",
@@ -68,15 +68,15 @@
         },
         {
           "title": "Account Executive, CEW",
-          "location": "Wisconsin-Remote"
-        },
-        {
-          "title": "Account Executive, CEW",
           "location": "Chicago, Illinois, United States"
         },
         {
+          "title": "Account Executive, CEW",
+          "location": "Wisconsin-Remote"
+        },
+        {
           "title": "Account Executive, Corrections",
-          "location": "New York, New York, United States"
+          "location": "Columbia, South Carolina, United States"
         }
       ],
       "eligible": 7,
