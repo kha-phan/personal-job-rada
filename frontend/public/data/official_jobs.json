@@ -455,61 +455,14 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
-    "id": "R7941",
-    "title": "Staff Software Engineer (C#, React)",
-    "company": "Symbotic",
-    "location": "VNM Ho Chi Minh",
-    "description": "Who we are With its A.I.-powered robotic technology platform, Symbotic is changing the way consumer goods move through the supply chain. Intelligent software orchestrates advanced robots in a high-density, end-to-end system – reinventing warehouse automation for increased efficiency, speed and flexibility. What we need We are looking for a Staff Software Engineer (C#, React) to join our Software Engineering team within our Technology organization . Your job will be to design, build, and deliver real-time applications that support the production management of mobile robots, lifts, cases, and warehouse automation hardware. As a senior technical contributor, you will help develop production-quality software across web, desktop, mobile, and backend platforms while collaborating closely with engineers, product managers, and cross-functional teams. What we do The Software Engineering Team is part of the Technology organization , which is responsible for building and delivering the software platforms that power Symbotic's AI-driven warehouse automation solutions. Our teams develop the applications, services, and user experiences that enable real-time control, monitoring, and optimization of robotic systems used by some of the world's largest retail, wholesale, and food & beverage companies. What you’ll do Design and develop real-time applications for production management of mobile robots, lifts, cases, and hardware Develop applications that span desktop, mobile and web technology stacks utilizing the following technologies: recent React or Angular, C# .NET, XAML, RabbitMQ, SQL Build responsive React components and modules (HTML, CSS/SCSS, TypeScript) with a focus on reusable patterns Integrate with backend services: consume REST APIs, exchange messages via RabbitMQ, and leverage SignalR for real-time updates Write maintainable code with unit tests; contribute to end-to-end and component tests as needed Collaborate with other development teams and product managers to break down requirements, define API contracts, and execute new business requirements Communicate effectively with engineers, UX/UI, DevOps, and management; provide clear written designs, status updates, and documentation Implement and maintain internationalization and localization across the product Maintain regular collaboration overlap during 9am–5pm Eastern Time What you’ll need Degree in Computer Science, a related technical discipline, or related experience Minimum 8 years’ professional experience developing software applications Excellent verbal and written communication skills, including with engineers, UX/UI, DevOps, and management Minimum 3 years of experience with HTML, CSS/SCSS, TypeScript, and React or Angular Minimum 3 years of experience in C# and .NET Experience with RabbitMQ and SignalR Self-motivated, with an ability to learn quickly and independently, and work in a dynamic agile environment with cross functional and remote teams Our Environment Up to 10% of travel may be required. Employees must have a valid driver’s license and the ability to drive and/or fly to client and other customer locations. Employees may be required to use a personal credit card for business travel expenses, which are reimbursed based on the program guidelines. Eligible employees may receive a corporate credit card based on role and travel requirements, but a personal credit card may be needed during onboarding until the corporate card is issued. About Symbotic Symbotic is an automation technology leader reimagining the supply chain with its end-to-end, AI-powered robotic and software platform. Symbotic reinvents the warehouse as a strategic asset for the world’s largest retail, wholesale, and food & beverage companies. Applying next-gen technology, high-density storage and machine learning to solve today's complex distribution challenges, Symbotic enables companies to move goods with unmatched speed, agility, accuracy and efficiency. As the backbone of commerce the Symbotic platform transforms the flow of goods and the economics of supply chain for its customers. For more information, visit www.symbotic.com . We are a community of innovators, collaborators and pioneers who embrace our differences, because we know unique perspectives make us stronger and smarter. Every perspective matters. We depend on the collective voices of our employees, customers and community to help guide us as we build a better place to work – for you and the world. That’s why we’re proud to be an equal opportunity employer. We do not discriminate based on race, color, ethnicity, ancestry, religion, sex, national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, gender expression, veteran status, or genetic information.",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Staff-Software-Engineer--C---React-_R7941",
-    "source": "Workday · Symbotic",
-    "posted_at": "2026-11-16",
-    "tags": [
-      "Full time"
-    ],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 52,
-    "match_reasons": [
-      "Core skills evidenced: SQL",
-      "Strong target-title alignment",
-      "Senior/lead title signal",
-      "Relevant responsibilities: backend_services, data_storage, production_quality"
-    ],
-    "skill_gaps": [
-      "Python",
-      "FastAPI",
-      "REST",
-      "microservices",
-      "AWS",
-      "Docker",
-      "PostgreSQL",
-      "distributed systems"
-    ],
-    "score_breakdown": {
-      "skills": 2,
-      "role": 25,
-      "seniority": 10,
-      "responsibilities": 12,
-      "domain": 3,
-      "location": 0,
-      "penalty": 0
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
     "id": "4732667006",
     "title": "Software Engineer (Java/Python)",
     "company": "WorldQuant",
     "location": "Hanoi OR Ho Chi Minh City",
-    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.    What You’ll Do:      Build and enhance backend services and data pipelines in Java or Python to process data from multiple sources.   Work on various parts of the system and learn how data flows from ingestion through processing to downstream applications.   Write well-tested code and participate in code reviews, design discussions, and agile team practices.   Write and optimize SQL queries for high-volume datasets.   Help deploy, monitor, and support production systems with guidance from senior engineers.   Investigate data quality and processing issues, identify root causes, and help implement fixes.   Collaborate with engineering teams and business stakeholders to understand requirements.&nbsp;      What You’ll Bring:      0-3 years of professional software engineering experience, or strong internships and projects, with proficiency in  Java or Python :    Java: solid object-oriented design, collections, and basic concurrency   Python: solid fundamentals, and familiarity with pandas/NumPy and virtual environments or packaging tools   Willingness to work in a mixed Java/Python codebase       Strong foundation in data structures, algorithms, and software design   Working knowledge of  SQL : joins, aggregations, window functions, and basic query tuning, on a relational database such as Oracle, PostgreSQL, or SQL Server   Exposure to  data processing and distributed systems  concepts, such as messaging, parallel processing, and handling failures and retries, through coursework, internships, or projects   Interest in building reliable, correct, and latency-sensitive systems   Familiarity with automated testing (JUnit or pytest) and version control (Git)   Strong communication skills and a collaborative attitude   BS/MS in Computer Science, Engineering, Mathematics, or equivalent experience   Nice to Have:    Experience in or exposure to investment banking, asset management, or a trading firm, or coursework in finance or capital markets   Familiarity with positions, PNL, risk, market data, or reference data   Knowledge of asset classes such as equities, FX, futures, and derivatives   Internship or project experience with Kafka, Spark, Flink, Snowflake, Databricks, or similar technologies   Exposure to concurrency, REST services, or Linux   Familiarity with Docker, Kubernetes, CI/CD, or cloud platforms   Contributions to open source or substantial personal projects          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events, monthly team lunch – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!     #LI-VP1        By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
+    "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.   Technologists at WorldQuant research, design, code, test and deploy firmwide platforms and tooling while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.    What You’ll Do:      Build and enhance backend services and data pipelines in Java or Python to process data from multiple sources.   Work on various parts of the system and learn how data flows from ingestion through processing to downstream applications.   Write well-tested code and participate in code reviews, design discussions, and agile team practices.   Write and optimize SQL queries for high-volume datasets.   Help deploy, monitor, and support production systems with guidance from senior engineers.   Investigate data quality and processing issues, identify root causes, and help implement fixes.   Collaborate with engineering teams and business stakeholders to understand requirements.&nbsp;      What You’ll Bring:      0-3 years of professional software engineering experience, or strong internships and projects, with proficiency in  Java or Python :    Java: solid object-oriented design, collections, and basic concurrency   Python: solid fundamentals, and familiarity with pandas/NumPy and virtual environments or packaging tools   Willingness to work in a mixed Java/Python codebase       Strong foundation in data structures, algorithms, and software design   Working knowledge of  SQL : joins, aggregations, window functions, and basic query tuning, on a relational database such as Oracle, PostgreSQL, or SQL Server   Exposure to  data processing and distributed systems  concepts, such as messaging, parallel processing, and handling failures and retries, through coursework, internships, or projects   Interest in building reliable, correct, and latency-sensitive systems   Familiarity with automated testing (JUnit or pytest) and version control (Git)   Strong communication skills and a collaborative attitude   BS/MS in Computer Science, Engineering, Mathematics, or equivalent experience   Nice to Have:    Experience in or exposure to investment banking, asset management, or a trading firm, or coursework in finance or capital markets   Familiarity with positions, PNL, risk, market data, or reference data   Knowledge of asset classes such as equities, FX, futures, and derivatives   Internship or project experience with Kafka, Spark, Flink, Snowflake, Databricks, or similar technologies   Exposure to concurrency, REST services, or Linux   Familiarity with Docker, Kubernetes, CI/CD, or cloud platforms   Contributions to open source or substantial personal projects          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events, monthly team lunch – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!     #LI-VP1        By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
     "url": "https://job-boards.greenhouse.io/worldquant/jobs/4732667006",
     "source": "Greenhouse · WorldQuant",
-    "posted_at": "2026-12-02T05:33:12-05:00",
+    "posted_at": "2026-12-07T09:33:24-05:00",
     "tags": [],
     "salary": "",
     "work_arrangement": "unspecified",
@@ -678,6 +631,51 @@
       "domain": 2,
       "location": 0,
       "penalty": -20
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "R7941",
+    "title": "Staff Software Engineer (C#, React)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R7941",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Staff-Software-Engineer--C---React-_R7941",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 21 Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 40,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
     },
     "sources": [
       "Company boards"
@@ -873,6 +871,49 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "JR2026438",
+    "title": "Senior NPI Infrastructure Engineer",
+    "company": "NVIDIA Vietnam",
+    "location": "Vietnam, Remote",
+    "description": "JR2026438",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Remote/Senior-NPI-Infrastructure-Engineer_JR2026438",
+    "source": "Workday · NVIDIA Vietnam",
+    "posted_at": "Posted 30+ Days Ago",
+    "tags": [],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 31,
+    "match_reasons": [
+      "Adjacent platform/SRE role family",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 16,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "R8517",
     "title": "Lead/ Manager, Deployment and Support (DevOps, SRE)",
     "company": "Symbotic",
@@ -880,7 +921,7 @@
     "description": "R8517",
     "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Senior-Manager--Tier-3-Deployment-and-Support_R8517",
     "source": "Workday · Symbotic",
-    "posted_at": "Posted 17 Days Ago",
+    "posted_at": "Posted 18 Days Ago",
     "tags": [
       "Full time"
     ],
