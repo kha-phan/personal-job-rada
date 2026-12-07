@@ -1,48 +1,48 @@
 {
-  "updated_at": "2026-12-06T21:17:12.235872+00:00",
-  "job_count": 10,
-  "official_job_count": 22,
-  "official_company_count": 4,
+  "updated_at": "2026-12-07T04:14:19.737422+00:00",
+  "job_count": 9,
+  "official_job_count": 21,
+  "official_company_count": 3,
   "raw_source_counts": {
     "RemoteOK": 99,
     "We Work Remotely": 25,
     "Remotive": 14,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 264,
-    "Company boards": 751
+    "Jobicy": 245,
+    "Company boards": 718
   },
   "source_counts": {
-    "RemoteOK": 2,
+    "RemoteOK": 1,
     "We Work Remotely": 0,
     "Remotive": 3,
     "Arbeitnow": 1,
     "Himalayas": 0,
     "Jobicy": 4,
-    "Company boards": 22
+    "Company boards": 21
   },
   "excluded_source_counts": {
     "RemoteOK": 89,
     "We Work Remotely": 25,
     "Remotive": 6,
-    "Arbeitnow": 298,
+    "Arbeitnow": 299,
     "Himalayas": 100,
-    "Jobicy": 242,
-    "Company boards": 672
+    "Jobicy": 223,
+    "Company boards": 667
   },
   "excluded_role_counts": {
-    "RemoteOK": 8,
+    "RemoteOK": 9,
     "We Work Remotely": 0,
     "Remotive": 5,
-    "Arbeitnow": 1,
+    "Arbeitnow": 0,
     "Himalayas": 0,
     "Jobicy": 18,
-    "Company boards": 57
+    "Company boards": 30
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 73,
-    "Excluded: job location is outside Vietnam or not specified.": 1252,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 107
+    "Excluded: role is restricted to another country.": 72,
+    "Excluded: job location is outside Vietnam or not specified.": 1231,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 106
   },
   "sources": [
     "RemoteOK",
@@ -51,7 +51,7 @@
     "Jobicy"
   ],
   "official_source_counts": {
-    "Official company careers": 22
+    "Official company careers": 21
   },
   "official_company_status": {
     "Axon Enterprise": {
@@ -137,33 +137,12 @@
       "excluded_role": 0
     },
     "NVIDIA Vietnam": {
-      "status": "ok",
-      "jobs": 33,
-      "sample": [
-        {
-          "title": "Senior Infrastructure Manufacture Engineer",
-          "location": "2 Locations"
-        },
-        {
-          "title": "Senior Product Engineer",
-          "location": "Vietnam, Hanoi"
-        },
-        {
-          "title": "Senior HR Business Partner",
-          "location": "Vietnam, Ho Chi Minh City"
-        },
-        {
-          "title": "Inventory Control Analyst",
-          "location": "Vietnam, Remote"
-        },
-        {
-          "title": "Inventory Control Analyst",
-          "location": "Vietnam, Remote"
-        }
-      ],
-      "eligible": 1,
-      "excluded_location": 5,
-      "excluded_role": 27
+      "status": "blocked",
+      "jobs": 0,
+      "error": "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "eligible": 0,
+      "excluded_location": 0,
+      "excluded_role": 0
     },
     "Qualcomm Vietnam": {
       "status": "no_structured_data",
@@ -378,6 +357,7 @@
   },
   "eligibility_policy": "Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.",
   "errors": [
+    "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "McKinsey & Company: ReadTimeout: ",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
