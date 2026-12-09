@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09T00:06:48.582305+00:00",
-  "job_count": 4,
-  "official_job_count": 22,
+  "updated_at": "2026-12-09T07:40:22.367223+00:00",
+  "job_count": 3,
+  "official_job_count": 23,
   "official_company_count": 3,
   "raw_source_counts": {
     "RemoteOK": 100,
@@ -9,47 +9,46 @@
     "Remotive": 15,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 279,
-    "Company boards": 698
+    "Jobicy": 293,
+    "Company boards": 699
   },
   "source_counts": {
     "RemoteOK": 0,
     "We Work Remotely": 0,
     "Remotive": 3,
     "Arbeitnow": 0,
-    "Himalayas": 1,
+    "Himalayas": 0,
     "Jobicy": 0,
-    "Company boards": 22
+    "Company boards": 23
   },
   "excluded_source_counts": {
-    "RemoteOK": 90,
+    "RemoteOK": 92,
     "We Work Remotely": 25,
     "Remotive": 7,
     "Arbeitnow": 300,
-    "Himalayas": 97,
-    "Jobicy": 259,
+    "Himalayas": 99,
+    "Jobicy": 273,
     "Company boards": 644
   },
   "excluded_role_counts": {
-    "RemoteOK": 10,
+    "RemoteOK": 8,
     "We Work Remotely": 0,
     "Remotive": 5,
     "Arbeitnow": 0,
-    "Himalayas": 2,
+    "Himalayas": 1,
     "Jobicy": 20,
     "Company boards": 32
   },
   "excluded_reason_counts": {
-    "Excluded: job location is outside Vietnam or not specified.": 1251,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 107,
-    "Excluded: role is restricted to another country.": 64
+    "Excluded: role is restricted to another country.": 69,
+    "Excluded: job location is outside Vietnam or not specified.": 1264,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 107
   },
   "sources": [
-    "Remotive",
-    "Himalayas"
+    "Remotive"
   ],
   "official_source_counts": {
-    "Official company careers": 22
+    "Official company careers": 23
   },
   "official_company_status": {
     "Axon Enterprise": {
@@ -66,15 +65,15 @@
         },
         {
           "title": "Account Executive, CEW",
-          "location": "Wisconsin-Remote"
-        },
-        {
-          "title": "Account Executive, CEW",
           "location": "Chicago, Illinois, United States"
         },
         {
           "title": "Account Executive, CEW",
           "location": "Ohio-Remote, United States"
+        },
+        {
+          "title": "Account Executive, CEW",
+          "location": "Wisconsin-Remote"
         }
       ],
       "eligible": 7,
@@ -83,7 +82,7 @@
     },
     "WorldQuant": {
       "status": "ok",
-      "jobs": 80,
+      "jobs": 81,
       "sample": [
         {
           "title": "AI Engineer",
@@ -106,7 +105,7 @@
           "location": "Hanoi OR Ho Chi Minh City"
         }
       ],
-      "eligible": 9,
+      "eligible": 10,
       "excluded_location": 65,
       "excluded_role": 6
     },
@@ -228,9 +227,9 @@
       "excluded_role": 0
     },
     "DXC Technology": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "DXC Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.dxc.com/global/en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -358,7 +357,6 @@
     "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "McKinsey & Company: ReadTimeout: ",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-    "DXC Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.dxc.com/global/en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "OPSWAT Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.opswat.com/careers/open-positions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "Backbase Vietnam: HTTPStatusError: Client error '404 Not Found' for url 'https://www.backbase.com/company/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
