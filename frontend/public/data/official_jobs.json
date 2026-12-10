@@ -49,7 +49,7 @@
     "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.   Technologists at WorldQuant research, design, code, test and deploy firmwide platforms and tooling while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.    The Role:  We’re building a multimodal data platform that ingests, stores, processes and serves large volumes of unstructured data – text, documents, images, audio and video – and turns it into high-quality data that powers research at the firm. As a Software Engineer, you will design, build and operate the core systems of that platform, so that researchers can find, trust and use the data. This is a high-autonomy role: you’ll own critical systems end-to-end, make architectural decisions, and deliver solutions with minimal guidance. You’ll work closely with AI engineers and researchers, and you’ll be expected to communicate trade-offs clearly and raise the engineering bar for the team.    What You’ll Do:      Design and own core platform services: ingestion, metadata catalog, lineage, dataset versioning, access control, search, and the APIs and SDKs researchers use every day   Architect storage and processing for multimodal data at scale – object storage, open table formats, columnar files, metadata stores and vector indexes – with partitioning, lifecycle and cost in mind   Build batch and streaming pipelines that combine deterministic processing with GPU-backed model inference, and make them idempotent, replayable and cheap to backfill   Design orchestration for complex workflows across CPU and GPU resources – scheduling, prioritization, retries and failure handling   Run and scale model-serving infrastructure with AI engineers, so models move from prototype to production reliably   Make the platform reliable: define SLOs, instrument services, plan capacity, and lead incident response and root-cause analysis   Build in data governance: lineage, reproducibility, access controls and audit trails   Work closely with researchers and AI engineers to understand their needs and turn them into well-engineered platform capabilities   Drive technical decisions – evaluate trade-offs, choose the right tools, define system boundaries – and raise engineering standards across testing, CI/CD, observability and documentation      What You’ll Bring:       Technical foundation:  Degree in computer science or a related field    Professional experience:  5+ years of professional software development, including building and operating data-intensive production systems    Programming:  Mastery of at least one major language (Python, Java, Go, C++ or Rust); Python is strongly preferred    System design:  Proven ability to architect distributed, scalable and fault-tolerant systems, with fluency in event-driven architecture, service decomposition, partitioning, caching and consistency trade-offs    Data engineering:  Experience building ETL/ELT pipelines over batch and streaming data, and handling large-scale processing with strong performance discipline    Storage and databases:  Deep understanding of relational databases (PostgreSQL, MySQL) and analytical stores (ClickHouse, DuckDB, Spark SQL or similar); strong SQL; practical experience with Parquet, partitioning and open table formats    Search and vector databases:  Experience building and operating search and vector infrastructure (e.g. Elasticsearch/OpenSearch, pgvector, Milvus, Qdrant) – indexing, hybrid retrieval, relevance tuning and scaling    API design:  Experience designing clean, well-documented REST/gRPC APIs with versioning, authentication and authorization.    Operations:  Hands-on experience with Docker, Kubernetes, CI/CD and observability – metrics, structured logs and distributed tracing (e.g. OpenTelemetry, Prometheus, Grafana, ELK) – and a methodical approach to diagnosing production issues    AI-native engineering:  Strong, hands-on use of AI coding agents (e.g. Claude Code, Codex, Cursor) – structuring tasks and context, reviewing output rigorously, and building efficient agent-driven workflows without compromising quality    Clear communication:  Able to explain technical trade-offs to engineers, researchers and stakeholders, verbally and in writing    Nice to Have:      Experience with unstructured or multimodal data: document processing and OCR pipelines, or image/audio/video processing at scale   Lakehouse and catalog tools (Iceberg or Delta Lake, DataHub or OpenMetadata)   Streaming, orchestration and distributed processing tools (Kafka, Flink, Spark, Ray, Airflow, Dagster or Temporal)   Model-serving infrastructure (Kubernetes GPU scheduling, Ray Serve, Triton or vLLM)   Frontend skills (React, TypeScript) for internal tools such as data catalogs, review interfaces and dashboards   Experience in research environments; financial knowledge is a plus, not required          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events, monthly team lunch – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!     #LI-VP1        By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
     "url": "https://job-boards.greenhouse.io/worldquant/jobs/4734413006",
     "source": "Greenhouse · WorldQuant",
-    "posted_at": "2026-12-09T05:10:52-05:00",
+    "posted_at": "2026-12-09T22:42:50-05:00",
     "tags": [],
     "salary": "",
     "work_arrangement": "unspecified",
@@ -408,7 +408,7 @@
     "description": "  WorldQuant develops and deploys systematic financial strategies across a broad range of asset classes and global markets. We seek to produce high-quality predictive signals (alphas) through our proprietary research platform to employ financial strategies focused on market inefficiencies. Our teams work collaboratively to drive the production of alphas and financial strategies – the foundation of a balanced, global investment platform.   WorldQuant is built on a culture that pairs academic sensibility with accountability for results. Employees are encouraged to think openly about problems, balancing intellectualism and practicality. Excellent ideas come from anyone, anywhere. Employees are encouraged to challenge conventional thinking and possess an attitude of continuous improvement.   Our goal is to hire the best and the brightest. We value intellectual horsepower first and foremost, and people who demonstrate an outstanding talent. There is no roadmap to future success, so we need people who can help us build it.   Technologists at WorldQuant research, design, code, test and deploy firmwide platforms and tooling while working collaboratively with researchers. Our environment is relaxed yet intellectually driven. We seek people who think in code and are motivated by being around like-minded people.    The Role:  We’re building a multimodal data platform that transforms large volumes of unstructured information – text, documents, images, audio and video – into structured, high-quality data that powers research at the firm. As an AI Engineer, you will own the intelligence layer of the platform: the models, evaluation systems and inference pipelines that extract structure and meaning from raw content at scale. You’ll work closely with researchers and platform engineers, taking ideas from prototype to production. You’ll own the quality, latency and cost of the models you ship. This is a hands-on role with real technical ownership. You’ll help shape the architecture, set the evaluation bar, and decide where AI adds real value and where simpler methods are the better choice.    What You’ll Do:      Design and build multimodal processing pipelines spanning document understanding, OCR, vision-language models, speech and video   Build models that extract, classify, summarize and link information from unstructured content into structured, reliable datasets   Fine-tune and adapt foundation models – SFT, LoRA/PEFT, preference optimization and distillation – and curate the training data behind them   Treat evaluation as a first-class system: benchmark datasets, automated and human review, regression testing, and metrics for accuracy, coverage and hallucination   Build retrieval and agentic systems: hybrid search, re-ranking, RAG, and tool-using agents with appropriate guardrails   Own inference in production: batch and low-latency serving on GPUs, quantization, caching, model routing, and throughput and cost optimization   Work closely with researchers to understand their data needs, turn them into AI solutions, and iterate based on their feedback   Partner with platform engineers on orchestration, lineage, versioning and reproducibility, so every output can be traced to the data and model that produced it   Stay current with research, benchmark new open and commercial models, and make clear build-versus-buy recommendations      What You’ll Bring:       Technical foundation:  Degree in computer science, data science, machine learning, electrical engineering, statistics or a related field; an advanced degree is a plus, but demonstrated depth matters more.    Production AI experience:  5+ years of professional experience building machine learning systems, including 2+ years shipping LLM- or multimodal-based systems to production.    LLM depth:  Strong understanding of transformer architectures, fine-tuning, prompting, structured generation, evaluation and the failure modes of large models.    Multimodal breadth:  Hands-on experience with at least two of document understanding/OCR, vision-language models, speech, or video.    Model training:  Practical experience fine-tuning and evaluating foundation models with PyTorch and the Hugging Face ecosystem; familiarity with distributed training (DeepSpeed, FSDP) or parameter-efficient methods (LoRA, QLoRA).    Inference engineering:  Experience serving models in production with frameworks such as vLLM, SGLang, TensorRT-LLM or Triton – GPU utilization, batching, quantization, latency and cost trade-offs – and monitoring quality once live.    Evaluation rigor:  Ability to design benchmarks, interpret results statistically, and recognize when a metric is misleading.    Data fluency:  Strong Python and SQL; comfortable with pandas/polars/duckdb, columnar formats and object storage, and datasets far larger than memory.    AI-native engineering:  Strong, hands-on use of AI coding agents (e.g. Claude Code, Codex, Cursor) – structuring tasks and context, reviewing output rigorously, and building efficient agent-driven workflows without compromising quality.    Clear communication:  Able to explain model behavior, uncertainty and limitations to both technical and non-technical audiences, verbally and in writing.    Nice to Have:     Published research, open-source contributions, or a strong competition record in ML   Hands-on experience building agent harnesses – tool calling (e.g. MCP), sandboxed code execution, context management – and evaluating agents in production   Vector search, hybrid retrieval and re-ranking (OpenSearch, pgvector, Milvus, Qdrant)   Building labeling, human-in-the-loop review or data quality systems for model training   MLOps experience: experiment tracking, model registry and versioning, deployment pipelines and production monitoring (e.g. MLflow, Weights &amp; Biases)   Experience in research environments; financial knowledge is a plus, not required          What We Offer:      Competitive and attractive compensation package with clear career road-map – where you feel challenged everyday   We offer a strong culture of learning and development: training courses, library, speakers, share and learn events   Learn from who sits next to you! Working in WQ you are surrounded by smart and talented people   Premium Health Insurance and Employee Assistance Program   Generous time-off policy, re-creation sabbatical leave (based on tenure), Trade Union benefits for staff and family   Team building activities every month: Local engagement events, monthly team lunch – Employee clubs: football, ping-pong, badminton, yoga, running, PS5, movies, etc.   Annual company trip and occasional global conferences – opportunity to travel and connect with our global teams   Happy-hour with tea break, snacks and meals every day in the office!     #LI-VP1        By submitting this application, you acknowledge and consent to terms of the  WorldQuant Privacy Policy.  The privacy policy offers an explanation of how and why your data will be collected, how it will be used and disclosed, how it will be retained and secured, and what legal rights are associated with that data (including the rights of access, correction, and deletion). The policy also describes legal and contractual limitations on these rights. The specific rights and obligations of individuals living and working in different areas may vary by jurisdiction.   Copyright © 2025 WorldQuant, LLC. All Rights Reserved. WorldQuant is an equal opportunity employer and does not discriminate in hiring on the basis of race, color, creed, religion, sex, sexual orientation or preference, age, marital status, citizenship, national origin, disability, military status, genetic predisposition or carrier status, or any other protected characteristic as established by applicable law.  ",
     "url": "https://job-boards.greenhouse.io/worldquant/jobs/4734410006",
     "source": "Greenhouse · WorldQuant",
-    "posted_at": "2026-12-09T05:12:20-05:00",
+    "posted_at": "2026-12-09T22:43:10-05:00",
     "tags": [],
     "salary": "",
     "work_arrangement": "unspecified",
@@ -585,6 +585,96 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "R7947",
+    "title": "Senior Software Engineer (C#, React)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R7947",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-Engineer--C---React-_R7947",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 23 Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 40,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "R7941",
+    "title": "Staff Software Engineer (C#, React)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R7941",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Staff-Software-Engineer--C---React-_R7941",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 23 Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 40,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "7675624003",
     "title": "Senior Embedded Software Engineer II",
     "company": "Axon Enterprise",
@@ -678,6 +768,51 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "R8420",
+    "title": "Software Engineer (DevOps, Platform)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R8420",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 28 Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 34,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Seniority not explicit in title"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "4658486006",
     "title": "Full Stack Engineer",
     "company": "WorldQuant",
@@ -723,15 +858,17 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
-    "id": "JR2026438",
-    "title": "Senior NPI Infrastructure Engineer",
-    "company": "NVIDIA Vietnam",
-    "location": "Vietnam, Remote",
-    "description": "JR2026438",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Remote/Senior-NPI-Infrastructure-Engineer_JR2026438",
-    "source": "Workday · NVIDIA Vietnam",
-    "posted_at": "Posted 30+ Days Ago",
-    "tags": [],
+    "id": "R8517",
+    "title": "Lead/ Manager, Deployment and Support (DevOps, SRE)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R8517",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Senior-Manager--Tier-3-Deployment-and-Support_R8517",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 20 Days Ago",
+    "tags": [
+      "Full time"
+    ],
     "salary": "",
     "work_arrangement": "unspecified",
     "job_type": "official",
