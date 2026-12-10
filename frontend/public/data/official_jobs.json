@@ -265,6 +265,54 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "R8420",
+    "title": "Software Engineer (DevOps, Platform)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "Who we are With its A.I.-powered robotic technology platform, Symbotic is changing the way consumer goods move through the supply chain. Intelligent software orchestrates advanced robots in a high-density, end-to-end system – reinventing warehouse automation for increased efficiency, speed and flexibility. What we need We are looking for a hands-on deployment expert to join our team and own the deployment, operation, support, and stability of the software platforms that power Symbotic's advanced warehouse automation solutions. This is a deployment-focused role. We are not looking for a traditional software developer. The ideal candidate has extensive experience managing complex software deployments, supporting large-scale Kubernetes environments, troubleshooting distributed systems, and driving successful production rollouts. This individual will serve as a critical technical leader responsible for deployment execution, operational readiness, platform stability, and production support across multiple environments. What we do Our team is responsible for deploying, operating, and supporting the software systems that power Symbotic's automation platform. We work across development, staging, customer, and production environments to ensure reliable software delivery, operational excellence, and system stability. We partner closely with Robotics, Controls, Infrastructure, QA, and Product teams to support mission-critical systems operating in highly automated warehouse environments. What you’ll do Own end-to-end deployment activities across development, staging, customer, and production environments. Plan, coordinate, execute, validate, and support software upgrades, deployments, hotfixes, and rollouts. Manage and support large-scale Kubernetes environments, including cluster administration, upgrades, scaling, maintenance, and operational health. Troubleshoot deployment failures, infrastructure issues, application startup problems, configuration issues, and environment-related defects. Monitor deployment health, system stability, and platform performance across all environments. Drive continuous improvements in deployment processes, operational standards, reliability, and system availability. Serve as the technical escalation point for deployment and production issues. What you’ll need 4 years of experience supporting software deployments, production environments, or platform operations. Experience supporting applications running in containerized environments. Strong troubleshooting and root-cause analysis skills. Strong Linux administration experience. Experience with Docker and container technologies. Experience with Git and CI/CD tools such as Jenkins, GitHub Actions, Azure DevOps, or similar platforms. Basic scripting experience using Python, Bash, or Shell scripting. Experience supporting software deployments in production environments. Strong English communication skills and ability to collaborate across multiple teams. Ability to independently troubleshoot issues and drive resolution. Preferred qualifications Experience with warehouse automation, robotics, industrial automation, or distributed systems. Exposure to large-scale Kubernetes deployments in production environments. Experience with monitoring and observability platforms such as Grafana, Prometheus, ELK, or Splunk. Familiarity with Rancher, OpenShift, or other enterprise Kubernetes platforms. Exposure to AWS, Azure, or Google Cloud Platform. Experience supporting customer-facing deployments and operational environments. Strong operational mindset with a focus on reliability, execution excellence, and continuous improvement. Our Environment Up to 10% of travel may be required. Employees must have a valid driver’s license and the ability to drive and/or fly to client and other customer locations. Employees may be required to use a personal credit card for business travel expenses, which are reimbursed based on the program guidelines. Eligible employees may receive a corporate credit card based on role and travel requirements, but a personal credit card may be needed during onboarding until the corporate card is issued. About Symbotic Symbotic is an automation technology leader reimagining the supply chain with its end-to-end, AI-powered robotic and software platform. Symbotic reinvents the warehouse as a strategic asset for the world’s largest retail, wholesale, and food & beverage companies. Applying next-gen technology, high-density storage and machine learning to solve today's complex distribution challenges, Symbotic enables companies to move goods with unmatched speed, agility, accuracy and efficiency. As the backbone of commerce the Symbotic platform transforms the flow of goods and the economics of supply chain for its customers. For more information, visit www.symbotic.com . We are a community of innovators, collaborators and pioneers who embrace our differences, because we know unique perspectives make us stronger and smarter. Every perspective matters. We depend on the collective voices of our employees, customers and community to help guide us as we build a better place to work – for you and the world. That’s why we’re proud to be an equal opportunity employer. We do not discriminate based on race, color, ethnicity, ancestry, religion, sex, national origin, sexual orientation, age, citizenship status, marital status, disability, gender identity, gender expression, veteran status, or genetic information.",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420",
+    "source": "Workday · Symbotic",
+    "posted_at": "2026-11-11",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 57,
+    "match_reasons": [
+      "Core skills evidenced: Python, AWS, Docker, distributed systems",
+      "Adjacent skills evidenced: Kubernetes, CI/CD",
+      "Strong target-title alignment",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: architecture, cloud_infrastructure, production_quality"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "microservices",
+      "SQL",
+      "PostgreSQL",
+      "event-driven architecture",
+      "system design",
+      "Kafka"
+    ],
+    "score_breakdown": {
+      "skills": 8,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 12,
+      "domain": 3,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "7336166003",
     "title": "Senior Backend Software Engineer II",
     "company": "Axon Enterprise",
@@ -592,7 +640,7 @@
     "description": "R7947",
     "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-Engineer--C---React-_R7947",
     "source": "Workday · Symbotic",
-    "posted_at": "Posted 23 Days Ago",
+    "posted_at": "Posted 24 Days Ago",
     "tags": [
       "Full time"
     ],
@@ -637,7 +685,7 @@
     "description": "R7941",
     "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Staff-Software-Engineer--C---React-_R7941",
     "source": "Workday · Symbotic",
-    "posted_at": "Posted 23 Days Ago",
+    "posted_at": "Posted 24 Days Ago",
     "tags": [
       "Full time"
     ],
@@ -768,51 +816,6 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
-    "id": "R8420",
-    "title": "Software Engineer (DevOps, Platform)",
-    "company": "Symbotic",
-    "location": "VNM Ho Chi Minh",
-    "description": "R8420",
-    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420",
-    "source": "Workday · Symbotic",
-    "posted_at": "Posted 28 Days Ago",
-    "tags": [
-      "Full time"
-    ],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 34,
-    "match_reasons": [
-      "Strong target-title alignment",
-      "Seniority not explicit in title"
-    ],
-    "skill_gaps": [
-      "Python",
-      "FastAPI",
-      "REST",
-      "microservices",
-      "AWS",
-      "Docker",
-      "SQL",
-      "PostgreSQL"
-    ],
-    "score_breakdown": {
-      "skills": 0,
-      "role": 25,
-      "seniority": 9,
-      "responsibilities": 0,
-      "domain": 0,
-      "location": 0,
-      "penalty": 0
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
     "id": "4658486006",
     "title": "Full Stack Engineer",
     "company": "WorldQuant",
@@ -865,7 +868,7 @@
     "description": "R8517",
     "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Senior-Manager--Tier-3-Deployment-and-Support_R8517",
     "source": "Workday · Symbotic",
-    "posted_at": "Posted 20 Days Ago",
+    "posted_at": "Posted 21 Days Ago",
     "tags": [
       "Full time"
     ],
