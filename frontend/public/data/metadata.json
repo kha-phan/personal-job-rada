@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-10T22:31:18.924696+00:00",
-  "job_count": 3,
+  "updated_at": "2026-12-11T06:36:58.878526+00:00",
+  "job_count": 4,
   "official_job_count": 18,
   "official_company_count": 2,
   "raw_source_counts": {
@@ -9,29 +9,29 @@
     "Remotive": 14,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 277,
-    "Company boards": 552
+    "Jobicy": 284,
+    "Company boards": 564
   },
   "source_counts": {
     "RemoteOK": 0,
     "We Work Remotely": 0,
     "Remotive": 3,
     "Arbeitnow": 0,
-    "Himalayas": 0,
+    "Himalayas": 1,
     "Jobicy": 0,
     "Company boards": 18
   },
   "excluded_source_counts": {
-    "RemoteOK": 94,
+    "RemoteOK": 96,
     "We Work Remotely": 25,
     "Remotive": 6,
     "Arbeitnow": 300,
-    "Himalayas": 100,
-    "Jobicy": 256,
-    "Company boards": 506
+    "Himalayas": 99,
+    "Jobicy": 263,
+    "Company boards": 518
   },
   "excluded_role_counts": {
-    "RemoteOK": 6,
+    "RemoteOK": 4,
     "We Work Remotely": 0,
     "Remotive": 5,
     "Arbeitnow": 0,
@@ -40,12 +40,13 @@
     "Company boards": 28
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 69,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 84,
-    "Excluded: job location is outside Vietnam or not specified.": 1134
+    "Excluded: role is restricted to another country.": 71,
+    "Excluded: job location is outside Vietnam or not specified.": 1147,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 89
   },
   "sources": [
-    "Remotive"
+    "Remotive",
+    "Himalayas"
   ],
   "official_source_counts": {
     "Official company careers": 18
@@ -53,7 +54,7 @@
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 458,
+      "jobs": 470,
       "sample": [
         {
           "title": "Account Executive",
@@ -61,11 +62,11 @@
         },
         {
           "title": "Account Executive, Corrections",
-          "location": "Columbia, South Carolina, United States"
+          "location": "New York, New York, United States"
         },
         {
           "title": "Account Executive, Corrections",
-          "location": "New York, New York, United States"
+          "location": "Columbia, South Carolina, United States"
         },
         {
           "title": "Account Executive (Inside Sales)",
@@ -77,7 +78,7 @@
         }
       ],
       "eligible": 8,
-      "excluded_location": 441,
+      "excluded_location": 453,
       "excluded_role": 9
     },
     "WorldQuant": {
