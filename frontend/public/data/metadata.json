@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-12T12:19:08.975403+00:00",
+  "updated_at": "2026-12-12T22:00:39.285055+00:00",
   "job_count": 3,
-  "official_job_count": 23,
-  "official_company_count": 3,
+  "official_job_count": 25,
+  "official_company_count": 4,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
     "Remotive": 12,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 270,
-    "Company boards": 698
+    "Jobicy": 278,
+    "Company boards": 726
   },
   "source_counts": {
     "RemoteOK": 0,
@@ -19,42 +19,42 @@
     "Arbeitnow": 0,
     "Himalayas": 0,
     "Jobicy": 1,
-    "Company boards": 23
+    "Company boards": 25
   },
   "excluded_source_counts": {
-    "RemoteOK": 96,
+    "RemoteOK": 97,
     "We Work Remotely": 25,
     "Remotive": 6,
     "Arbeitnow": 300,
-    "Himalayas": 97,
-    "Jobicy": 255,
-    "Company boards": 642
+    "Himalayas": 100,
+    "Jobicy": 264,
+    "Company boards": 645
   },
   "excluded_role_counts": {
-    "RemoteOK": 4,
+    "RemoteOK": 3,
     "We Work Remotely": 0,
     "Remotive": 4,
     "Arbeitnow": 0,
-    "Himalayas": 3,
-    "Jobicy": 14,
-    "Company boards": 33
+    "Himalayas": 0,
+    "Jobicy": 13,
+    "Company boards": 56
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 72,
-    "Excluded: job location is outside Vietnam or not specified.": 1224,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 125
+    "Excluded: role is restricted to another country.": 75,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 118,
+    "Excluded: job location is outside Vietnam or not specified.": 1244
   },
   "sources": [
     "Remotive",
     "Jobicy"
   ],
   "official_source_counts": {
-    "Official company careers": 23
+    "Official company careers": 25
   },
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 466,
+      "jobs": 467,
       "sample": [
         {
           "title": "Account Executive",
@@ -70,15 +70,15 @@
         },
         {
           "title": "Account Executive (Inside Sales)",
-          "location": "Massachusetts - Onsite"
+          "location": "Scottsdale, Arizona, United States"
         },
         {
           "title": "Account Executive (Inside Sales)",
-          "location": "Scottsdale, Arizona, United States"
+          "location": "Massachusetts - Onsite"
         }
       ],
       "eligible": 8,
-      "excluded_location": 449,
+      "excluded_location": 450,
       "excluded_role": 9
     },
     "WorldQuant": {
@@ -135,12 +135,33 @@
       "excluded_role": 0
     },
     "NVIDIA Vietnam": {
-      "status": "blocked",
-      "jobs": 0,
-      "error": "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "eligible": 0,
-      "excluded_location": 0,
-      "excluded_role": 0
+      "status": "ok",
+      "jobs": 29,
+      "sample": [
+        {
+          "title": "AI Engineering Intern, Speech Recognition",
+          "location": "Vietnam, Ho Chi Minh City"
+        },
+        {
+          "title": "Software Engineer Intern, AI Agent Platform - Summer 2027",
+          "location": "2 Locations"
+        },
+        {
+          "title": "Senior Test Engineer",
+          "location": "Vietnam, Remote"
+        },
+        {
+          "title": "Senior Infrastructure Manufacture Engineer",
+          "location": "2 Locations"
+        },
+        {
+          "title": "Senior Product Engineer",
+          "location": "Vietnam, Hanoi"
+        }
+      ],
+      "eligible": 2,
+      "excluded_location": 4,
+      "excluded_role": 23
     },
     "Qualcomm Vietnam": {
       "status": "no_structured_data",
@@ -317,7 +338,7 @@
     },
     "Symbotic": {
       "status": "ok",
-      "jobs": 137,
+      "jobs": 135,
       "sample": [
         {
           "title": "New Grad- Field Services Engineer",
@@ -341,7 +362,7 @@
         }
       ],
       "eligible": 4,
-      "excluded_location": 128,
+      "excluded_location": 126,
       "excluded_role": 5
     },
     "Employment Hero": {
@@ -355,7 +376,6 @@
   },
   "eligibility_policy": "Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.",
   "errors": [
-    "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "OPSWAT Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.opswat.com/careers/open-positions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
