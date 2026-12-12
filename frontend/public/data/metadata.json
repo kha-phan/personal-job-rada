@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-12-12T06:34:24.627845+00:00",
-  "job_count": 4,
+  "updated_at": "2026-12-12T12:19:08.975403+00:00",
+  "job_count": 3,
   "official_job_count": 23,
   "official_company_count": 3,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
-    "Remotive": 13,
+    "Remotive": 12,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 254,
+    "Jobicy": 270,
     "Company boards": 698
   },
   "source_counts": {
     "RemoteOK": 0,
     "We Work Remotely": 0,
-    "Remotive": 3,
+    "Remotive": 2,
     "Arbeitnow": 0,
     "Himalayas": 0,
     "Jobicy": 1,
@@ -24,25 +24,25 @@
   "excluded_source_counts": {
     "RemoteOK": 96,
     "We Work Remotely": 25,
-    "Remotive": 5,
+    "Remotive": 6,
     "Arbeitnow": 300,
-    "Himalayas": 100,
-    "Jobicy": 239,
+    "Himalayas": 97,
+    "Jobicy": 255,
     "Company boards": 642
   },
   "excluded_role_counts": {
     "RemoteOK": 4,
     "We Work Remotely": 0,
-    "Remotive": 5,
+    "Remotive": 4,
     "Arbeitnow": 0,
-    "Himalayas": 0,
+    "Himalayas": 3,
     "Jobicy": 14,
     "Company boards": 33
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 73,
-    "Excluded: job location is outside Vietnam or not specified.": 1216,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 118
+    "Excluded: role is restricted to another country.": 72,
+    "Excluded: job location is outside Vietnam or not specified.": 1224,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 125
   },
   "sources": [
     "Remotive",
