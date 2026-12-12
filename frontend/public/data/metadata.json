@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-11T23:20:39.252290+00:00",
+  "updated_at": "2026-12-12T06:34:24.627845+00:00",
   "job_count": 4,
-  "official_job_count": 19,
-  "official_company_count": 2,
+  "official_job_count": 23,
+  "official_company_count": 3,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
     "Remotive": 13,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 290,
-    "Company boards": 561
+    "Jobicy": 254,
+    "Company boards": 698
   },
   "source_counts": {
     "RemoteOK": 0,
@@ -19,7 +19,7 @@
     "Arbeitnow": 0,
     "Himalayas": 0,
     "Jobicy": 1,
-    "Company boards": 19
+    "Company boards": 23
   },
   "excluded_source_counts": {
     "RemoteOK": 96,
@@ -27,8 +27,8 @@
     "Remotive": 5,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 268,
-    "Company boards": 514
+    "Jobicy": 239,
+    "Company boards": 642
   },
   "excluded_role_counts": {
     "RemoteOK": 4,
@@ -36,20 +36,20 @@
     "Remotive": 5,
     "Arbeitnow": 0,
     "Himalayas": 0,
-    "Jobicy": 21,
-    "Company boards": 28
+    "Jobicy": 14,
+    "Company boards": 33
   },
   "excluded_reason_counts": {
     "Excluded: role is restricted to another country.": 73,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 86,
-    "Excluded: job location is outside Vietnam or not specified.": 1149
+    "Excluded: job location is outside Vietnam or not specified.": 1216,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 118
   },
   "sources": [
     "Remotive",
     "Jobicy"
   ],
   "official_source_counts": {
-    "Official company careers": 19
+    "Official company careers": 23
   },
   "official_company_status": {
     "Axon Enterprise": {
@@ -316,12 +316,33 @@
       "excluded_role": 0
     },
     "Symbotic": {
-      "status": "blocked",
-      "jobs": 0,
-      "error": "Symbotic: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/symbotic/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "eligible": 0,
-      "excluded_location": 0,
-      "excluded_role": 0
+      "status": "ok",
+      "jobs": 137,
+      "sample": [
+        {
+          "title": "New Grad- Field Services Engineer",
+          "location": "USA Remote & Travel"
+        },
+        {
+          "title": "Senior Machinist, Fixtures & Prototypes",
+          "location": "USA Wilmington, MA - ITC"
+        },
+        {
+          "title": "New Grad- Service Upgrade Specialist",
+          "location": "USA Remote & Travel"
+        },
+        {
+          "title": "Director Logistics",
+          "location": "USA Remote & Travel"
+        },
+        {
+          "title": "Senior Robotics Controls Engineer",
+          "location": "USA Wilmington, MA - HQ"
+        }
+      ],
+      "eligible": 4,
+      "excluded_location": 128,
+      "excluded_role": 5
     },
     "Employment Hero": {
       "status": "no_structured_data",
@@ -340,7 +361,6 @@
     "OPSWAT Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.opswat.com/careers/open-positions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "Backbase Vietnam: HTTPStatusError: Client error '404 Not Found' for url 'https://www.backbase.com/company/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
     "Galaxy FinX: ConnectError: [Errno -5] No address associated with hostname",
-    "Zalo: ConnectError: [Errno -2] Name or service not known",
-    "Symbotic: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/symbotic/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
+    "Zalo: ConnectError: [Errno -2] Name or service not known"
   ]
 }
