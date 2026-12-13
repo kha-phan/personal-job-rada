@@ -950,49 +950,6 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
-    "id": "JR2026438",
-    "title": "Senior NPI Infrastructure Engineer",
-    "company": "NVIDIA Vietnam",
-    "location": "Vietnam, Remote",
-    "description": "JR2026438",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Remote/Senior-NPI-Infrastructure-Engineer_JR2026438",
-    "source": "Workday · NVIDIA Vietnam",
-    "posted_at": "Posted 30+ Days Ago",
-    "tags": [],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 31,
-    "match_reasons": [
-      "Adjacent platform/SRE role family",
-      "Senior/lead title signal"
-    ],
-    "skill_gaps": [
-      "Python",
-      "FastAPI",
-      "REST",
-      "microservices",
-      "AWS",
-      "Docker",
-      "SQL",
-      "PostgreSQL"
-    ],
-    "score_breakdown": {
-      "skills": 0,
-      "role": 16,
-      "seniority": 15,
-      "responsibilities": 0,
-      "domain": 0,
-      "location": 0,
-      "penalty": 0
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
     "id": "R8517",
     "title": "Lead/ Manager, Deployment and Support (DevOps, SRE)",
     "company": "Symbotic",
@@ -1072,48 +1029,6 @@
       "seniority": 9,
       "responsibilities": 12,
       "domain": 0,
-      "location": 0,
-      "penalty": 0
-    },
-    "sources": [
-      "Company boards"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: job location is Vietnam."
-  },
-  {
-    "id": "JR2031298",
-    "title": "AI Engineering Intern, Speech Recognition",
-    "company": "NVIDIA Vietnam",
-    "location": "Vietnam, Ho Chi Minh City",
-    "description": "JR2031298",
-    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Vietnam-Ho-Chi-Minh-City/AI-Engineering-Intern--Speech-Recognition_JR2031298-1",
-    "source": "Workday · NVIDIA Vietnam",
-    "posted_at": "Posted Yesterday",
-    "tags": [],
-    "salary": "",
-    "work_arrangement": "unspecified",
-    "job_type": "official",
-    "score": 22,
-    "match_reasons": [
-      "Related target-title alignment"
-    ],
-    "skill_gaps": [
-      "Python",
-      "FastAPI",
-      "REST",
-      "microservices",
-      "AWS",
-      "Docker",
-      "SQL",
-      "PostgreSQL"
-    ],
-    "score_breakdown": {
-      "skills": 0,
-      "role": 21,
-      "seniority": 0,
-      "responsibilities": 0,
-      "domain": 1,
       "location": 0,
       "penalty": 0
     },
