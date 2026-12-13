@@ -50,96 +50,52 @@
     "eligibility_reason": "Eligible: location explicitly allows worldwide / any location."
   },
   {
-    "id": "2091137",
-    "title": "Senior Data Engineer",
-    "company": "Lemon.io",
-    "location": "LATAM, Europe, USA, Canada, APAC",
-    "description": "  Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n   \n New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. \n     \n  Two ways to work with clients  \n \n  Contract:  most roles are contract-based. You join the client’s team and work as part of it. \n  Direct hire:  some clients hire engineers full-time, and we support you through the process. \n \n   \n Because companies trust our vetting, applying through  Lemon.io  is often a shortcut. You get to the client faster than going through their full hiring process on your own. \n     \n  What you get  \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team’s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application through every project, plus a community of engineers from 75+ countries \n \n     \n  Who we’re looking for  \n  Senior Data Engineers with:  \n \n \n 4+ years of commercial experience as a Data Engineer \n \n \n Experience with Apache Airflow and Snowflake, or Python and SQL, is required \n \n \n Experience with AWS, GCP, or Microsoft Azure is mandatory \n \n \n You own problems end-to-end: you spot the issue in the data or pipeline, design and build the solution, and ship it to production. \n \n \n You can show the business impact of your work with concrete results (e.g., faster data processing, lower infrastructure costs, fresher data for stakeholders, fewer pipeline incidents). \n \n \n Advanced English: you discuss business tasks, explain your technical decisions, raise risks early, and present yourself and your results well on client calls. \n \n \n You work full-time remotely and deliver without supervision. \n \n \n You onboard quickly and start shipping in your first weeks. \n \n \n   \n  NOT YOUR TECH STACK?  \n We're placing Senior Developers (4+ yrs commercial experience) across AI Agent Architecture, AI Automation Architecture, AI Engineering, Site Reliability Engineering, Platform Engineering, Enterprise Software Engineering, Magento &amp; PHP, React &amp; Python, React &amp; Golang, Golang, React &amp; Java, React &amp; Ruby, Ruby, PHP &amp; Vue, Vue &amp; Node.js, React &amp; .NET, Android &amp; iOS, iOS &amp; Swift, Flutter &amp; Firebase, Solutions Engineer, Blockchain (Ethereum/Ethers.js/Wagmi/Viem/Solana), Angular &amp; Node.js, Vue &amp; .NET, Python &amp; Vue, DevOps, MLOps, Data Science, Angular &amp; PHP, Angular &amp; .NET, Symfony &amp; React, Symfony &amp; Vue, Symfony &amp; Angular, Python, Symfony &amp; JavaScript &amp; Next.js &amp; TypeScript, Data Analysis, React &amp; PHP, Project Management, Product Management, QA Automation, QA Manual, Embedded Software Engineering, React Native &amp; Node, React Native &amp; React, React Native &amp; Ruby, React Native &amp; Python, WordPress, Android, Angular, Python &amp; Node, React &amp; Node.js, Node &amp; TypeScript, Java &amp; Spring, Svelte &amp; Python, Svelte &amp; Node.js, Svelte &amp; TypeScript, Rust, Shopify &amp; JavaScript, Vue &amp; Nuxt, PHP &amp; Laravel, UI/UX Design, Animation, Graphic Design, React &amp; Node &amp; React Native, .NET &amp; C#, Electron, Scala, C++, Unreal Engine &amp; C++, Python &amp; LLM, Unity, or Machine Learning Engineering and more. Reach out and we'll match you.  \n We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire. \n   \n   \n We work with developers from 75+ countries across Europe, Latin America, North America (the U.S. and Canada), selected countries in Asia (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (including Morocco and South Africa). \n ",
-    "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-    "source": "Remotive",
-    "posted_at": "2026-11-11T18:39:59",
+    "id": "jobicy-150360",
+    "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
+    "company": "Canonical",
+    "location": "APAC,  LATAM,  Canada,  China,  USA",
+    "description": " Software has moved to play a central role in network technology. From outstanding routing implementations like Bird and FRR to overlay networking technology such as OVN/OVS and Cilium, from kernel with SwitchDev to userspace with DPDK, from P4 to OpenFlow, the relationship between network innovation and software continues to deepen. We are building teams to bring the very best open source networking software to market in a well integrated and opinionated stack that brings the latest hyperscaler innovation to end users and enterprise customers.  We work with networking silicon providers to optimize Ubuntu and related applications for their ASICs, boards and appliances. We aim to provide a complete open source stack for data center networking, from bare metal through virtualization, container and serverless, and also to address IoT networking systematically.  You will have a good chance of success if you are an outstanding software engineer, passionate about networking, with a special interest in the interface of hardware ASICs for acceleration and software for innovation and control. We value experience in open switch initiatives such as SoNIC and DENT, and upstream experience with components such as routing, kernel networking, eBPF, DNS, firewalls and load balancers. Our selection process is rigorous and requires work from the candidate as six to eight interviews over a period of months. We look for excellent academic results and a commitment to quality, resilience, documentation, security and performance in your work.  At Canonical you will have the opportunity to engage with the broader open-source community and industry leading partners in developing future-proof networking solutions. We're looking for individuals who can help build a thriving community, contribute to a broad range of technologies, and contribute to the deployment of Ubuntu, Ubuntu Core, Private Clouds, MAAS and Kubernetes across a broad range of devices and use cases.   Location : we have network software engineering roles in APAC (Top-of-Rack switches) and Americas (SmartNIC/DPU) time zones.  What your day will look like  \n Work with the most advanced operating systems and network application technologies available \n Participate upstream and deliver the Ubuntu SoNIC stack \n Collaborate with public clouds and network silicon providers \n Design and implement the best software-defined networking experience for the data center \n Write high-quality, well-designed, fast, secure and well-documented software \n Debug issues and produce high-quality fixes \n Collaborate proactively with a globally distributed organization \n Contribute to technical documentation to make it the best of its kind \n Display technical leadership internally, towards our partners, and in the open source communities \n Influence open-source projects and communities \n Work from home, with global travel twice a year for company events of up to two weeks duration \n  What we are looking for in you  \n An exceptional academic track record \n Undergraduate degree in Computer Science or STEM, or a compelling narrative about your alternative path \n Drive and a track record of going above-and-beyond expectations \n Knowledge of networking: architecture, design, and protocols \n Understanding of Linux networking, from kernel to user space \n Fluency in C/C++ and at least one of Rust, Python or Golang \n Professional written and spoken English  \n Experience with Linux \n Excellent interpersonal skills, curiosity, flexibility, and accountability  \n Passion, thoughtfulness, and self-motivation  \n Excellent communication and presentation skills  \n Result-oriented, with a personal drive to meet commitments  \n Ability to travel twice a year, for company events up to two weeks each \n  Additional skills that you might also bring  \n Familiarity with existing open source networking technologies: SONIC / SAI, kernel (e.g. eBPF, AF_XDP), DPDK, Switchdev, OVN, Open vSwitch. \n Familiarity with data path hardware acceleration protocols and interfaces, such as RDMA, RoCE, iWARP, NVMe, SR-IOV \n Computer architecture knowledge of x86, ARM, and RISC-V \n Experience in complex IP network engineering and implementation \n Experience with virtualization technologies, e.g., QEMU, KVM, etc. \n Previous contribution to open source projects and community involvement \n Performance engineering and security experience \n  What we offer you  We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.  \n Distributed work environment with twice-yearly team sprints in person \n Personal learning and development budget of USD 2,000 per year \n Annual compensation review \n Recognition rewards \n Annual holiday leave \n Maternity and paternity leave \n Employee Assistance Programme \n Opportunity to travel to new locations to meet colleagues \n Priority Pass, and travel upgrades for long haul company events \n  About Canonical  Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world every day. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004.​ Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.  Canonical is an equal opportunity employer  We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products.  Whatever your identity, we will give your application fair consideration.   #LI-remote ",
+    "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
+    "source": "Jobicy",
+    "posted_at": "2026-12-13T03:27:37+00:00",
     "tags": [
-      ".Net",
-      "android",
-      "apache",
-      "AWS",
-      "azure",
-      "C",
-      "C#",
-      "C++",
-      "data science",
-      "fullstack",
-      "golang",
-      "ios",
-      "java",
-      "javascript",
-      "magento",
-      "node.js",
-      "php",
-      "python",
-      "react",
-      "ruby/rails",
-      "scala",
-      "shopify",
-      "sql",
-      "swift",
-      "UI/UX",
-      "wordpress",
-      "blockchain",
-      "AI/ML",
-      "automation",
-      "project management",
-      "react native",
-      "rust",
-      "unity",
-      "electron",
-      "spring",
-      "data analysis",
-      "laravel",
-      "Ethereum",
-      "graphic design",
-      "Typescript ",
-      "angular ",
-      "GCP",
-      "firebase",
-      "Snowflake",
-      "Site Reliability",
-      "Symfony",
-      "next.js",
-      "infrastructure",
-      "flutter"
+      "Software Engineering"
     ],
     "salary": "",
-    "job_type": "full_time",
     "work_arrangement": "remote",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "seniority": "Any",
     "score": 55,
     "match_reasons": [
-      "Core skills evidenced: Python, AWS, SQL",
-      "Adjacent data engineering role",
-      "Senior/lead title signal",
-      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, data_storage"
+      "Core skills evidenced: Python",
+      "Adjacent skills evidenced: Kubernetes",
+      "Strong target-title alignment",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality"
     ],
     "skill_gaps": [
       "FastAPI",
       "REST",
       "microservices",
+      "AWS",
       "Docker",
+      "SQL",
       "PostgreSQL",
-      "distributed systems",
-      "event-driven architecture",
-      "system design"
+      "distributed systems"
     ],
     "score_breakdown": {
-      "skills": 6,
-      "role": 13,
-      "seniority": 15,
-      "responsibilities": 20,
-      "domain": 1,
+      "skills": 3,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 16,
+      "domain": 2,
       "location": 0,
       "penalty": 0
     },
     "sources": [
-      "Remotive"
+      "Jobicy"
     ],
     "vietnam_eligible": true,
     "eligibility_reason": "Eligible: location explicitly includes Asia / APAC."
@@ -216,5 +172,108 @@
     ],
     "vietnam_eligible": true,
     "eligibility_reason": "Eligible: location explicitly allows worldwide / any location."
+  },
+  {
+    "id": "jobicy-150364",
+    "title": "Software Engineer - Python - Container Images",
+    "company": "Canonical",
+    "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
+    "description": " Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.  The company is founder-led, profitable, and growing.  Canonical is building a new generation of Ubuntu-based container images to simplify open-source application deployment across the world. These container images will be free to use with long-term security commitments, and engineered for performance, security and usability. As with Ubuntu, we will work in the open and welcome community participation.  In this role, you’ll be building and maintaining an ever-growing portfolio of container images while working with multiple teams, both inside and outside Canonical, to ensure these are of the highest quality and offer a seamless Ubuntu user experience. You will also be highly involved in the implementation and maintenance of the Continuous Integration and Continuous Delivery automation around these container images, for which you are expected to demonstrate deep insights into container-based DevOps.  You will be contributing to fast-moving products like Rocks ( OCI images ) and thus have the chance to help steer and consolidate this growing team. You’ll gain experience with numerous container technologies and open source projects, where your feedback and contributions will be critical to driving widespread container adoption. As an engineer, your seniority will be based on your software development background and ability to lead junior team members.  Come build a rewarding, meaningful career working with the best and brightest people in technology at Canonical. This is an exciting opportunity for experienced software engineers looking for a place to leave their mark, who are passionate about shaping an open source product with the highest quality, with and for the community!      **Location**: EMEA     This role entails   \n Build robust, scalable, leading-edge container images \n Work on automated CI/CD processes for building, testing and publishing our container images \n Write tools and tests for assessing security compliance and cloud-native compatibility \n Participate in strong engineering process through code and architectural review \n Contribute, both as a user and developer, to the improvement of our Python- and Go-based container-building tools \n Provide technical feedback for the team’s decision-making process \n Engage with the open-source community as a subject-matter expert \n Grow our knowledge base and write documentation \n Work in a collaborative, agile and globally distributed environment \n Mentor and help hiring \n Work from home with global travel up to 15% for internal and external events \n   What we are looking for in you   \n You are knowledgeable and passionate about software development \n You are a team player and have experience in collaborative development \n You have worked with CI/CD systems (e.g. Jenkins, GitHub Actions, Concourse CI, etc.) \n You are familiar with GitOps principles and workflows \n You have a track record of delivering timely, high-quality software \n You have experience building container images \n You master at least one container management/orchestration tool (e.g. Docker, Kubernetes, etc.) \n You have experience with Python \n You are experienced with Linux systems administration and package management \n You have strong written and verbal communication skills to convey technical concepts \n You bring clarity to technical and engineering discussions \n You are someone who strongly believes that sharing is caring, and knowledge is power \n Your skills range from those of a Graduate to a mid-senior Software Engineer \n You have a Bachelor’s or equivalent in Computer Science, STEM or a similar degree \n   What we offer colleagues   We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.  \n Distributed work environment with twice-yearly team sprints in person \n Personal learning and development budget of USD 2,000 per year \n Annual compensation review \n Recognition rewards \n Annual holiday leave \n Maternity and paternity leave \n Team Member Assistance Program &amp; Wellness Platform \n Opportunity to travel to new locations to meet colleagues \n Priority Pass and travel upgrades for long-haul company events \n   About Canonical   Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.   Canonical is an equal opportunity employer   We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products.  Whatever your identity, we will give your application fair consideration.   #LI-remote ",
+    "url": "https://jobicy.com/jobs/150364-software-engineer-python-container-images",
+    "source": "Jobicy",
+    "posted_at": "2026-12-13T03:28:12+00:00",
+    "tags": [
+      "Software Engineering"
+    ],
+    "salary": "",
+    "work_arrangement": "remote",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "seniority": "Any",
+    "score": 37,
+    "match_reasons": [
+      "Core skills evidenced: Python, Docker",
+      "Adjacent skills evidenced: Kubernetes, CI/CD",
+      "Strong target-title alignment",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality",
+      "Exclusion signal: junior"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "SQL",
+      "PostgreSQL",
+      "distributed systems",
+      "event-driven architecture"
+    ],
+    "score_breakdown": {
+      "skills": 5,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 16,
+      "domain": 2,
+      "location": 0,
+      "penalty": -20
+    },
+    "sources": [
+      "Jobicy"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: location explicitly includes Asia / APAC."
+  },
+  {
+    "id": "jobicy-150365",
+    "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
+    "company": "Canonical",
+    "location": "APAC",
+    "description": " \n \n Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. \n The company is founder-led, profitable, and growing. \n We are hiring a  Go (Golang) Software Engineer, Developer Tooling and Containers  to work on a new open-source developer experience tool. We are rethinking typical developer workflows, trying to preserve what people love about traditional Linux while enabling people to work better in immutable distro environments, as well as with remote cloud resources. You'll join to work on a product that is deeply and securely integrated with Ubuntu desktop, modern IDEs, and SDKs from publishers like NVIDIA, Intel, AMD and others. Our ultimate goal is to free developers from the hours of tedious environment setup across multiple industry domains such as Robotics, MLOps, IoT. Come help us to make Ubuntu the greatest platform for software engineers! \n The role implies a deep interest in crafting tools for software engineers. It requires taste in experience design, and will benefit from experience with professional Linux based software development, Linux system-level fundamentals and containers. As a team, we value intellectual honesty in decision-making, peer reviews, and writing clear and maintainable code. While we are building a full team including senior, junior and entry-level roles, the senior roles require a strong understanding of containers and the kernel semantics and capabilities that underpin them. \n  Location:   This team is based in the APAC region, these remote roles can be filled from anywhere in APAC time zones.  \n  The role entails  \n \n Design the user experience of new capabilities in the tool \n Write high-quality code to create new features \n Obsess with correctness and robustness of your work for diverse use cases \n Go the extra mile in making sure the software you create addresses a well-defined problem \n Think carefully through implementation strategy from the perspective of performance, quality and security \n Work with teams both inside and outside of Canonical \n \n  What we are looking for in you  \n \n You have professional software development experience using Go, Python, C, or C++ \n You know Linux system-level fundamentals, for example, cgroups and namespaces \n \n In addition: \n \n You are curious, thoughtful, articulate, and accountable \n Exceptional academic track record from both high school and university \n Undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path \n Confidence to respectfully speak up, exchange feedback, and share ideas without hesitation \n Professional written and spoken English with excellent presentation skills \n Ability to travel internationally twice a year for company events up to two weeks long \n \n  Nice-to-have skills  \n \n Experience with LXC/LXD \n Experience with AI/ML and/or CUDA/OpenVINO \n Knowledge of system and language package managers internals \n \n  What we offer colleagues  \n We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. \n \n Distributed work environment with twice-yearly team sprints in person \n Personal learning and development budget of USD 2,000 per year \n Annual compensation review \n Recognition rewards \n Annual holiday leave \n Maternity and paternity leave \n Team Member Assistance Program &amp; Wellness Platform \n Opportunity to travel to new locations to meet colleagues \n Priority Pass and travel upgrades for long-haul company events \n \n  About Canonical  \n Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game. \n  Canonical is an equal opportunity employer  \n We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products.  Whatever your identity, we will give your application fair consideration.  \n #LI-remote \n \n ",
+    "url": "https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers",
+    "source": "Jobicy",
+    "posted_at": "2026-12-13T03:28:13+00:00",
+    "tags": [
+      "Software Engineering"
+    ],
+    "salary": "",
+    "work_arrangement": "remote",
+    "employment_type": [
+      "Full-Time"
+    ],
+    "seniority": "Senior",
+    "score": 34,
+    "match_reasons": [
+      "Core skills evidenced: Python",
+      "Strong target-title alignment",
+      "Seniority not explicit in title",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality",
+      "Exclusion signal: junior"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL",
+      "distributed systems"
+    ],
+    "score_breakdown": {
+      "skills": 2,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 16,
+      "domain": 2,
+      "location": 0,
+      "penalty": -20
+    },
+    "sources": [
+      "Jobicy"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: location explicitly includes Asia / APAC."
   }
 ]
