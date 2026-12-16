@@ -1,5 +1,48 @@
 [
   {
+    "id": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing",
+    "title": "Lithic: Senior Software Engineer, Issuing",
+    "company": "Company not listed",
+    "location": "Remote",
+    "description": " \n\n \n   Headquarters:  Remote \n \n\n  Lithic is the modern card issuing and processing platform empowering ambitious financial companies to build the future of payments. \n Our infrastructure powers card programs for 100+ innovative clients, from fintechs reimagining credit and digital banking to platforms transforming disbursements and spend management. Companies like Mercury, Flex, and Novo rely on Lithic's developer-friendly APIs, direct network connections, and flawless reconciliation to launch and scale card programs in weeks, not years. \n We're building a future where access to better financial products materially improves people's lives, free from the constraints of 30-year-old mainframes and legacy processors. We're proud to be backed by world-class investors who share that vision, including Bessemer Venture Partners, Index Ventures, Spark Capital, Stripes, and Mastercard, along with many others.&nbsp; \n We're a team of 170+ across 26 states and 7 countries, headquartered in New York City.&nbsp;   Lithic is hiring a  Senior Software Engineer  for our Issuing team to work cross-functionally with product, solutions, compliance and support to build reliable, developer-friendly experiences that make the complicated world of payments safe and easy for our customers and their users. \n Issuing is the front door for Lithic and its customers’ card payments programs. Nearly every API interaction and card transaction traces back to a card or account created by a service the Issuing team owns. We can be the reason a launch is successful, a customer signs on or an end user takes up a payment card in their day-to-day life. \n You’ll build and own the services that manage the entire lifecycle of cards and account holders, including card issuance, physical card manufacturing, digital wallet and agentic tokenization, as well as the KYB/KYC programs that keep our customers and bank partners safe. Working with our team will turn you into an expert in the card payments space. \n We encourage you to apply even if you don’t meet every requirement listed below! \n  What You’ll Do:  \n \n Build and innovate in card and account lifecycle features \n Own initiatives from planning to launch, including working with stakeholders and demonstrating developer-first product design thinking \n Design APIs as products, thinking through the developer experience from endpoints to docs to error messages \n Build resilient, fault-tolerant systems with predictable failure modes and fast recovery \n Lead efforts to improve systems and processes both within the team and across teams \n Participate in the team’s on-call rotation \n Write and operate production services in Python and Rust on AWS \n \n  What You’ll Bring:  \n \n 4+ years of experience shipping code in fast-paced production environments \n Strong distributed systems design skills, including building high-availability, fault-tolerant services \n Experience building APIs that drive the product experience for external developers \n Sound judgment about what has to be right the first time and what can ship with a narrower scope and be iterated on later \n The ability to advocate for high-leverage work and weigh it collaboratively against near-term deadlines \n Experience in or desire to learn Rust \n Growth mindset and continuous desire to learn and improve \n Previous experience in fintech (especially card payments) is a bonus \n \n The annual US salary range for this role is $160,000 - $200,000 plus equity. This salary range may be inclusive of several career levels at Lithic and will be narrowed during the interview process based on the candidate’s experience and qualifications.&nbsp; \n This is a remote position. However, candidates must be located in the United States or Canada (Ontario or British Columbia). We do not offer visa sponsorship or assistance. \n  Crack the code  \n A hidden code is tucked into this application. Find it and enter it below to continue. \n \n \n \n \n \n \n \n \n \n \n \n IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJUaGUgYW5zd2VyIHRvIGxpZmUsIHRoZSB1bml2ZXJzZSwgYW5kIGV2ZXJ5dGhpbmcg4oCUIGVuY3J5cHRlZC4iIiIKCnBhc3N3b3JkID0gYiJceGVkXHhjMSIKX2tleSA9IGIiXHhkOVx4ZjNceGVkXHhmYlx4ODBceGM0flx4YTdcblx4YjhceGZiPFx4ZmJPXlx4ZmIiCgpkZWYgZGVjcnlwdF9wYXNzd29yZCgpIC0+IHN0cjoKICAgIHJldHVybiBieXRlcyhhIF4gYiBmb3IgYSwgYiBpbiB6aXAocGFzc3dvcmQsIF9rZXkpKS5kZWNvZGUoKQoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIHJlc3VsdCA9IGRlY3J5cHRfcGFzc3dvcmQoKQogICAgcHJpbnQoZiJEZWNyeXB0ZWQgcGFzc3dvcmQ6IHtyZXN1bHR9IikKICAgIGFzc2VydCByZXN1bHQgPT0gIjQyIiwgIkRvbid0IHBhbmljIOKAlCBidXQgZGVjcnlwdGlvbiBmYWlsZWQhIgo= \n \n \n \n \n \n \n \n \n \n \n   Benefits for Full-Time US Employees: \n \n Unlimited PTO \n 12-weeks fully paid parental leave \n 4-Week Fully Paid Sabbatical (earned at your 5-year anniversary) \n Work From Anywhere: work from anywhere in the world 4-weeks each year \n 3% cashback on card purchases with your complimentary  Privacy.com  employee account \n Health, vision, and dental insurance; HSA Contribution Match \n 401(k) match \n Voluntary Life Insurance and STD/LTD \n \n NYC-based employees work from our SoHo office three days a week. Tuesdays and Thursdays are our core days, and you'll choose a third day that works for your schedule and team needs. \n In-office employees receive:&nbsp; \n \n Commuter benefit \n Catered lunch every Tuesday and Thursday \n  \n\n  To apply:   https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&amp;utm_medium=feed&amp;utm_campaign=remote-full-stack-programming-jobs  ",
+    "url": "https://weworkremotely.com/remote-jobs/lithic-senior-software-engineer-issuing?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs",
+    "source": "We Work Remotely",
+    "posted_at": "Thu, 19 Nov 2026 18:30:55 +0000",
+    "tags": [],
+    "salary": "",
+    "score": 64,
+    "match_reasons": [
+      "Core skills evidenced: Python, AWS, distributed systems",
+      "Strong target-title alignment",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "microservices",
+      "Docker",
+      "SQL",
+      "PostgreSQL",
+      "event-driven architecture",
+      "system design"
+    ],
+    "score_breakdown": {
+      "skills": 6,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 16,
+      "domain": 2,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "We Work Remotely"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: employer explicitly states it hires worldwide."
+  },
+  {
     "id": "jobicy-168504",
     "title": "Software Engineer",
     "company": "Carrot",
