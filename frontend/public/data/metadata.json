@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:45:06.701746+00:00",
+  "updated_at": "2026-12-16T02:15:02.203289+00:00",
   "job_count": 7,
   "official_job_count": 22,
   "official_company_count": 3,
@@ -9,8 +9,8 @@
     "Remotive": 11,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 276,
-    "Company boards": 695
+    "Jobicy": 266,
+    "Company boards": 692
   },
   "source_counts": {
     "RemoteOK": 0,
@@ -27,8 +27,8 @@
     "Remotive": 5,
     "Arbeitnow": 300,
     "Himalayas": 99,
-    "Jobicy": 265,
-    "Company boards": 640
+    "Jobicy": 255,
+    "Company boards": 637
   },
   "excluded_role_counts": {
     "RemoteOK": 4,
@@ -40,9 +40,9 @@
     "Company boards": 33
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 75,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 111,
-    "Excluded: job location is outside Vietnam or not specified.": 1244
+    "Excluded: role is restricted to another country.": 74,
+    "Excluded: job location is outside Vietnam or not specified.": 1236,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 107
   },
   "sources": [
     "Remotive",
@@ -54,7 +54,7 @@
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 467,
+      "jobs": 461,
       "sample": [
         {
           "title": "Account Executive",
@@ -70,15 +70,15 @@
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "New York, New York, United States"
+          "location": "Boston, Massachusetts, United States"
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "Boston, Massachusetts, United States"
+          "location": "New York, New York, United States"
         }
       ],
       "eligible": 8,
-      "excluded_location": 450,
+      "excluded_location": 444,
       "excluded_role": 9
     },
     "WorldQuant": {
@@ -317,8 +317,20 @@
     },
     "Symbotic": {
       "status": "ok",
-      "jobs": 136,
+      "jobs": 139,
       "sample": [
+        {
+          "title": "Intern- Automation Maintenance Technician",
+          "location": "USA Manchester, PA"
+        },
+        {
+          "title": "Inventory Specialist",
+          "location": "USA Wilmer, TX"
+        },
+        {
+          "title": "Shift Manager",
+          "location": "USA Wilmer, TX"
+        },
         {
           "title": "Robot Teleoperations Support Specialist (IT Support/ Helpdesk)",
           "location": "VNM Ho Chi Minh"
@@ -326,22 +338,10 @@
         {
           "title": "Manager, Executive Coordination",
           "location": "USA Wilmington, MA - HQ"
-        },
-        {
-          "title": "System Operator",
-          "location": "USA Woodland, CA"
-        },
-        {
-          "title": "Intern- Buyer",
-          "location": "USA Wilmington, MA - HQ"
-        },
-        {
-          "title": "Intern- Customer Success",
-          "location": "USA Wilmington, MA - HQ"
         }
       ],
       "eligible": 4,
-      "excluded_location": 126,
+      "excluded_location": 129,
       "excluded_role": 6
     },
     "Employment Hero": {
