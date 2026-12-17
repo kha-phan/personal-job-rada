@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T21:44:38.378385+00:00",
+  "updated_at": "2026-12-17T03:14:24.696914+00:00",
   "job_count": 9,
   "official_job_count": 22,
   "official_company_count": 3,
@@ -9,8 +9,8 @@
     "Remotive": 12,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 280,
-    "Company boards": 698
+    "Jobicy": 264,
+    "Company boards": 699
   },
   "source_counts": {
     "RemoteOK": 0,
@@ -26,23 +26,23 @@
     "We Work Remotely": 24,
     "Remotive": 6,
     "Arbeitnow": 300,
-    "Himalayas": 99,
-    "Jobicy": 268,
-    "Company boards": 643
+    "Himalayas": 97,
+    "Jobicy": 253,
+    "Company boards": 644
   },
   "excluded_role_counts": {
     "RemoteOK": 8,
     "We Work Remotely": 0,
     "Remotive": 5,
     "Arbeitnow": 0,
-    "Himalayas": 1,
-    "Jobicy": 5,
+    "Himalayas": 3,
+    "Jobicy": 4,
     "Company boards": 33
   },
   "excluded_reason_counts": {
-    "Excluded: job location is outside Vietnam or not specified.": 1261,
-    "Excluded: role is restricted to another country.": 72,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 99
+    "Excluded: role is restricted to another country.": 74,
+    "Excluded: job location is outside Vietnam or not specified.": 1232,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 110
   },
   "sources": [
     "We Work Remotely",
@@ -55,7 +55,7 @@
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 464,
+      "jobs": 465,
       "sample": [
         {
           "title": "Account Executive",
@@ -63,11 +63,11 @@
         },
         {
           "title": "Account Executive (Inside Sales)",
-          "location": "Scottsdale, Arizona, United States"
+          "location": "Massachusetts - Onsite"
         },
         {
           "title": "Account Executive (Inside Sales)",
-          "location": "Massachusetts - Onsite"
+          "location": "Scottsdale, Arizona, United States"
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
@@ -79,7 +79,7 @@
         }
       ],
       "eligible": 8,
-      "excluded_location": 447,
+      "excluded_location": 448,
       "excluded_role": 9
     },
     "WorldQuant": {
@@ -120,17 +120,17 @@
       "excluded_role": 0
     },
     "Grab Vietnam": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "Grab Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.grab.careers/en/vietnam-openings/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
     },
     "NAB Innovation Centre Vietnam": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "NAB Innovation Centre Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.nab.com.au/about-us/careers/nabvietnam'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -253,9 +253,9 @@
       "excluded_role": 0
     },
     "VinSmart Future": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -356,12 +356,9 @@
   },
   "eligibility_policy": "Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.",
   "errors": [
-    "Grab Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.grab.careers/en/vietnam-openings/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-    "NAB Innovation Centre Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.nab.com.au/about-us/careers/nabvietnam'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-    "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "OPSWAT Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.opswat.com/careers/open-positions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "Backbase Vietnam: HTTPStatusError: Client error '404 Not Found' for url 'https://www.backbase.com/company/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
     "Galaxy FinX: ConnectError: [Errno -5] No address associated with hostname",
