@@ -630,6 +630,96 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "R7947",
+    "title": "Senior Software Engineer (C#, React)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R7947",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Senior-Software-Engineer--C---React-_R7947",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 30+ Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 40,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "R7941",
+    "title": "Staff Software Engineer (C#, React)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R7941",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Staff-Software-Engineer--C---React-_R7941",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 30+ Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 40,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "7675624003",
     "title": "Senior Embedded Software Engineer II",
     "company": "Axon Enterprise",
@@ -768,6 +858,51 @@
     "eligibility_reason": "Eligible: job location is Vietnam."
   },
   {
+    "id": "R8420",
+    "title": "Software Engineer (DevOps, Platform)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R8420",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Software-Engineer--Python--Kubernetes-_R8420",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 30+ Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 34,
+    "match_reasons": [
+      "Strong target-title alignment",
+      "Seniority not explicit in title"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 25,
+      "seniority": 9,
+      "responsibilities": 0,
+      "domain": 0,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
     "id": "4658486006",
     "title": "Full Stack Engineer",
     "company": "WorldQuant",
@@ -803,6 +938,51 @@
       "seniority": 9,
       "responsibilities": 16,
       "domain": 2,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Company boards"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
+  },
+  {
+    "id": "R8517",
+    "title": "Lead/ Manager, Deployment and Support (DevOps, SRE)",
+    "company": "Symbotic",
+    "location": "VNM Ho Chi Minh",
+    "description": "R8517",
+    "url": "https://symbotic.wd504.myworkdayjobs.com/symbotic/job/VNM-Ho-Chi-Minh/Senior-Manager--Tier-3-Deployment-and-Support_R8517",
+    "source": "Workday · Symbotic",
+    "posted_at": "Posted 29 Days Ago",
+    "tags": [
+      "Full time"
+    ],
+    "salary": "",
+    "work_arrangement": "unspecified",
+    "job_type": "official",
+    "score": 31,
+    "match_reasons": [
+      "Adjacent platform/SRE role family",
+      "Senior/lead title signal"
+    ],
+    "skill_gaps": [
+      "Python",
+      "FastAPI",
+      "REST",
+      "microservices",
+      "AWS",
+      "Docker",
+      "SQL",
+      "PostgreSQL"
+    ],
+    "score_breakdown": {
+      "skills": 0,
+      "role": 16,
+      "seniority": 15,
+      "responsibilities": 0,
+      "domain": 0,
       "location": 0,
       "penalty": 0
     },
