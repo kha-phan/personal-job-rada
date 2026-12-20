@@ -112,7 +112,7 @@
     "tags": [
       "design"
     ],
-    "description": "   About FinStrat Management     FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.    We are developing    FinStrat OS   , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.        The Role     We are seeking a highly experienced Senior Frontend Engineer with    strong React expertise, UI/UX       design skills, and experience leveraging AI to build enterprise frontend solutions.     The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.     Responsibilities      Design, develop, and maintain scalable frontend applications using React and TypeScript.    Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.    Build interactive dashboards, chart-heavy interfaces, and financial data visualizations.    Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery.    Translate complex business requirements into intuitive and functional user experiences.    Develop reusable UI components and maintain scalable design systems.    Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs.    Optimize frontend performance, accessibility, responsiveness, and usability.    Take ownership of frontend development from initial design through production deployment.         Job Requirements      Technical Qualifications       8+ years of professional experience    in frontend engineering or UI/UX-focused software development.    Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS.    Strong UI/UX design skills with proficiency in Figma or similar design tools.    Proven experience building enterprise-grade, dashboard- and chart-heavy applications.    Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies.    Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions.    Experience with API integration, frontend architecture, state management, and reusable design systems.    Strong portfolio demonstrating UI/UX design and frontend development capabilities.      Preferred Qualifications      Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications.    Familiarity with financial reporting, accounting workflows, and financial analytics.    Experience with Next.js, Tailwind CSS, and AWS.    Experience building interfaces for AI-powered applications and Agentic AI solutions.    Experience working in startups or fast-paced product development environments.      Soft Skills      Strong sense of ownership and accountability.    Exceptional attention to detail and visual design sensibility.    Excellent analytical, creative, and problem-solving skills.    Strong communication and collaboration skills.    Self-starter with the ability to work independently.    Adaptable to emerging technologies and evolving business requirements.         What We Offer      Fully remote working environment.    Competitive compensation.    Opportunity to shape an innovative proprietary accounting platform.    Exposure to AI-driven financial technology.    Professional growth and continuous learning opportunities.        Please mention the word **DIGNITY** and tag RMTMuODkuMTI0LjE4 when applying to show you read the job post completely (#RMTMuODkuMTI0LjE4). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+    "description": "   About FinStrat Management     FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.    We are developing    FinStrat OS   , our proprietary accounting and financial agentic platform designed to provide clients with real-time visibility into their accounting operations, financial performance, and business insights.        The Role     We are seeking a highly experienced Senior Frontend Engineer with    strong React expertise, UI/UX       design skills, and experience leveraging AI to build enterprise frontend solutions.     The ideal candidate combines strong technical expertise with exceptional design sensibility and has hands-on experience creating dashboard- and chart-heavy user interfaces. You will take ownership of transforming complex financial data and accounting workflows into intuitive, scalable, and visually compelling user experiences.     Responsibilities      Design, develop, and maintain scalable frontend applications using React and TypeScript.    Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.    Build interactive dashboards, chart-heavy interfaces, and financial data visualizations.    Leverage AI-powered tools to accelerate design, development, prototyping, and product delivery.    Translate complex business requirements into intuitive and functional user experiences.    Develop reusable UI components and maintain scalable design systems.    Collaborate with backend engineers, data engineers, and finance professionals to integrate financial data and APIs.    Optimize frontend performance, accessibility, responsiveness, and usability.    Take ownership of frontend development from initial design through production deployment.         Job Requirements      Technical Qualifications       8+ years of professional experience    in frontend engineering or UI/UX-focused software development.    Strong hands-on expertise in React, TypeScript, JavaScript, HTML, and CSS.    Strong UI/UX design skills with proficiency in Figma or similar design tools.    Proven experience building enterprise-grade, dashboard- and chart-heavy applications.    Experience with data visualization libraries such as Recharts, D3.js, Chart.js, Highcharts, or similar technologies.    Demonstrated experience leveraging AI-assisted tools to build enterprise frontend solutions.    Experience with API integration, frontend architecture, state management, and reusable design systems.    Strong portfolio demonstrating UI/UX design and frontend development capabilities.      Preferred Qualifications      Experience developing accounting software, FinTech, ERP, or enterprise SaaS applications.    Familiarity with financial reporting, accounting workflows, and financial analytics.    Experience with Next.js, Tailwind CSS, and AWS.    Experience building interfaces for AI-powered applications and Agentic AI solutions.    Experience working in startups or fast-paced product development environments.      Soft Skills      Strong sense of ownership and accountability.    Exceptional attention to detail and visual design sensibility.    Excellent analytical, creative, and problem-solving skills.    Strong communication and collaboration skills.    Self-starter with the ability to work independently.    Adaptable to emerging technologies and evolving business requirements.         What We Offer      Fully remote working environment.    Competitive compensation.    Opportunity to shape an innovative proprietary accounting platform.    Exposure to AI-driven financial technology.    Professional growth and continuous learning opportunities.        Please mention the word **DIGNITY** and tag RMjAuMTYxLjYxLjIxMQ== when applying to show you read the job post completely (#RMjAuMTYxLjYxLjIxMQ==). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
     "location": "Asia",
     "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
     "original": true,
@@ -153,56 +153,6 @@
     },
     "sources": [
       "RemoteOK"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: location explicitly includes Asia / APAC."
-  },
-  {
-    "id": "jobicy-168723",
-    "title": "Software Engineer - Spark (APAC)",
-    "company": "Supabase",
-    "location": "APAC",
-    "description": "  About  Supabase    \n Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. \n\n  About the Role   \n We're looking for engineers to join the team building Spark, a lightweight implementation of Supabase written in Rust. It runs on an embedded SQLite-based engine with a Postgres-compatible SQL layer, and ships a PostgREST and Auth compatible API, so applications written against @supabase/supabase-js work as-is. It exists because AI builders and platform partners need a database they can give to every prototype without the cost or the wait: sub-second provisioning, a footprint small enough to run inside a sandbox, and an upgrade path to full Supabase when an app graduates to production. \n This is a role with a lot of agency. Small team, working product, patterns still to be set. You'll own large areas end to end and make real decisions from day one. \n  \n  What You'll Be Responsible For   \n In this role, you'll: \n \n \n Grow API compatibility with the Supabase client, keeping behavior faithful to hosted Supabase and backed by conformance tests \n \n \n Bring more of the Supabase stack to Turso/SQLite \n \n \n Find and work around gaps in the underlying database engine, with minimal repros and tests \n \n \n Build and harden the path for upgrading a project from Spark to full Supabase \n \n \n Own the developer experience end to end: the CLI, local tooling, and docs \n \n \n Build and harden the hosted offering while keeping the low cost structure in mind, kept loosely coupled so the implementation can be swapped without a rewrite \n \n \n Work directly with design partners and turn real-world migration and integration friction into a sharper product \n \n \n Engage with the open-source community and contribute back to the broader Supabase stack \n \n \n  You Might Be a Good Fit If You   \n \n \n Have substantial backend or full-stack experience with strong fluency in Rust, have shipped production Rust, and have built or contributed to a backend system, framework, or developer platform before \n \n \n Are a strong generalist, comfortable moving across the stack from API design to storage internals to infrastructure, and picking up whatever the problem needs \n \n \n Read unfamiliar code without friction. A lot of the work means studying reference implementations in other languages, such as GoTrue in Go, PostgREST in Haskell, and matching their behavior in Rust \n \n \n Have a solid grounding in SQL and relational databases, experience working close to a database engine (transactions, MVCC, type systems), and the curiosity to dig into where Postgres and SQLite differ \n \n \n Know Postgres well enough to use it as the reference for correct behavior \n \n \n Have run services under tight resource limits (multi-tenant, serverless, or embedded) \n \n \n Have a bias toward compatibility and correctness, and reach for tests and specs to prove behavior \n \n \n Think around corners. When everyone reaches for the standard playbook, you look for the simpler path that fits a smaller box. You break a complex system down to the 20% that covers 80% of the need, then make it run somewhere far smaller than it was designed for \n \n \n Care about developer experience: clean APIs, fast feedback loops, and tooling that makes the right thing the easy thing \n \n \n Are comfortable owning ambiguous, early-stage work and making sound calls that inform and define the spec. This is a founding role on a brand-new team \n \n \n Are comfortable working in public repositories on a remote, async team \n \n \n Communicate clearly in writing \n \n \n Bonus: experience with the Supabase stack, building developer CLIs, a track record of open-source maintenance, or contributions to Rust database or web projects \n \n \n  What We Offer  \n \n \n  Fully Remote  \n We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. \n \n \n  ESOP  \n Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. \n \n \n  Tech Allowance  \n Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. \n \n \n  Health Benefits  \n Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. \n \n \n  Annual Off-Sites  \n Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. \n \n \n  Flexible Work  \n We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. \n \n \n  Professional Development  \n Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth. \n\n \n \n  About the Team  \n Supabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love. \n \n \n ~400 team members \n \n \n 60+ countries \n \n \n 20+ languages spoken \n \n \n Over $1B raised (including our $500M Series F) \n \n \n 540,000+ community members \n \n \n We move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities. ",
-    "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
-    "source": "Jobicy",
-    "posted_at": "2026-12-13T10:37:21+00:00",
-    "tags": [
-      "Software Engineering"
-    ],
-    "salary": "",
-    "work_arrangement": "remote",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "seniority": "Any",
-    "score": 61,
-    "match_reasons": [
-      "Core skills evidenced: SQL, PostgreSQL",
-      "Strong target-title alignment",
-      "Seniority not explicit in title",
-      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, data_storage"
-    ],
-    "skill_gaps": [
-      "Python",
-      "FastAPI",
-      "REST",
-      "microservices",
-      "AWS",
-      "Docker",
-      "distributed systems",
-      "event-driven architecture"
-    ],
-    "score_breakdown": {
-      "skills": 4,
-      "role": 25,
-      "seniority": 9,
-      "responsibilities": 20,
-      "domain": 3,
-      "location": 0,
-      "penalty": 0
-    },
-    "sources": [
-      "Jobicy"
     ],
     "vietnam_eligible": true,
     "eligibility_reason": "Eligible: location explicitly includes Asia / APAC."
@@ -256,57 +206,6 @@
     ],
     "vietnam_eligible": true,
     "eligibility_reason": "Eligible: location explicitly allows worldwide / any location."
-  },
-  {
-    "id": "jobicy-150360",
-    "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
-    "company": "Canonical",
-    "location": "APAC,  LATAM,  Canada,  China,  USA",
-    "description": " Software has moved to play a central role in network technology. From outstanding routing implementations like Bird and FRR to overlay networking technology such as OVN/OVS and Cilium, from kernel with SwitchDev to userspace with DPDK, from P4 to OpenFlow, the relationship between network innovation and software continues to deepen. We are building teams to bring the very best open source networking software to market in a well integrated and opinionated stack that brings the latest hyperscaler innovation to end users and enterprise customers.  We work with networking silicon providers to optimize Ubuntu and related applications for their ASICs, boards and appliances. We aim to provide a complete open source stack for data center networking, from bare metal through virtualization, container and serverless, and also to address IoT networking systematically.  You will have a good chance of success if you are an outstanding software engineer, passionate about networking, with a special interest in the interface of hardware ASICs for acceleration and software for innovation and control. We value experience in open switch initiatives such as SoNIC and DENT, and upstream experience with components such as routing, kernel networking, eBPF, DNS, firewalls and load balancers. Our selection process is rigorous and requires work from the candidate as six to eight interviews over a period of months. We look for excellent academic results and a commitment to quality, resilience, documentation, security and performance in your work.  At Canonical you will have the opportunity to engage with the broader open-source community and industry leading partners in developing future-proof networking solutions. We're looking for individuals who can help build a thriving community, contribute to a broad range of technologies, and contribute to the deployment of Ubuntu, Ubuntu Core, Private Clouds, MAAS and Kubernetes across a broad range of devices and use cases.   Location : we have network software engineering roles in APAC (Top-of-Rack switches) and Americas (SmartNIC/DPU) time zones.  What your day will look like  \n Work with the most advanced operating systems and network application technologies available \n Participate upstream and deliver the Ubuntu SoNIC stack \n Collaborate with public clouds and network silicon providers \n Design and implement the best software-defined networking experience for the data center \n Write high-quality, well-designed, fast, secure and well-documented software \n Debug issues and produce high-quality fixes \n Collaborate proactively with a globally distributed organization \n Contribute to technical documentation to make it the best of its kind \n Display technical leadership internally, towards our partners, and in the open source communities \n Influence open-source projects and communities \n Work from home, with global travel twice a year for company events of up to two weeks duration \n  What we are looking for in you  \n An exceptional academic track record \n Undergraduate degree in Computer Science or STEM, or a compelling narrative about your alternative path \n Drive and a track record of going above-and-beyond expectations \n Knowledge of networking: architecture, design, and protocols \n Understanding of Linux networking, from kernel to user space \n Fluency in C/C++ and at least one of Rust, Python or Golang \n Professional written and spoken English  \n Experience with Linux \n Excellent interpersonal skills, curiosity, flexibility, and accountability  \n Passion, thoughtfulness, and self-motivation  \n Excellent communication and presentation skills  \n Result-oriented, with a personal drive to meet commitments  \n Ability to travel twice a year, for company events up to two weeks each \n  Additional skills that you might also bring  \n Familiarity with existing open source networking technologies: SONIC / SAI, kernel (e.g. eBPF, AF_XDP), DPDK, Switchdev, OVN, Open vSwitch. \n Familiarity with data path hardware acceleration protocols and interfaces, such as RDMA, RoCE, iWARP, NVMe, SR-IOV \n Computer architecture knowledge of x86, ARM, and RISC-V \n Experience in complex IP network engineering and implementation \n Experience with virtualization technologies, e.g., QEMU, KVM, etc. \n Previous contribution to open source projects and community involvement \n Performance engineering and security experience \n  What we offer you  We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognise outstanding performance. In addition to base pay, we offer a performance-driven annual bonus. We provide all team members with additional benefits, which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.  \n Distributed work environment with twice-yearly team sprints in person \n Personal learning and development budget of USD 2,000 per year \n Annual compensation review \n Recognition rewards \n Annual holiday leave \n Maternity and paternity leave \n Employee Assistance Programme \n Opportunity to travel to new locations to meet colleagues \n Priority Pass, and travel upgrades for long haul company events \n  About Canonical  Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open source projects and the platform for AI, IoT and the cloud, we are changing the world every day. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence - in order to succeed, we need to be the best at what we do. Canonical has been a remote-first company since its inception in 2004.​ Working here is a step into the future, and will challenge you to think differently, work smarter, learn new skills, and raise your game.  Canonical is an equal opportunity employer  We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products.  Whatever your identity, we will give your application fair consideration.   #LI-remote ",
-    "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
-    "source": "Jobicy",
-    "posted_at": "2026-12-13T03:27:37+00:00",
-    "tags": [
-      "Software Engineering"
-    ],
-    "salary": "",
-    "work_arrangement": "remote",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "seniority": "Any",
-    "score": 55,
-    "match_reasons": [
-      "Core skills evidenced: Python",
-      "Adjacent skills evidenced: Kubernetes",
-      "Strong target-title alignment",
-      "Seniority not explicit in title",
-      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality"
-    ],
-    "skill_gaps": [
-      "FastAPI",
-      "REST",
-      "microservices",
-      "AWS",
-      "Docker",
-      "SQL",
-      "PostgreSQL",
-      "distributed systems"
-    ],
-    "score_breakdown": {
-      "skills": 3,
-      "role": 25,
-      "seniority": 9,
-      "responsibilities": 16,
-      "domain": 2,
-      "location": 0,
-      "penalty": 0
-    },
-    "sources": [
-      "Jobicy"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: location explicitly includes Asia / APAC."
   },
   {
     "id": "2091165",
@@ -382,104 +281,81 @@
     "eligibility_reason": "Eligible: location explicitly allows worldwide / any location."
   },
   {
-    "id": "jobicy-150364",
-    "title": "Software Engineer - Python - Container Images",
-    "company": "Canonical",
-    "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
-    "description": " Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution.  The company is founder-led, profitable, and growing.  Canonical is building a new generation of Ubuntu-based container images to simplify open-source application deployment across the world. These container images will be free to use with long-term security commitments, and engineered for performance, security and usability. As with Ubuntu, we will work in the open and welcome community participation.  In this role, you’ll be building and maintaining an ever-growing portfolio of container images while working with multiple teams, both inside and outside Canonical, to ensure these are of the highest quality and offer a seamless Ubuntu user experience. You will also be highly involved in the implementation and maintenance of the Continuous Integration and Continuous Delivery automation around these container images, for which you are expected to demonstrate deep insights into container-based DevOps.  You will be contributing to fast-moving products like Rocks ( OCI images ) and thus have the chance to help steer and consolidate this growing team. You’ll gain experience with numerous container technologies and open source projects, where your feedback and contributions will be critical to driving widespread container adoption. As an engineer, your seniority will be based on your software development background and ability to lead junior team members.  Come build a rewarding, meaningful career working with the best and brightest people in technology at Canonical. This is an exciting opportunity for experienced software engineers looking for a place to leave their mark, who are passionate about shaping an open source product with the highest quality, with and for the community!      **Location**: EMEA     This role entails   \n Build robust, scalable, leading-edge container images \n Work on automated CI/CD processes for building, testing and publishing our container images \n Write tools and tests for assessing security compliance and cloud-native compatibility \n Participate in strong engineering process through code and architectural review \n Contribute, both as a user and developer, to the improvement of our Python- and Go-based container-building tools \n Provide technical feedback for the team’s decision-making process \n Engage with the open-source community as a subject-matter expert \n Grow our knowledge base and write documentation \n Work in a collaborative, agile and globally distributed environment \n Mentor and help hiring \n Work from home with global travel up to 15% for internal and external events \n   What we are looking for in you   \n You are knowledgeable and passionate about software development \n You are a team player and have experience in collaborative development \n You have worked with CI/CD systems (e.g. Jenkins, GitHub Actions, Concourse CI, etc.) \n You are familiar with GitOps principles and workflows \n You have a track record of delivering timely, high-quality software \n You have experience building container images \n You master at least one container management/orchestration tool (e.g. Docker, Kubernetes, etc.) \n You have experience with Python \n You are experienced with Linux systems administration and package management \n You have strong written and verbal communication skills to convey technical concepts \n You bring clarity to technical and engineering discussions \n You are someone who strongly believes that sharing is caring, and knowledge is power \n Your skills range from those of a Graduate to a mid-senior Software Engineer \n You have a Bachelor’s or equivalent in Computer Science, STEM or a similar degree \n   What we offer colleagues   We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally.  \n Distributed work environment with twice-yearly team sprints in person \n Personal learning and development budget of USD 2,000 per year \n Annual compensation review \n Recognition rewards \n Annual holiday leave \n Maternity and paternity leave \n Team Member Assistance Program &amp; Wellness Platform \n Opportunity to travel to new locations to meet colleagues \n Priority Pass and travel upgrades for long-haul company events \n   About Canonical   Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game.   Canonical is an equal opportunity employer   We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products.  Whatever your identity, we will give your application fair consideration.   #LI-remote ",
-    "url": "https://jobicy.com/jobs/150364-software-engineer-python-container-images",
-    "source": "Jobicy",
-    "posted_at": "2026-12-13T03:28:12+00:00",
+    "id": "2091138",
+    "title": "Senior React Full-stack Developer",
+    "company": "Lemon.io",
+    "location": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+    "description": "  Lemon.io  helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. \n     \n  What you get  \n \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team’s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application through every project, plus a community of engineers from 75+ countries \n \n     \n  Who we’re looking for   Senior Node &amp; React Developers with:  \n \n 5+ years of software development experience \n Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years \n 2+ years of commercial experience with Next.js \n Expertise in TypeScript, AWS and AI-assisted coding is a must. \n \n   \n  Other requirements:  \n \n You own problems end-to-end: you identify the issue, design and build the solution, and ship it to production. \n You can demonstrate business impact with concrete results (e.g., faster processing, lower costs, more users, fewer incidents). \n You have advanced English: you discuss business topics, explain your decisions, raise issues early, and present yourself and your results confidently on client calls. \n You work remotely on a full-time basis and deliver independently, without close supervision. \n You ramp up quickly and start shipping within your first few weeks. \n \n   \n  NOT YOUR TECH STACK?  \n   \n  We’re placing senior tech professionals with 4+ years of commercial experience in the following roles: AI Automation Architect, AI Engineer, Animator, Architect (Golang), Architect (Python), BAS Integration Engineer, Back-end: Golang Developer, Back-end: Magento 2 / Adobe Commerce Developer, Back-end: Node &amp; TypeScript Developer, Back-end: Python &amp; LLM Developer, Back-end: Python &amp; Node Developer, Back-end: Rust Developer, Back-end: TypeScript Developer, Blockchain: Solana Developer, Blockchain: Solidity Developer, C++ Developer, Data Annotator, Data Architect, Data Engineer, DevOps, Electron Developer, Embedded Software Engineer, Front-end: Vue &amp; Nuxt Developer, Full-Stack: Angular &amp; .NET Developer, Full-Stack: Angular &amp; Node Developer, Full-Stack: Java &amp; React Developer, Full-Stack: PHP &amp; Angular Developer, Full-Stack: Python &amp; React Developer, Full-Stack: Python &amp; Vue Developer, Full-Stack: React &amp; .NET Developer, Full-Stack: React &amp; Golang Developer, Full-Stack: React &amp; Ruby Developer, Full-Stack: Svelte Developer, Full-Stack: Vue &amp; .NET Developer, Full-Stack/Mobile: React Native &amp; Node Developer, Full-Stack/Mobile: React Native &amp; Python Developer, Full-Stack/Mobile: React Native &amp; Ruby Developer, Infrastructure Security Engineer, Machine Learning Engineer, Manual QA, Mobile: Android &amp; iOS Developer, MLOps, Network Operations Engineer, Observability Engineer, Platform Engineer, Product Manager, Project Manager, Scala Developer, Senior Product Director, Shopify Developer, Site Reliability Engineer, Software Engineer for AI Data Center Infrastructure, Software Engineer for Infra Agent Systems, Solutions Architect, Storage Engineer, Storage Infrastructure Engineer – Ceph Platform, UI/UX Designer, Unreal Engine Engineer, Web &amp; Blockchain Developer, and WordPress Developer. Reach out! \n   \n We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire. \n   \n   \n We work with developers based in 75+ eligible countries across Europe, Latin America and the Caribbean, the U.S. and Canada, selected countries in Asia and the Middle East (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, the UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (Morocco and South Africa). \n ",
+    "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+    "source": "Remotive",
+    "posted_at": "2026-12-18T17:17:18",
     "tags": [
-      "Software Engineering"
+      ".Net",
+      "android",
+      "AWS",
+      "C++",
+      "fullstack",
+      "golang",
+      "ios",
+      "java",
+      "magento",
+      "node.js",
+      "php",
+      "python",
+      "react",
+      "react js",
+      "ruby/rails",
+      "scala",
+      "security",
+      "shopify",
+      "UI/UX",
+      "wordpress",
+      "blockchain",
+      "AI/ML",
+      "automation",
+      "project management",
+      "react native",
+      "rust",
+      "product management",
+      "electron",
+      "solidity",
+      "Typescript ",
+      "angular ",
+      "Site Reliability",
+      "infrastructure security",
+      "next.js",
+      "infrastructure"
     ],
     "salary": "",
+    "job_type": "full_time",
     "work_arrangement": "remote",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "seniority": "Any",
-    "score": 37,
+    "score": 32,
     "match_reasons": [
-      "Core skills evidenced: Python, Docker",
-      "Adjacent skills evidenced: Kubernetes, CI/CD",
-      "Strong target-title alignment",
-      "Seniority not explicit in title",
-      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality",
-      "Exclusion signal: junior"
+      "Core skills evidenced: Python, AWS",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, cloud_infrastructure, production_quality"
     ],
     "skill_gaps": [
       "FastAPI",
       "REST",
       "microservices",
-      "AWS",
+      "Docker",
       "SQL",
       "PostgreSQL",
       "distributed systems",
       "event-driven architecture"
     ],
     "score_breakdown": {
-      "skills": 5,
-      "role": 25,
-      "seniority": 9,
-      "responsibilities": 16,
-      "domain": 2,
+      "skills": 4,
+      "role": 0,
+      "seniority": 15,
+      "responsibilities": 12,
+      "domain": 1,
       "location": 0,
-      "penalty": -20
+      "penalty": 0
     },
     "sources": [
-      "Jobicy"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: location explicitly includes Asia / APAC."
-  },
-  {
-    "id": "jobicy-150365",
-    "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
-    "company": "Canonical",
-    "location": "APAC",
-    "description": " \n \n Canonical is a leading provider of open source software and operating systems to the global enterprise and technology markets. Our platform, Ubuntu, is very widely used in breakthrough enterprise initiatives such as public cloud, data science, AI, engineering innovation, and IoT. Our customers include the world's leading public cloud and silicon providers, and industry leaders in many sectors. The company is a pioneer of global distributed collaboration, with 1200+ colleagues in 75+ countries and very few office-based roles. Teams meet two to four times yearly in person, in interesting locations around the world, to align on strategy and execution. \n The company is founder-led, profitable, and growing. \n We are hiring a  Go (Golang) Software Engineer, Developer Tooling and Containers  to work on a new open-source developer experience tool. We are rethinking typical developer workflows, trying to preserve what people love about traditional Linux while enabling people to work better in immutable distro environments, as well as with remote cloud resources. You'll join to work on a product that is deeply and securely integrated with Ubuntu desktop, modern IDEs, and SDKs from publishers like NVIDIA, Intel, AMD and others. Our ultimate goal is to free developers from the hours of tedious environment setup across multiple industry domains such as Robotics, MLOps, IoT. Come help us to make Ubuntu the greatest platform for software engineers! \n The role implies a deep interest in crafting tools for software engineers. It requires taste in experience design, and will benefit from experience with professional Linux based software development, Linux system-level fundamentals and containers. As a team, we value intellectual honesty in decision-making, peer reviews, and writing clear and maintainable code. While we are building a full team including senior, junior and entry-level roles, the senior roles require a strong understanding of containers and the kernel semantics and capabilities that underpin them. \n  Location:   This team is based in the APAC region, these remote roles can be filled from anywhere in APAC time zones.  \n  The role entails  \n \n Design the user experience of new capabilities in the tool \n Write high-quality code to create new features \n Obsess with correctness and robustness of your work for diverse use cases \n Go the extra mile in making sure the software you create addresses a well-defined problem \n Think carefully through implementation strategy from the perspective of performance, quality and security \n Work with teams both inside and outside of Canonical \n \n  What we are looking for in you  \n \n You have professional software development experience using Go, Python, C, or C++ \n You know Linux system-level fundamentals, for example, cgroups and namespaces \n \n In addition: \n \n You are curious, thoughtful, articulate, and accountable \n Exceptional academic track record from both high school and university \n Undergraduate degree in a technical subject or a compelling narrative about your alternative chosen path \n Confidence to respectfully speak up, exchange feedback, and share ideas without hesitation \n Professional written and spoken English with excellent presentation skills \n Ability to travel internationally twice a year for company events up to two weeks long \n \n  Nice-to-have skills  \n \n Experience with LXC/LXD \n Experience with AI/ML and/or CUDA/OpenVINO \n Knowledge of system and language package managers internals \n \n  What we offer colleagues  \n We consider geographical location, experience, and performance in shaping compensation worldwide. We revisit compensation annually (and more often for graduates and associates) to ensure we recognize outstanding performance. In addition to base pay, we offer a performance-driven annual bonus or commission. We provide all team members with additional benefits which reflect our values and ideals. We balance our programs to meet local needs and ensure fairness globally. \n \n Distributed work environment with twice-yearly team sprints in person \n Personal learning and development budget of USD 2,000 per year \n Annual compensation review \n Recognition rewards \n Annual holiday leave \n Maternity and paternity leave \n Team Member Assistance Program &amp; Wellness Platform \n Opportunity to travel to new locations to meet colleagues \n Priority Pass and travel upgrades for long-haul company events \n \n  About Canonical  \n Canonical is a pioneering tech firm at the forefront of the global move to open source. As the company that publishes Ubuntu, one of the most important open-source projects and the platform for AI, IoT, and the cloud, we are changing the world of software. We recruit on a global basis and set a very high standard for people joining the company. We expect excellence; in order to succeed, we need to be the best at what we do. Most colleagues at Canonical have worked from home since our inception in 2004.​ Working here is a step into the future and will challenge you to think differently, work smarter, learn new skills, and raise your game. \n  Canonical is an equal opportunity employer  \n We are proud to foster a workplace free from discrimination. Diversity of experience, perspectives, and background create a better work environment and better products.  Whatever your identity, we will give your application fair consideration.  \n #LI-remote \n \n ",
-    "url": "https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers",
-    "source": "Jobicy",
-    "posted_at": "2026-12-13T03:28:13+00:00",
-    "tags": [
-      "Software Engineering"
-    ],
-    "salary": "",
-    "work_arrangement": "remote",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "seniority": "Senior",
-    "score": 34,
-    "match_reasons": [
-      "Core skills evidenced: Python",
-      "Strong target-title alignment",
-      "Seniority not explicit in title",
-      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, production_quality",
-      "Exclusion signal: junior"
-    ],
-    "skill_gaps": [
-      "FastAPI",
-      "REST",
-      "microservices",
-      "AWS",
-      "Docker",
-      "SQL",
-      "PostgreSQL",
-      "distributed systems"
-    ],
-    "score_breakdown": {
-      "skills": 2,
-      "role": 25,
-      "seniority": 9,
-      "responsibilities": 16,
-      "domain": 2,
-      "location": 0,
-      "penalty": -20
-    },
-    "sources": [
-      "Jobicy"
+      "Remotive"
     ],
     "vietnam_eligible": true,
     "eligibility_reason": "Eligible: location explicitly includes Asia / APAC."
