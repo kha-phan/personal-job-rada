@@ -102,56 +102,6 @@
     "eligibility_reason": "Eligible: location explicitly allows worldwide / any location."
   },
   {
-    "id": "jobicy-155385",
-    "title": "AI Platform Engineer",
-    "company": "Supabase",
-    "location": "Anywhere",
-    "description": " About Supabase \n Supabase is the Postgres development platform, built by developers for developers. We provide a complete backend solution including Database, Auth, Storage, Edge Functions, Realtime, and Vector Search. All services are deeply integrated and designed for growth. \n About the Role \n We are hiring a  AI Platform Engineer  to build the execution layer for Supabase's internal AI systems. \n Supabase is building an AI-native internal operating system: a common way of working across the company where AI carries a meaningful share of the operational load rather than sitting alongside it as an assistant. We are standing up a new central team to build those systems, enable the teams, and embed AI operations throughout the organization. You are the engineer on that team. \n The execution layer is yours. You will build the platform that actually runs agents: an event-triggered queue, a headless model-agnostic runtime, durable state so work survives a restart, a human review gate, atomic rollback, and full logging of every prompt, tool call and decision so any run can be reconstructed. You will build the evaluation layer that makes any of it trustworthy, because an agent that cannot be measured cannot be trusted with anything beyond reading. And you will build the agents themselves, across everything from executive reporting down to a layer of agents that watch the platform and improve it. \n This is a governance-heavy environment by design, and that is the interesting part of the problem. Agents are risk-tiered from read-only internal data through to external-facing output, with review depth, evaluation requirements and human approval scaling by tier. Some capabilities are permanently off limits: an agent may read and report, it may carry a human-authored update into a system of record once a human consents, and it may initiate contact within a strict budget, but it may never autonomously write a commitment (an owner, a due date, a status) into a shared work system. Your job is to make that structurally impossible rather than merely forbidden. \n You will be the only engineer on this platform. You will close open architecture decisions yourself, own the infrastructure end to end, and instrument the system so it reports its own return. \n What You'll Be Responsible For \n In this role, you'll: \n \n \n  Ship the agent platform to production.  An event-triggered queue, a headless model-agnostic runtime (choosing the runtime is an open decision you will close), durable state that survives a failed run, a human review gate, atomic rollback, and complete run logging in the warehouse. \n \n \n  Own the evaluation layer, and switch on the gate that depends on it.  Golden suites with behavioral assertions rather than intuition, judge criteria with a written rubric, safety cases that must pass on every run, and a CI gate that blocks a regression from merging. This is the precondition for every agent that does anything beyond read internal data. \n \n \n  Build and register the agent portfolio.  Reporting, drafting, linting, triage and question-answering agents across the executive, team-lead and individual-contributor layers, plus a meta layer that observes the platform and improves it. \n \n \n  Enforce governance in code.  Risk tiers the pipeline actually enforces, least-privilege credentials per agent, tool-permission gates, a decision audit log, and autonomy classes where the dangerous class has no code path rather than a warning label. Nothing runs without a registered owner, tier, tool grant and human gate. \n \n \n  Design how the system contacts people.  A hard interruption budget per person, message bundling instead of a stream of pings, and a structure that gives something useful before it asks for anything. Adoption depends on this more than on any other single design choice. \n \n \n  Own the platform tooling.  The compiler and validator, inventory integrity, and the paths that distribute context and capabilities into the repositories and chat surfaces where work happens. \n \n \n  Compute the operating measures from production data.  A pipeline from raw system activity through to a computed maturity grade per team, defensible enough that a team can dispute the result and be answered with the query rather than an opinion. \n \n \n  Instrument the platform's own return.  A ledger that logs the work each agent absorbs and computes the monthly figure, so the value of the system is a measurement rather than a claim. \n \n \n How You'll Think \n Recursive Thinking \n You build the generator, not the artifact. When you need thirty agents, you do not write thirty agents; you build the inventory, the compiler and the distribution path that makes the thirty-first cost an afternoon, then a meta layer whose job is to watch the platform, find its drift and file the fix. \n The evaluation layer is the same move applied to trust. You are not checking whether one agent is correct today. You are building the machine that decides whether every future agent is allowed to ship, which means the suite has to be right in a way the agent does not, and the thing that grades has to be graded too. \n Inversion Thinking \n You start from the failure and work backward to the design. The rule is that an agent may never autonomously write a commitment into a shared work system. The weak implementation is an instruction in a prompt. The strong one is that the credential in the agent's tool grant physically cannot set an owner, a due date or a status, so no amount of clever input, prompt injection or model error produces the forbidden write. You reach for the second one first. \n Same for evaluation. Before writing a suite you enumerate how the agent can be wrong: an update that invents progress that did not happen, one that quotes a private channel into a public digest, one that is accurate and reads as an accusation, one that credits the wrong person. Then the suite is that list, each case caught before the agent ships rather than after it embarrasses someone. \n AI-Native Execution \n You use agentic tools on real work, in files and repositories, with the same rigor you apply to anything else you ship. You have a setup of your own and can describe it mechanically: what triggers it, what it is allowed to touch, where the human approves, what it logs, and how you found out the one time it went wrong. \n That experience is this job, generalized. You are building for async engineers across 40+ countries who will judge the platform by whether it saves them an hour or costs them one, so you are your own first user and your own harshest reviewer. \n You Might Be a Good Fit If You \n Must Have \n \n \n  Have shipped production LLM agent systems that other people depended on.  Not demos, not internal showcases. Systems with operational history, real users and at least one incident you can talk through. Prompt engineering on its own does not clear this bar. \n \n \n  Design evaluations, not spot checks.  You build golden sets, write behavioral assertions, define judge rubrics, set pass thresholds and gate CI on the result. You can explain why \"we reviewed a bunch of outputs and they looked good\" is not evaluation. \n \n \n  Have done deep API work against the systems work actually lives in , and have authored MCP servers. You know the specific failure modes of those APIs, not just that they exist. \n \n \n  Own infrastructure end to end  in Python on GCP, with a cloud warehouse and infrastructure as code. You provision, deploy, monitor and roll back your own systems, and you close architecture decisions rather than routing them onward. \n \n \n  Have taste about how software contacts humans.  You treat every notification as spending a limited amount of trust. \n \n \n Strong Signal \n \n \n  Public work in this space.  An open-source agent framework, an MCP server, an evaluation harness, or writing on agent reliability that other practitioners cite. \n \n \n  LLM observability and cost instrumentation.  Tracing agent runs, attributing spend per run, and building the queries that turn raw logs into a report someone acts on. \n \n \n  You have built an internal platform that non-engineers adopted voluntarily , and can describe what you changed after watching them use it. \n \n \n What Success Looks Like \n \n \n  The platform is boring.  Agents run on a schedule and on events, state survives restarts, failed runs roll back cleanly, and every run can be reconstructed from its log. \n \n \n  Nothing ships unevaluated.  Every registered agent has a real suite with safety cases, the gate blocks regressions, and when someone challenges an output the answer is a test case rather than an argument. \n \n \n  The dangerous action is impossible, not discouraged.  An audit of any agent's credentials shows it cannot perform the writes it is not allowed to perform, and the audit log makes every consequential decision traceable. \n \n \n  Teams pull the platform instead of being pushed.  Agents get adopted because the reports are useful and the contact is rare and well-timed, and each team ends up with at least one workflow that runs automatically. \n \n \n  The platform reports its own value.  The work absorbed is measured and published, so the case for expanding it is made with data rather than enthusiasm. \n \n \n  What We Offer  \n \n \n  Fully Remote  \n We hire globally. We believe you can do your best work from anywhere. There are no Supabase offices, but we provide a WeWork membership or co-working allowance you can use anywhere in the world. \n \n \n  ESOP  \n Every team member receives ESOP (equity ownership) in the company. We want everyone to share in the upside of what we’re building together. \n \n \n  Tech Allowance  \n Use this budget to set up your ideal work environment—laptop, monitor, headphones, or whatever helps you do your best work. \n \n \n  Health Benefits  \n Supabase covers 100% of health insurance for employees and 80% for dependents, wherever you are. Your wellbeing and your family’s health are important to us. \n \n \n  Annual Off-Sites  \n Once a year, the entire company gathers in a new city for a week of connection, collaboration, and fun. It’s a highlight of our year. \n \n \n  Flexible Work  \n We operate asynchronously and trust you to manage your own time. You know what needs to be done and when. \n \n \n  Professional Development  \n Every team member receives an annual education allowance to spend on learning—courses, books, conferences, or anything that supports your growth. \n \n \n \n  About the Team  \n Supabase was born-remote and open-source-first. We believe our globally distributed team is our secret weapon in building tools developers love. \n \n \n ~400 team members \n \n \n 60+ countries \n \n \n 20+ languages spoken \n \n \n Over $1B raised (including our $500M Series F) \n \n \n 540,000+ community members \n \n \n We move fast, build in public, and use what we ship. If it’s in your project, we probably use it in ours too. We believe deeply in the open-source ecosystem and strive to support—not replace—existing tools and communities. ",
-    "url": "https://jobicy.com/jobs/155385-ai-platform-engineer",
-    "source": "Jobicy",
-    "posted_at": "2026-12-16T02:56:11+00:00",
-    "tags": [
-      "Software Engineering"
-    ],
-    "salary": "",
-    "work_arrangement": "remote",
-    "employment_type": [
-      "Full-Time"
-    ],
-    "seniority": "Director",
-    "score": 58,
-    "match_reasons": [
-      "Core skills evidenced: Python, PostgreSQL",
-      "Related target-title alignment",
-      "Seniority not explicit in title",
-      "Relevant responsibilities: backend_services, architecture, cloud_infrastructure, data_storage"
-    ],
-    "skill_gaps": [
-      "FastAPI",
-      "REST",
-      "microservices",
-      "AWS",
-      "Docker",
-      "SQL",
-      "distributed systems",
-      "event-driven architecture"
-    ],
-    "score_breakdown": {
-      "skills": 4,
-      "role": 21,
-      "seniority": 9,
-      "responsibilities": 20,
-      "domain": 4,
-      "location": 0,
-      "penalty": 0
-    },
-    "sources": [
-      "Jobicy"
-    ],
-    "vietnam_eligible": true,
-    "eligibility_reason": "Eligible: location explicitly allows worldwide / any location."
-  },
-  {
     "slug": "remote-senior-manager-software-engineering-freenome-1139343",
     "id": "remoteok-1139343",
     "epoch": 1797811210,
@@ -162,7 +112,7 @@
     "tags": [
       "programming"
     ],
-    "description": "  About this opportunity:     \n  As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science teams to lead the development of our platform and contribute to the success of Engineering and Freenome as a whole. This high-impact role will have ownership for key engineering elements for our diagnostic tests changing the landscape on early cancer detection.  \n  The role reports to the Vice President, Engineering. This role will be a remote role.  \n  What youâll do:  \n \n  Lead a team of software engineers through clear priorities and hands-on management to enable focused execution in alignment with company objectives.  \n  Develop the team, building technical capabilities and coaching for high-performance proficiency.  \n  Member of the software engineering leadership team, partnering to establish establish unified principles for software development at Freenome.  \n  Evaluate the team's performance, utilizing Freenome talent programs and engineering leveling matrices.   \n  Elevate team performance, charting out personal growth plans for direct reports in alignment with Freenome and engineering needs.   \n  Work with Technical Project Managers and Product Managers to ensure the high-quality delivery and success of software systems.   \n  Help drive the vision and strategy of Freenome's technical roadmap with a focus on improving all of Engineeringâs culture and execution.   \n  Assure the availability, scalability, and performance of application software delivered by your team.   \n  Build out the team's feature and product roadmap in support of the Freenomeâs long-term milestones.   \n  Set the technical direction and review results from engineers.   \n  Aid in the translation of business needs into technical requirements and actions for engineering sprints.   \n \n  Must haves:  \n \n  BS, MS or Ph.D. in Computer Science, Engineering or a related field; or equivalent training, fellowship, or equivalent work experience.   \n  8+ years of progressive experience in software development, with a track record of building and deploying scalable solutions in the cloud.   \n  4+ years of experience building, leading, and developing high-performance engineering teams.   \n  Passion for getting in the trenches, leading by example, and influencing engineering excellence across the department.   \n  Experience leading Agile sprint planning.   \n  Demonstrated experience with project management, prioritization, and resource planning.   \n  A demonstrated ability to structure, grow, and optimize a team for execution, including attracting top tier talent and filling out gaps in the existing team quickly to accommodate growth.   \n  Exceptional executive communication skills, with a proven ability to distill complex data into clear, concise, and impactful insights to facilitate high-velocity, informed decision making.   \n  Experience with LIMS systems and collaboration with clinical labs.   \n \n  Nice to haves:  \n \n  Experience in risk management and resource planning, particularly in startup environments.   \n  Experience with Python, Kubernetes, Java, and cloud providers (GCP, Azure).   \n  Scrum Lead experience.   \n  Exposure to âbig dataâ, especially biological and clinical data.   \n  Experience in biotechnology, bioinformatics, machine learning or a similar field.   \n  Experience partnering with scientists and researchers to build infrastructure that supports experimentation.   \n \n  Benefits and additional information:  \n  The US target range of our   base salary rate   for new hires is $201,450.00 - $286,650.00.  Â You will also be eligible to receive equity, cash bonuses, and a full range of medical, financial, and other benefits depending on the position offered.Â  Please note that individual total compensation for this position will be determined at the Companyâs sole discretion and may vary based on several factors, including but not limited to, location, skill level, years and depth of relevant experience, and education. We invite you to check out our career page @   freenome.com/job-openings/     for additional company information.Â Â   \n  Freenome is proud to be an equal-opportunity employer, and we value diversity. Freenome does not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local   law.  \n   Applicants have rights under Federal Employment Laws.Â Â    \n \n    Family &amp; Medical Leave Act (FMLA)    \n    Equal Employment Opportunity (EEO)    \n    Employee Polygraph Protection Act (EPPA)    \n \n   California applicants please review the CCPA Notice at Collection here:   \n \n    California Consumer Privacy Act (CCPA)    \n \n    #LI-REMOTE      Please mention the word **IMPECCABLY** and tag RMjAuNTUuNDYuMTcz when applying to show you read the job post completely (#RMjAuNTUuNDYuMTcz). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
+    "description": "  About this opportunity:     \n  As a Senior Manager, Software Engineering you will join our team to build and manage a team developing Freenomeâs engineering software platform that is part of our diagnostic products. You will partner cross-functionally with our product, regulatory, quality and science teams to lead the development of our platform and contribute to the success of Engineering and Freenome as a whole. This high-impact role will have ownership for key engineering elements for our diagnostic tests changing the landscape on early cancer detection.  \n  The role reports to the Vice President, Engineering. This role will be a remote role.  \n  What youâll do:  \n \n  Lead a team of software engineers through clear priorities and hands-on management to enable focused execution in alignment with company objectives.  \n  Develop the team, building technical capabilities and coaching for high-performance proficiency.  \n  Member of the software engineering leadership team, partnering to establish establish unified principles for software development at Freenome.  \n  Evaluate the team's performance, utilizing Freenome talent programs and engineering leveling matrices.   \n  Elevate team performance, charting out personal growth plans for direct reports in alignment with Freenome and engineering needs.   \n  Work with Technical Project Managers and Product Managers to ensure the high-quality delivery and success of software systems.   \n  Help drive the vision and strategy of Freenome's technical roadmap with a focus on improving all of Engineeringâs culture and execution.   \n  Assure the availability, scalability, and performance of application software delivered by your team.   \n  Build out the team's feature and product roadmap in support of the Freenomeâs long-term milestones.   \n  Set the technical direction and review results from engineers.   \n  Aid in the translation of business needs into technical requirements and actions for engineering sprints.   \n \n  Must haves:  \n \n  BS, MS or Ph.D. in Computer Science, Engineering or a related field; or equivalent training, fellowship, or equivalent work experience.   \n  8+ years of progressive experience in software development, with a track record of building and deploying scalable solutions in the cloud.   \n  4+ years of experience building, leading, and developing high-performance engineering teams.   \n  Passion for getting in the trenches, leading by example, and influencing engineering excellence across the department.   \n  Experience leading Agile sprint planning.   \n  Demonstrated experience with project management, prioritization, and resource planning.   \n  A demonstrated ability to structure, grow, and optimize a team for execution, including attracting top tier talent and filling out gaps in the existing team quickly to accommodate growth.   \n  Exceptional executive communication skills, with a proven ability to distill complex data into clear, concise, and impactful insights to facilitate high-velocity, informed decision making.   \n  Experience with LIMS systems and collaboration with clinical labs.   \n \n  Nice to haves:  \n \n  Experience in risk management and resource planning, particularly in startup environments.   \n  Experience with Python, Kubernetes, Java, and cloud providers (GCP, Azure).   \n  Scrum Lead experience.   \n  Exposure to âbig dataâ, especially biological and clinical data.   \n  Experience in biotechnology, bioinformatics, machine learning or a similar field.   \n  Experience partnering with scientists and researchers to build infrastructure that supports experimentation.   \n \n  Benefits and additional information:  \n  The US target range of our   base salary rate   for new hires is $201,450.00 - $286,650.00.  Â You will also be eligible to receive equity, cash bonuses, and a full range of medical, financial, and other benefits depending on the position offered.Â  Please note that individual total compensation for this position will be determined at the Companyâs sole discretion and may vary based on several factors, including but not limited to, location, skill level, years and depth of relevant experience, and education. We invite you to check out our career page @   freenome.com/job-openings/     for additional company information.Â Â   \n  Freenome is proud to be an equal-opportunity employer, and we value diversity. Freenome does not discriminate on the basis of race, color, religion, marital status, age, national origin, ancestry, physical or mental disability, medical condition, pregnancy, genetic information, gender, sexual orientation, gender identity or expression, veteran status, or any other status protected under federal, state, or local   law.  \n   Applicants have rights under Federal Employment Laws.Â Â    \n \n    Family &amp; Medical Leave Act (FMLA)    \n    Equal Employment Opportunity (EEO)    \n    Employee Polygraph Protection Act (EPPA)    \n \n   California applicants please review the CCPA Notice at Collection here:   \n \n    California Consumer Privacy Act (CCPA)    \n \n    #LI-REMOTE      Please mention the word **IMPECCABLY** and tag RMTcyLjIxNS4xNDcuMTQy when applying to show you read the job post completely (#RMTcyLjIxNS4xNDcuMTQy). This is a beta feature to avoid spam applicants. Companies can search these words to find applicants that read this and see they're human.",
     "location": "Worldwide",
     "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
     "original": true,
@@ -411,5 +361,126 @@
     ],
     "vietnam_eligible": true,
     "eligibility_reason": "Eligible: location explicitly includes Asia / APAC."
+  },
+  {
+    "id": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer-2233967012?utm_source=api",
+    "title": "Senior React Full-stack Developer",
+    "company": "lemon.io",
+    "location": [
+      "Albania",
+      "Andorra",
+      "Argentina",
+      "Australia",
+      "Austria",
+      "Belgium",
+      "Belize",
+      "Bolivia",
+      "Bosnia and Herzegovina",
+      "Brazil",
+      "Bulgaria",
+      "Canada",
+      "Chile",
+      "Colombia",
+      "Costa Rica",
+      "Croatia",
+      "Cyprus",
+      "Czechia",
+      "Denmark",
+      "Dominican Republic",
+      "Ecuador",
+      "El Salvador",
+      "Estonia",
+      "Finland",
+      "France",
+      "Germany",
+      "Greece",
+      "Guatemala",
+      "Haiti",
+      "Honduras",
+      "Iceland",
+      "Ireland",
+      "Jamaica",
+      "Japan",
+      "Latvia",
+      "Liechtenstein",
+      "Malaysia",
+      "Malta",
+      "Mexico",
+      "Moldova",
+      "Montenegro",
+      "Morocco",
+      "Netherlands",
+      "New Zealand",
+      "North Macedonia",
+      "Norway",
+      "Panama",
+      "Papua New Guinea",
+      "Peru",
+      "Philippines",
+      "Poland",
+      "Portugal",
+      "Puerto Rico",
+      "Romania",
+      "Saudi Arabia",
+      "Singapore",
+      "Slovakia",
+      "Slovenia",
+      "South Africa",
+      "South Korea",
+      "Spain",
+      "Sweden",
+      "Switzerland",
+      "Thailand",
+      "Ukraine",
+      "United Arab Emirates",
+      "United Kingdom",
+      "United States",
+      "Uruguay",
+      "Vietnam"
+    ],
+    "description": "  helps companies in the US and Europe hire experienced engineers, from funded startups to teams at Klarna, Retool, Pinterest, and 250+ other companies. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us.  New roles for Senior React Full-stack Engineers come in all the time, and several are open right now.  Two ways to work with clients  \n \n Contract:  most roles are contract-based. You join the client’s team and work as part of it. \n \n Direct hire:  some clients hire engineers full-time, and we support you through the process. \n  Because companies trust our vetting, applying through  is often a shortcut. You get to the client faster than going through their full hiring process on your own.  What you get  \n Competitive rate, based on your seniority and skills \n We find the projects. No client hunting or rate negotiations. We match you manually based on your skills and preferences. \n Flexible schedule. Work async or with a small overlap with the team’s hours. \n No micromanagement, no screen trackers \n Direct work with clients, most of them with technical backgrounds \n Ongoing support from your application through every project, plus a community of engineers from 75+ countries \n   Who we’re looking for Senior React &amp; Python Developers with:   \n 5+ years of software development experience. \n Relevant commercial experience, meeting one of these combinations: React.js 3+ years &amp; Python 3+ years React.js 2+ years &amp; Python 5+ years React.js 5+ years &amp; Python 2+ years \n Experience with AWS, GCP, or Azure is required. \n  Apply here  Senior Node &amp; React Developers with:  \n 5+ years of software development experience \n Relevant commercial experience, meeting one of these combinations: React.js: 3+ years, Node.js: 5+ years React.js: 5+ years, Node.js: 3+ years \n 2+ years of commercial experience with Next.js \n Expertise in TypeScript, AWS and AI-assisted coding is a must. \n  Apply here  Senior Java &amp; React Developers (Europe) with:  \n 4+ years of software development experience \n 3+ years of experience with React \n 3+ years of experience with Java \n 5+ years of experience with Spring Boot \n Experience in CRM projects \n  Apply here  We also have positions for Software React and Java Developers in other locations, so you can still apply here.  Other requirements:  \n You own problems end-to-end: you identify the issue, design and build the solution, and ship it to production. \n You can demonstrate business impact with concrete results (e.g., faster processing, lower costs, more users, fewer incidents). \n You have advanced English: you discuss business topics, explain your decisions, raise issues early, and present yourself and your results confidently on client calls. \n You work remotely on a full-time basis and deliver independently, without close supervision. \n You ramp up quickly and start shipping within your first few weeks. \n  How it works  \n Apply and complete your profile \n Verify your role \n Once approved, we match you with a project. Typical time to first project: 3 weeks \n  Ready? Apply and join the  community.  NOT YOUR TECH STACK?  We’re placing senior tech professionals with 4+ years of commercial experience in the following roles: AI Automation Architect, AI Engineer, Animator, Architect (Golang), Architect (Python), Back-end: Golang Developer, Back-end: Magento 2 / Adobe Commerce Developer, Back-end: Node &amp; TypeScript Developer, Back-end: Python &amp; LLM Developer, Back-end: Python &amp; Node Developer, Back-end: Rust Developer, Back-end: TypeScript Developer, BAS Integration Engineer, Blockchain: Solana Developer, Blockchain: Solidity Developer, C++ Developer, Data Annotator, Data Architect, Data Engineer, DevOps Engineer, Electron Developer, Embedded Software Engineer, Front-end: Vue &amp; Nuxt Developer, Full-Stack: Angular &amp; .NET Developer, Full-Stack: Angular &amp; Node Developer, Full-Stack: PHP &amp; Angular Developer, Full-Stack: Python &amp; Vue Developer, Full-Stack: React &amp; .NET Developer, Full-Stack: React &amp; Golang Developer, Full-Stack: React &amp; Ruby Developer, Full-Stack: Svelte Developer, Full-Stack: Vue &amp; .NET Developer, Full-Stack/Mobile: React Native &amp; Node Developer, Full-Stack/Mobile: React Native &amp; Python Developer, Full-Stack/Mobile: React Native &amp; Ruby Developer, Infrastructure Security Engineer, Machine Learning Engineer, Manual QA Engineer, Mobile: Android &amp; iOS Developer, MLOps Engineer, Network Operations Engineer, Observability Engineer, Platform Engineer, Product Manager, Project Manager, SAP Integration Engineer, Scala Developer, Senior Product Director, Shopify Developer, Site Reliability Engineer, Software Engineer for AI Data Center Infrastructure, Software Engineer for Infra Agent Systems, Solutions Architect, Storage Engineer, Storage Infrastructure Engineer – Ceph Platform, UI/UX Designer, Unreal Engine Engineer, Web &amp; Blockchain Develop  We do not provide visa assistance, and our cooperation model does not include the benefits typically offered with direct hire.  We work with developers based in 75+ eligible countries across Europe, Latin America and the Caribbean, the U.S. and Canada, selected countries in Asia and the Middle East (Japan, Singapore, South Korea, the Philippines, Indonesia, Malaysia, Vietnam, Thailand, Saudi Arabia, the UAE, and Israel), Oceania (Australia, New Zealand, and Papua New Guinea), and Africa (Morocco and South Africa).  Originally posted on  Himalayas  ",
+    "url": "https://himalayas.app/companies/lemon-io/jobs/senior-react-full-stack-developer-2233967012?utm_source=api",
+    "source": "Himalayas",
+    "posted_at": 1797964730,
+    "tags": [
+      "Full-Stack-Developer-React-Node.Js",
+      "React-Developer",
+      "Senior-Full-Stack-Engineer-(React-Node.Js)",
+      "Senior-Full-Stack-Development",
+      "Full-Stack-Developer",
+      "Full-Stack-Engineer"
+    ],
+    "salary": "",
+    "work_arrangement": "remote",
+    "score": 32,
+    "match_reasons": [
+      "Core skills evidenced: Python, AWS",
+      "Senior/lead title signal",
+      "Relevant responsibilities: backend_services, cloud_infrastructure, production_quality"
+    ],
+    "skill_gaps": [
+      "FastAPI",
+      "REST",
+      "microservices",
+      "Docker",
+      "SQL",
+      "PostgreSQL",
+      "distributed systems",
+      "event-driven architecture"
+    ],
+    "score_breakdown": {
+      "skills": 4,
+      "role": 0,
+      "seniority": 15,
+      "responsibilities": 12,
+      "domain": 1,
+      "location": 0,
+      "penalty": 0
+    },
+    "sources": [
+      "Himalayas"
+    ],
+    "vietnam_eligible": true,
+    "eligibility_reason": "Eligible: job location is Vietnam."
   }
 ]
