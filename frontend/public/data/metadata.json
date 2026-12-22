@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:40:49.260665+00:00",
+  "updated_at": "2026-12-22T03:53:17.019783+00:00",
   "job_count": 5,
   "official_job_count": 18,
   "official_company_count": 2,
@@ -9,8 +9,8 @@
     "Remotive": 13,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 290,
-    "Company boards": 530
+    "Jobicy": 274,
+    "Company boards": 524
   },
   "source_counts": {
     "RemoteOK": 1,
@@ -22,16 +22,16 @@
     "Company boards": 18
   },
   "excluded_source_counts": {
-    "RemoteOK": 93,
+    "RemoteOK": 91,
     "We Work Remotely": 25,
     "Remotive": 6,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 285,
-    "Company boards": 486
+    "Jobicy": 269,
+    "Company boards": 480
   },
   "excluded_role_counts": {
-    "RemoteOK": 5,
+    "RemoteOK": 7,
     "We Work Remotely": 0,
     "Remotive": 5,
     "Arbeitnow": 0,
@@ -40,9 +40,9 @@
     "Company boards": 26
   },
   "excluded_reason_counts": {
-    "Excluded: job location is outside Vietnam or not specified.": 1155,
     "Excluded: role is restricted to another country.": 67,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 73
+    "Excluded: job location is outside Vietnam or not specified.": 1120,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 84
   },
   "sources": [
     "RemoteOK",
@@ -55,7 +55,7 @@
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 439,
+      "jobs": 433,
       "sample": [
         {
           "title": "Account Executive",
@@ -63,23 +63,23 @@
         },
         {
           "title": "Account Executive (Inside Sales)",
-          "location": "Massachusetts - Onsite"
-        },
-        {
-          "title": "Account Executive (Inside Sales)",
           "location": "Scottsdale, Arizona, United States"
         },
         {
-          "title": "Account Executive, Mid City (Northeast)",
-          "location": "New York, New York, United States"
+          "title": "Account Executive (Inside Sales)",
+          "location": "Massachusetts - Onsite"
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
           "location": "Boston, Massachusetts, United States"
+        },
+        {
+          "title": "Account Executive, Mid City (Northeast)",
+          "location": "New York, New York, United States"
         }
       ],
       "eligible": 8,
-      "excluded_location": 421,
+      "excluded_location": 415,
       "excluded_role": 10
     },
     "WorldQuant": {
