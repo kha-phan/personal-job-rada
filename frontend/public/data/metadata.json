@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T13:39:20.696577+00:00",
+  "updated_at": "2026-12-23T19:36:35.747514+00:00",
   "job_count": 6,
   "official_job_count": 23,
   "official_company_count": 3,
@@ -9,7 +9,7 @@
     "Remotive": 12,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 287,
+    "Jobicy": 292,
     "Company boards": 671
   },
   "source_counts": {
@@ -26,8 +26,8 @@
     "We Work Remotely": 25,
     "Remotive": 5,
     "Arbeitnow": 300,
-    "Himalayas": 100,
-    "Jobicy": 280,
+    "Himalayas": 99,
+    "Jobicy": 285,
     "Company boards": 615
   },
   "excluded_role_counts": {
@@ -35,14 +35,14 @@
     "We Work Remotely": 0,
     "Remotive": 5,
     "Arbeitnow": 0,
-    "Himalayas": 0,
+    "Himalayas": 1,
     "Jobicy": 4,
     "Company boards": 33
   },
   "excluded_reason_counts": {
-    "Excluded: job location is outside Vietnam or not specified.": 1246,
-    "Excluded: role is restricted to another country.": 70,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 102
+    "Excluded: role is restricted to another country.": 69,
+    "Excluded: job location is outside Vietnam or not specified.": 1255,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 98
   },
   "sources": [
     "RemoteOK",
@@ -55,7 +55,7 @@
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 439,
+      "jobs": 438,
       "sample": [
         {
           "title": "Account Executive",
@@ -63,23 +63,23 @@
         },
         {
           "title": "Account Executive (Inside Sales)",
-          "location": "Scottsdale, Arizona, United States"
-        },
-        {
-          "title": "Account Executive (Inside Sales)",
           "location": "Massachusetts - Onsite"
         },
         {
-          "title": "Account Executive, Mid City (Northeast)",
-          "location": "Boston, Massachusetts, United States"
+          "title": "Account Executive (Inside Sales)",
+          "location": "Scottsdale, Arizona, United States"
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
           "location": "New York, New York, United States"
+        },
+        {
+          "title": "Account Executive, Mid City (Northeast)",
+          "location": "Boston, Massachusetts, United States"
         }
       ],
       "eligible": 8,
-      "excluded_location": 421,
+      "excluded_location": 420,
       "excluded_role": 10
     },
     "WorldQuant": {
@@ -318,8 +318,20 @@
     },
     "Symbotic": {
       "status": "ok",
-      "jobs": 140,
+      "jobs": 141,
       "sample": [
+        {
+          "title": "Accounts Payable Specialist",
+          "location": "USA Wilmington, MA - HQ"
+        },
+        {
+          "title": "Staff Software Engineer",
+          "location": "USA Wilmington, MA - HQ"
+        },
+        {
+          "title": "BIM Coordinator",
+          "location": "USA Wilmington, MA - HQ"
+        },
         {
           "title": "Automation Maintenance Technician",
           "location": "USA Jackson, GA"
@@ -327,22 +339,10 @@
         {
           "title": "Cell Operator",
           "location": "USA Joliet, IL"
-        },
-        {
-          "title": "Cell Operator",
-          "location": "USA Joliet, IL"
-        },
-        {
-          "title": "Cell Operator",
-          "location": "USA Joliet, IL"
-        },
-        {
-          "title": "Staff Robotics Platform Software Engineer",
-          "location": "USA Wilmington, MA - HQ"
         }
       ],
       "eligible": 4,
-      "excluded_location": 129,
+      "excluded_location": 130,
       "excluded_role": 7
     },
     "Employment Hero": {
