@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-24T03:14:01.540188+00:00",
+  "updated_at": "2026-12-24T13:45:08.604533+00:00",
   "job_count": 7,
-  "official_job_count": 25,
-  "official_company_count": 4,
+  "official_job_count": 23,
+  "official_company_count": 3,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
     "Remotive": 12,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 287,
-    "Company boards": 711
+    "Jobicy": 289,
+    "Company boards": 680
   },
   "source_counts": {
     "RemoteOK": 2,
@@ -19,30 +19,30 @@
     "Arbeitnow": 0,
     "Himalayas": 0,
     "Jobicy": 3,
-    "Company boards": 25
+    "Company boards": 23
   },
   "excluded_source_counts": {
     "RemoteOK": 90,
     "We Work Remotely": 25,
     "Remotive": 5,
-    "Arbeitnow": 300,
-    "Himalayas": 97,
-    "Jobicy": 281,
-    "Company boards": 631
+    "Arbeitnow": 299,
+    "Himalayas": 95,
+    "Jobicy": 283,
+    "Company boards": 624
   },
   "excluded_role_counts": {
     "RemoteOK": 8,
     "We Work Remotely": 0,
     "Remotive": 5,
-    "Arbeitnow": 0,
-    "Himalayas": 3,
+    "Arbeitnow": 1,
+    "Himalayas": 5,
     "Jobicy": 3,
-    "Company boards": 55
+    "Company boards": 33
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 71,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 115,
-    "Excluded: job location is outside Vietnam or not specified.": 1243
+    "Excluded: role is restricted to another country.": 73,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 112,
+    "Excluded: job location is outside Vietnam or not specified.": 1236
   },
   "sources": [
     "RemoteOK",
@@ -50,7 +50,7 @@
     "Jobicy"
   ],
   "official_source_counts": {
-    "Official company careers": 25
+    "Official company careers": 23
   },
   "official_company_status": {
     "Axon Enterprise": {
@@ -63,11 +63,11 @@
         },
         {
           "title": "Account Executive (Inside Sales)",
-          "location": "Scottsdale, Arizona, United States"
+          "location": "Massachusetts - Onsite"
         },
         {
           "title": "Account Executive (Inside Sales)",
-          "location": "Massachusetts - Onsite"
+          "location": "Scottsdale, Arizona, United States"
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
@@ -136,33 +136,12 @@
       "excluded_role": 0
     },
     "NVIDIA Vietnam": {
-      "status": "ok",
-      "jobs": 31,
-      "sample": [
-        {
-          "title": "Senior Infrastructure Manufacture Engineer",
-          "location": "2 Locations"
-        },
-        {
-          "title": "Software Engineering Intern, Cosmos Engineering - 2027",
-          "location": "2 Locations"
-        },
-        {
-          "title": "AI Acceleration and Optimization Intern - 2027",
-          "location": "2 Locations"
-        },
-        {
-          "title": "KHAI Agentic AI Platform Intern-2027",
-          "location": "2 Locations"
-        },
-        {
-          "title": "AI Engineering Intern, Speech Recognition",
-          "location": "Vietnam, Ho Chi Minh City"
-        }
-      ],
-      "eligible": 2,
-      "excluded_location": 7,
-      "excluded_role": 22
+      "status": "blocked",
+      "jobs": 0,
+      "error": "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "eligible": 0,
+      "excluded_location": 0,
+      "excluded_role": 0
     },
     "Qualcomm Vietnam": {
       "status": "no_structured_data",
@@ -377,6 +356,7 @@
   },
   "eligibility_policy": "Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.",
   "errors": [
+    "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "OPSWAT Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.opswat.com/careers/open-positions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
