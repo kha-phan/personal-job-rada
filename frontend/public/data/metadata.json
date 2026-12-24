@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T13:45:08.604533+00:00",
+  "updated_at": "2026-12-24T19:31:54.385629+00:00",
   "job_count": 7,
   "official_job_count": 23,
   "official_company_count": 3,
@@ -9,8 +9,8 @@
     "Remotive": 12,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 289,
-    "Company boards": 680
+    "Jobicy": 294,
+    "Company boards": 681
   },
   "source_counts": {
     "RemoteOK": 2,
@@ -22,27 +22,27 @@
     "Company boards": 23
   },
   "excluded_source_counts": {
-    "RemoteOK": 90,
+    "RemoteOK": 91,
     "We Work Remotely": 25,
     "Remotive": 5,
     "Arbeitnow": 299,
-    "Himalayas": 95,
-    "Jobicy": 283,
-    "Company boards": 624
+    "Himalayas": 99,
+    "Jobicy": 288,
+    "Company boards": 625
   },
   "excluded_role_counts": {
-    "RemoteOK": 8,
+    "RemoteOK": 7,
     "We Work Remotely": 0,
     "Remotive": 5,
     "Arbeitnow": 1,
-    "Himalayas": 5,
+    "Himalayas": 1,
     "Jobicy": 3,
     "Company boards": 33
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 73,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 112,
-    "Excluded: job location is outside Vietnam or not specified.": 1236
+    "Excluded: role is restricted to another country.": 72,
+    "Excluded: job location is outside Vietnam or not specified.": 1251,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 109
   },
   "sources": [
     "RemoteOK",
@@ -71,11 +71,11 @@
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "Boston, Massachusetts, United States"
+          "location": "New York, New York, United States"
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "New York, New York, United States"
+          "location": "Boston, Massachusetts, United States"
         }
       ],
       "eligible": 8,
@@ -318,8 +318,12 @@
     },
     "Symbotic": {
       "status": "ok",
-      "jobs": 141,
+      "jobs": 142,
       "sample": [
+        {
+          "title": "Technical Support Engineer",
+          "location": "USA Remote & Travel"
+        },
         {
           "title": "Accounts Payable Specialist",
           "location": "USA Wilmington, MA - HQ"
@@ -335,14 +339,10 @@
         {
           "title": "Automation Maintenance Technician",
           "location": "USA Jackson, GA"
-        },
-        {
-          "title": "Cell Operator",
-          "location": "USA Joliet, IL"
         }
       ],
       "eligible": 4,
-      "excluded_location": 130,
+      "excluded_location": 131,
       "excluded_role": 7
     },
     "Employment Hero": {
