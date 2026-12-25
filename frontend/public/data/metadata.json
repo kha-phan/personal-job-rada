@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T19:31:54.385629+00:00",
+  "updated_at": "2026-12-25T03:02:28.085763+00:00",
   "job_count": 7,
   "official_job_count": 23,
   "official_company_count": 3,
@@ -9,40 +9,40 @@
     "Remotive": 12,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 294,
-    "Company boards": 681
+    "Jobicy": 297,
+    "Company boards": 680
   },
   "source_counts": {
-    "RemoteOK": 2,
+    "RemoteOK": 1,
     "We Work Remotely": 0,
     "Remotive": 2,
     "Arbeitnow": 0,
     "Himalayas": 0,
-    "Jobicy": 3,
+    "Jobicy": 4,
     "Company boards": 23
   },
   "excluded_source_counts": {
-    "RemoteOK": 91,
+    "RemoteOK": 89,
     "We Work Remotely": 25,
     "Remotive": 5,
     "Arbeitnow": 299,
-    "Himalayas": 99,
-    "Jobicy": 288,
-    "Company boards": 625
+    "Himalayas": 100,
+    "Jobicy": 290,
+    "Company boards": 624
   },
   "excluded_role_counts": {
-    "RemoteOK": 7,
+    "RemoteOK": 10,
     "We Work Remotely": 0,
     "Remotive": 5,
     "Arbeitnow": 1,
-    "Himalayas": 1,
+    "Himalayas": 0,
     "Jobicy": 3,
     "Company boards": 33
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 72,
-    "Excluded: job location is outside Vietnam or not specified.": 1251,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 109
+    "Excluded: role is restricted to another country.": 73,
+    "Excluded: job location is outside Vietnam or not specified.": 1253,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 106
   },
   "sources": [
     "RemoteOK",
@@ -71,11 +71,11 @@
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "New York, New York, United States"
+          "location": "Boston, Massachusetts, United States"
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "Boston, Massachusetts, United States"
+          "location": "New York, New York, United States"
         }
       ],
       "eligible": 8,
@@ -318,7 +318,7 @@
     },
     "Symbotic": {
       "status": "ok",
-      "jobs": 142,
+      "jobs": 141,
       "sample": [
         {
           "title": "Technical Support Engineer",
@@ -342,7 +342,7 @@
         }
       ],
       "eligible": 4,
-      "excluded_location": 131,
+      "excluded_location": 130,
       "excluded_role": 7
     },
     "Employment Hero": {
