@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T13:37:42.382769+00:00",
+  "updated_at": "2026-12-25T19:19:42.523266+00:00",
   "job_count": 8,
   "official_job_count": 23,
   "official_company_count": 3,
@@ -9,7 +9,7 @@
     "Remotive": 12,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 290,
+    "Jobicy": 295,
     "Company boards": 680
   },
   "source_counts": {
@@ -27,7 +27,7 @@
     "Remotive": 5,
     "Arbeitnow": 300,
     "Himalayas": 98,
-    "Jobicy": 283,
+    "Jobicy": 288,
     "Company boards": 624
   },
   "excluded_role_counts": {
@@ -40,9 +40,9 @@
     "Company boards": 33
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 77,
-    "Excluded: job location is outside Vietnam or not specified.": 1242,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 105
+    "Excluded: role is restricted to another country.": 76,
+    "Excluded: job location is outside Vietnam or not specified.": 1249,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 104
   },
   "sources": [
     "RemoteOK",
