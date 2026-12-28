@@ -1,37 +1,37 @@
 {
-  "updated_at": "2026-12-28T02:50:00.174083+00:00",
-  "job_count": 8,
+  "updated_at": "2026-12-28T16:27:36.517456+00:00",
+  "job_count": 7,
   "official_job_count": 23,
   "official_company_count": 3,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
-    "Remotive": 11,
+    "Remotive": 10,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 270,
-    "Company boards": 680
+    "Jobicy": 267,
+    "Company boards": 681
   },
   "source_counts": {
     "RemoteOK": 2,
     "We Work Remotely": 0,
-    "Remotive": 2,
+    "Remotive": 1,
     "Arbeitnow": 0,
     "Himalayas": 0,
     "Jobicy": 4,
     "Company boards": 23
   },
   "excluded_source_counts": {
-    "RemoteOK": 89,
+    "RemoteOK": 88,
     "We Work Remotely": 25,
     "Remotive": 4,
     "Arbeitnow": 299,
     "Himalayas": 100,
-    "Jobicy": 264,
-    "Company boards": 624
+    "Jobicy": 261,
+    "Company boards": 625
   },
   "excluded_role_counts": {
-    "RemoteOK": 9,
+    "RemoteOK": 10,
     "We Work Remotely": 0,
     "Remotive": 5,
     "Arbeitnow": 1,
@@ -40,9 +40,9 @@
     "Company boards": 33
   },
   "excluded_reason_counts": {
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 120,
-    "Excluded: role is restricted to another country.": 72,
-    "Excluded: job location is outside Vietnam or not specified.": 1213
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 114,
+    "Excluded: role is restricted to another country.": 71,
+    "Excluded: job location is outside Vietnam or not specified.": 1217
   },
   "sources": [
     "RemoteOK",
@@ -71,11 +71,11 @@
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "New York, New York, United States"
+          "location": "Boston, Massachusetts, United States"
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "Boston, Massachusetts, United States"
+          "location": "New York, New York, United States"
         }
       ],
       "eligible": 8,
@@ -229,9 +229,9 @@
       "excluded_role": 0
     },
     "DXC Technology": {
-      "status": "blocked",
+      "status": "no_structured_data",
       "jobs": 0,
-      "error": "DXC Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.dxc.com/global/en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+      "sample": [],
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -253,9 +253,9 @@
       "excluded_role": 0
     },
     "VinSmart Future": {
-      "status": "no_structured_data",
+      "status": "blocked",
       "jobs": 0,
-      "sample": [],
+      "error": "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
       "eligible": 0,
       "excluded_location": 0,
       "excluded_role": 0
@@ -318,8 +318,16 @@
     },
     "Symbotic": {
       "status": "ok",
-      "jobs": 141,
+      "jobs": 142,
       "sample": [
+        {
+          "title": "Intern- Robot Perception",
+          "location": "USA Wilmington, MA - HQ"
+        },
+        {
+          "title": "Chief of Staff",
+          "location": "USA Wilmington, MA - HQ"
+        },
         {
           "title": "Technical Support Engineer",
           "location": "USA Remote & Travel"
@@ -331,18 +339,10 @@
         {
           "title": "Staff Software Engineer",
           "location": "USA Wilmington, MA - HQ"
-        },
-        {
-          "title": "BIM Coordinator",
-          "location": "USA Wilmington, MA - HQ"
-        },
-        {
-          "title": "Automation Maintenance Technician",
-          "location": "USA Jackson, GA"
         }
       ],
       "eligible": 4,
-      "excluded_location": 130,
+      "excluded_location": 131,
       "excluded_role": 7
     },
     "Employment Hero": {
@@ -358,8 +358,8 @@
   "errors": [
     "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
-    "DXC Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.dxc.com/global/en'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+    "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "OPSWAT Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.opswat.com/careers/open-positions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "Backbase Vietnam: HTTPStatusError: Client error '404 Not Found' for url 'https://www.backbase.com/company/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
     "Galaxy FinX: ConnectError: [Errno -5] No address associated with hostname",
