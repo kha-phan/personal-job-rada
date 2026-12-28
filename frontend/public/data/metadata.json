@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-28T16:27:36.517456+00:00",
+  "updated_at": "2026-12-28T23:22:36.116972+00:00",
   "job_count": 7,
-  "official_job_count": 23,
-  "official_company_count": 3,
+  "official_job_count": 25,
+  "official_company_count": 4,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
     "Remotive": 10,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 267,
-    "Company boards": 681
+    "Jobicy": 275,
+    "Company boards": 704
   },
   "source_counts": {
     "RemoteOK": 2,
@@ -19,30 +19,30 @@
     "Arbeitnow": 0,
     "Himalayas": 0,
     "Jobicy": 4,
-    "Company boards": 23
+    "Company boards": 25
   },
   "excluded_source_counts": {
     "RemoteOK": 88,
     "We Work Remotely": 25,
     "Remotive": 4,
-    "Arbeitnow": 299,
-    "Himalayas": 100,
-    "Jobicy": 261,
+    "Arbeitnow": 300,
+    "Himalayas": 99,
+    "Jobicy": 269,
     "Company boards": 625
   },
   "excluded_role_counts": {
     "RemoteOK": 10,
     "We Work Remotely": 0,
     "Remotive": 5,
-    "Arbeitnow": 1,
-    "Himalayas": 0,
+    "Arbeitnow": 0,
+    "Himalayas": 1,
     "Jobicy": 2,
-    "Company boards": 33
+    "Company boards": 54
   },
   "excluded_reason_counts": {
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 114,
-    "Excluded: role is restricted to another country.": 71,
-    "Excluded: job location is outside Vietnam or not specified.": 1217
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 126,
+    "Excluded: role is restricted to another country.": 70,
+    "Excluded: job location is outside Vietnam or not specified.": 1214
   },
   "sources": [
     "RemoteOK",
@@ -50,12 +50,12 @@
     "Jobicy"
   ],
   "official_source_counts": {
-    "Official company careers": 23
+    "Official company careers": 25
   },
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 447,
+      "jobs": 444,
       "sample": [
         {
           "title": "Account Executive",
@@ -79,7 +79,7 @@
         }
       ],
       "eligible": 8,
-      "excluded_location": 429,
+      "excluded_location": 426,
       "excluded_role": 10
     },
     "WorldQuant": {
@@ -136,12 +136,33 @@
       "excluded_role": 0
     },
     "NVIDIA Vietnam": {
-      "status": "blocked",
-      "jobs": 0,
-      "error": "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "eligible": 0,
-      "excluded_location": 0,
-      "excluded_role": 0
+      "status": "ok",
+      "jobs": 30,
+      "sample": [
+        {
+          "title": "Senior Infrastructure Manufacture Engineer",
+          "location": "2 Locations"
+        },
+        {
+          "title": "Software Engineering Intern, Cosmos Engineering - 2027",
+          "location": "2 Locations"
+        },
+        {
+          "title": "AI Acceleration and Optimization Intern - 2027",
+          "location": "2 Locations"
+        },
+        {
+          "title": "KHAI Agentic AI Platform Intern-2027",
+          "location": "2 Locations"
+        },
+        {
+          "title": "AI Engineering Intern, Speech Recognition",
+          "location": "Vietnam, Ho Chi Minh City"
+        }
+      ],
+      "eligible": 2,
+      "excluded_location": 7,
+      "excluded_role": 21
     },
     "Qualcomm Vietnam": {
       "status": "no_structured_data",
@@ -318,8 +339,20 @@
     },
     "Symbotic": {
       "status": "ok",
-      "jobs": 142,
+      "jobs": 138,
       "sample": [
+        {
+          "title": "New Grad- Robotics Controls Engineer",
+          "location": "USA Wilmington, MA - HQ"
+        },
+        {
+          "title": "New Grad- Software Engineer, Platform",
+          "location": "USA Wilmington, MA - HQ"
+        },
+        {
+          "title": "Intern- Customer Success",
+          "location": "USA Wilmington, MA - HQ"
+        },
         {
           "title": "Intern- Robot Perception",
           "location": "USA Wilmington, MA - HQ"
@@ -327,22 +360,10 @@
         {
           "title": "Chief of Staff",
           "location": "USA Wilmington, MA - HQ"
-        },
-        {
-          "title": "Technical Support Engineer",
-          "location": "USA Remote & Travel"
-        },
-        {
-          "title": "Accounts Payable Specialist",
-          "location": "USA Wilmington, MA - HQ"
-        },
-        {
-          "title": "Staff Software Engineer",
-          "location": "USA Wilmington, MA - HQ"
         }
       ],
       "eligible": 4,
-      "excluded_location": 131,
+      "excluded_location": 127,
       "excluded_role": 7
     },
     "Employment Hero": {
@@ -356,7 +377,6 @@
   },
   "eligibility_policy": "Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.",
   "errors": [
-    "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
