@@ -1,16 +1,16 @@
 {
-  "updated_at": "2026-12-30T14:11:39.239738+00:00",
-  "job_count": 6,
-  "official_job_count": 23,
-  "official_company_count": 3,
+  "updated_at": "2026-12-30T20:15:03.008948+00:00",
+  "job_count": 7,
+  "official_job_count": 19,
+  "official_company_count": 2,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
     "Remotive": 10,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 286,
-    "Company boards": 663
+    "Jobicy": 294,
+    "Company boards": 532
   },
   "source_counts": {
     "RemoteOK": 2,
@@ -18,8 +18,8 @@
     "Remotive": 1,
     "Arbeitnow": 1,
     "Himalayas": 0,
-    "Jobicy": 2,
-    "Company boards": 23
+    "Jobicy": 3,
+    "Company boards": 19
   },
   "excluded_source_counts": {
     "RemoteOK": 88,
@@ -27,8 +27,8 @@
     "Remotive": 4,
     "Arbeitnow": 299,
     "Himalayas": 100,
-    "Jobicy": 281,
-    "Company boards": 607
+    "Jobicy": 288,
+    "Company boards": 487
   },
   "excluded_role_counts": {
     "RemoteOK": 10,
@@ -37,12 +37,12 @@
     "Arbeitnow": 0,
     "Himalayas": 0,
     "Jobicy": 3,
-    "Company boards": 33
+    "Company boards": 26
   },
   "excluded_reason_counts": {
-    "Excluded: role is restricted to another country.": 74,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 108,
-    "Excluded: job location is outside Vietnam or not specified.": 1222
+    "Excluded: role is restricted to another country.": 73,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 76,
+    "Excluded: job location is outside Vietnam or not specified.": 1142
   },
   "sources": [
     "RemoteOK",
@@ -51,12 +51,12 @@
     "Jobicy"
   ],
   "official_source_counts": {
-    "Official company careers": 23
+    "Official company careers": 19
   },
   "official_company_status": {
     "Axon Enterprise": {
       "status": "ok",
-      "jobs": 436,
+      "jobs": 441,
       "sample": [
         {
           "title": "Account Executive",
@@ -72,15 +72,15 @@
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "Boston, Massachusetts, United States"
+          "location": "New York, New York, United States"
         },
         {
           "title": "Account Executive, Mid City (Northeast)",
-          "location": "New York, New York, United States"
+          "location": "Boston, Massachusetts, United States"
         }
       ],
       "eligible": 8,
-      "excluded_location": 418,
+      "excluded_location": 423,
       "excluded_role": 10
     },
     "WorldQuant": {
@@ -318,33 +318,12 @@
       "excluded_role": 0
     },
     "Symbotic": {
-      "status": "ok",
-      "jobs": 136,
-      "sample": [
-        {
-          "title": "Parts Specialist",
-          "location": "USA Perris, CA"
-        },
-        {
-          "title": "Manager, Process and Systems",
-          "location": "USA Remote & Travel"
-        },
-        {
-          "title": "Intern- Layout Engineering",
-          "location": "USA Wilmington, MA - HQ"
-        },
-        {
-          "title": "New Grad- Robotics Controls Engineer",
-          "location": "USA Wilmington, MA - HQ"
-        },
-        {
-          "title": "Intern- Customer Success",
-          "location": "USA Wilmington, MA - HQ"
-        }
-      ],
-      "eligible": 4,
-      "excluded_location": 125,
-      "excluded_role": 7
+      "status": "blocked",
+      "jobs": 0,
+      "error": "Symbotic: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/symbotic/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
+      "eligible": 0,
+      "excluded_location": 0,
+      "excluded_role": 0
     },
     "Employment Hero": {
       "status": "no_structured_data",
@@ -364,6 +343,7 @@
     "OPSWAT Vietnam: HTTPStatusError: Client error '403 Forbidden' for url 'https://www.opswat.com/careers/open-positions'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "Backbase Vietnam: HTTPStatusError: Client error '404 Not Found' for url 'https://www.backbase.com/company/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404",
     "Galaxy FinX: ConnectError: [Errno -5] No address associated with hostname",
-    "Zalo: ConnectError: [Errno -2] Name or service not known"
+    "Zalo: ConnectError: [Errno -2] Name or service not known",
+    "Symbotic: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://symbotic.wd504.myworkdayjobs.com/wday/cxs/symbotic/symbotic/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429"
   ]
 }
