@@ -1,56 +1,55 @@
 {
-  "updated_at": "2027-01-01T03:46:18.611728+00:00",
-  "job_count": 6,
-  "official_job_count": 23,
-  "official_company_count": 3,
+  "updated_at": "2027-01-01T14:53:21.358974+00:00",
+  "job_count": 4,
+  "official_job_count": 25,
+  "official_company_count": 4,
   "raw_source_counts": {
     "RemoteOK": 100,
     "We Work Remotely": 25,
     "Remotive": 9,
     "Arbeitnow": 300,
     "Himalayas": 100,
-    "Jobicy": 278,
-    "Company boards": 671
+    "Jobicy": 286,
+    "Company boards": 704
   },
   "source_counts": {
-    "RemoteOK": 2,
+    "RemoteOK": 1,
     "We Work Remotely": 0,
     "Remotive": 0,
     "Arbeitnow": 0,
-    "Himalayas": 1,
+    "Himalayas": 0,
     "Jobicy": 3,
-    "Company boards": 23
+    "Company boards": 25
   },
   "excluded_source_counts": {
-    "RemoteOK": 90,
+    "RemoteOK": 91,
     "We Work Remotely": 25,
     "Remotive": 4,
     "Arbeitnow": 300,
-    "Himalayas": 96,
-    "Jobicy": 272,
-    "Company boards": 615
+    "Himalayas": 98,
+    "Jobicy": 279,
+    "Company boards": 625
   },
   "excluded_role_counts": {
     "RemoteOK": 8,
     "We Work Remotely": 0,
     "Remotive": 5,
     "Arbeitnow": 0,
-    "Himalayas": 3,
-    "Jobicy": 3,
-    "Company boards": 33
+    "Himalayas": 2,
+    "Jobicy": 4,
+    "Company boards": 54
   },
   "excluded_reason_counts": {
     "Excluded: role is restricted to another country.": 75,
-    "Excluded: job location is outside Vietnam or not specified.": 1222,
-    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 105
+    "Excluded: job location is outside Vietnam or not specified.": 1238,
+    "Excluded: generic remote listing without explicit Vietnam/worldwide hiring scope.": 109
   },
   "sources": [
     "RemoteOK",
-    "Himalayas",
     "Jobicy"
   ],
   "official_source_counts": {
-    "Official company careers": 23
+    "Official company careers": 25
   },
   "official_company_status": {
     "Axon Enterprise": {
@@ -136,12 +135,33 @@
       "excluded_role": 0
     },
     "NVIDIA Vietnam": {
-      "status": "blocked",
-      "jobs": 0,
-      "error": "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
-      "eligible": 0,
-      "excluded_location": 0,
-      "excluded_role": 0
+      "status": "ok",
+      "jobs": 33,
+      "sample": [
+        {
+          "title": "AI ML Engineering Intern, Agentic Log Analysis - 2027",
+          "location": "2 Locations"
+        },
+        {
+          "title": "Software Engineering Intern, Agentic Log Analysis - 2027",
+          "location": "2 Locations"
+        },
+        {
+          "title": "Deep Learning Algorithms Engineer Intern, ACOT - 2027",
+          "location": "2 Locations"
+        },
+        {
+          "title": "Senior Infrastructure Manufacture Engineer",
+          "location": "2 Locations"
+        },
+        {
+          "title": "Software Engineering Intern, Cosmos Engineering - 2027",
+          "location": "2 Locations"
+        }
+      ],
+      "eligible": 2,
+      "excluded_location": 10,
+      "excluded_role": 21
     },
     "Qualcomm Vietnam": {
       "status": "no_structured_data",
@@ -356,7 +376,6 @@
   },
   "eligibility_policy": "Vietnam location or remote explicitly open to Vietnam, APAC/Asia or worldwide. Generic remote is excluded.",
   "errors": [
-    "NVIDIA Vietnam: HTTPStatusError: Client error '429 Too Many Requests' for url 'https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/429",
     "NashTech: HTTPStatusError: Client error '403 Forbidden' for url 'https://careers.nashtechglobal.com/jobs-finder/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "KMS Technology: HTTPStatusError: Client error '403 Forbidden' for url 'https://kms-technology.com/careers/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
     "VinSmart Future: HTTPStatusError: Client error '403 Forbidden' for url 'https://vingroup.net/careers'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
